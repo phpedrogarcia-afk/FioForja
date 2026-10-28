@@ -413,7 +413,14 @@ export interface ForgeOnboarding {
   dismissed: boolean;
 }
 
+/** An optional sale of two recovered scrap for the broken blade's residual value. */
+export interface BrokenRewardOffer {
+  swordId: string;
+  rewards: ForgeRewardsData;
+}
+
 export interface SaveData {
+  brokenRewardOffers?: BrokenRewardOffer[];
   forgeOnboarding?: ForgeOnboarding;
   version: number;
   gallery: FinishedSword[];

@@ -635,7 +635,7 @@ export function generateDynamicForgeRewards(
   const drawnItems: ForgeRewardItem[] = [];
   const pickedKeys = new Set<string>();
 
-  for (let i = 0; i < 4; i++) {
+  for (let i = 0; i < (isBroken ? 0 : 4); i++) {
     const targetRarity = pickRarityForSlot(tier, rng, allowRelic);
     // 1. Try unpicked candidate of target rarity
     let candidates = LOOT_CATALOG.filter((it) => it.rarity === targetRarity && !pickedKeys.has(it.catalogKey));

@@ -3,13 +3,16 @@ import { Button } from "@/components/ui/button";
 import { drawFinishedSword } from "../swordDraw";
 import { isWeaponDnaEnabled } from "../visuals/rendererAdapter";
 import { drawWeaponGenome, fitWeaponViewport, weaponGenomeFor } from "../visuals/weaponRenderer";
-import type { FinishedSword, PlayerInventory, PlayerWallet } from "../types";
+import type { FinishedSword, ForgeRewardsData, PlayerInventory, PlayerWallet } from "../types";
 import { PROFILES, STEELS, WRAPS, GUARDS, POMMELS } from "../catalog";
 import { defaultInventory, defaultWallet } from "../save";
 
 interface Props {
   sword: FinishedSword;
   onClaimRewards: () => void;
+  brokenOffer?: ForgeRewardsData;
+  soldBrokenReward?: number | null;
+  onSellBrokenReward?: (rewards: ForgeRewardsData) => boolean;
   onAgain: () => void;
   onGallery: () => void;
   onTitle: () => void;
@@ -22,6 +25,9 @@ interface Props {
 export function RevealScreen({
   sword,
   onClaimRewards,
+  brokenOffer,
+  soldBrokenReward,
+  onSellBrokenReward,
   onAgain,
   onGallery,
   onTitle,
@@ -443,6 +449,22 @@ export function RevealScreen({
           </>
         ) : (
           <>
+            {brokenOffer && !currentSword.isTraining ? (
+              <div className="rounded-lg border border-amber-800/60 bg-black/50 p-3 text-left text-sm text-amber-100">
+                <p>Recuperadas: 2 sucatas. Você pode guardá-las ou vender 2 do estoque por {brokenOffer.gold} ouro. Reciclar encerra a oferta.</p>
+                <Button
+                  size="md"
+                  className="mt-2 w-full"
+                  disabled={(inventory.materials?.scrap || 0) < 2}
+                  onClick={() => onSellBrokenReward?.(brokenOffer)}
+                >
+                  Vender 2 sucatas por {brokenOffer.gold} ouro
+                </Button>
+                {(inventory.materials?.scrap || 0) < 2 ? <p className="mt-2 text-xs">São necessárias 2 sucatas no estoque para vender.</p> : null}
+              </div>
+            ) : soldBrokenReward != null ? (
+              <p role="status" className="rounded-lg border border-emerald-700/60 bg-emerald-950/40 p-3 text-sm text-emerald-100">2 sucatas vendidas por {soldBrokenReward} ouro.</p>
+            ) : null}
             <Button size="lg" onClick={onAgain}>
               Limpar a Bigorna e Tentar Novamente
             </Button>

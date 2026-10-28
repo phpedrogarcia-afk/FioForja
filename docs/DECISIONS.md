@@ -1,5 +1,7 @@
 # Registro de Decisões Canônicas & Governança — FioForja
 
+**FIOFORJA-ECO-01 — venda opcional de sucata de lâmina quebrada** `[USER_APPROVED, 28/10/2026]`: a quebra real continua concedendo duas sucatas; o jogador pode guardá-las ou vender duas unidades do estoque por ouro associado à tentativa. Venda e reciclagem consomem o mesmo recurso, evitando o ciclo direto ferro → quebra → reciclagem integral + ouro. Treino não paga e não há quatro cartas em quebra física. O cálculo existente de ouro **15–30** é mantido como implementação; a [economia canônica](canon/economia.md) descreve **15–25**, divergência não reconciliada como decisão de balanceamento. [Detalhes e limites](specs/broken-blade-salvage.md).
+
 Este documento é a fonte de autoridade para decisões arquiteturais, de produto e regras econômicas do projeto FioForja.
 
 ## M03A — Da escolha à bigorna (27/10/2026)

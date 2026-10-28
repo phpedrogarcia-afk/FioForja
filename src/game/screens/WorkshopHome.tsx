@@ -8,6 +8,7 @@ import type {
   BlacksmithCommission,
   CareerStats,
   FinishedSword,
+  ForgeRewardsData,
   FusionCore,
   PlayerInventory,
   PlayerWallet,
@@ -22,6 +23,8 @@ interface Props {
   wallet: PlayerWallet;
   inventory: PlayerInventory;
   career: CareerStats;
+  brokenRewardOffers?: Array<{ swordId: string; rewards: ForgeRewardsData }>;
+  onSellBrokenReward?: (rewards: ForgeRewardsData) => boolean;
   commissions?: BlacksmithCommission[];
   activeAttempt: ActiveForgeAttempt | null;
   onResumeAttempt: () => void;
@@ -55,6 +58,8 @@ export function WorkshopHome({
   wallet,
   inventory,
   career,
+  brokenRewardOffers = [],
+  onSellBrokenReward,
   commissions = [],
   activeAttempt,
   onResumeAttempt,
@@ -189,6 +194,21 @@ export function WorkshopHome({
           <Trophy size={19} />
         </button>
       </header>
+
+      {brokenRewardOffers.length > 0 ? (
+        <section aria-label="Ofertas de sucata" className="rounded-xl border border-amber-800/50 bg-[#231a10] p-4">
+          <h2 className="font-display text-sm font-bold text-amber-100">Sucata recuperada</h2>
+          <p className="mt-1 text-xs text-muted">Guarde sua sucata ou venda 2 unidades. Reciclar encerra as ofertas correspondentes.</p>
+          <div className="mt-2 space-y-2">
+            {brokenRewardOffers.map((offer, index) => (
+              <Button key={offer.rewards.forgeRunId || offer.swordId} size="md" variant="secondary" className="w-full" disabled={(inventory.materials?.scrap || 0) < 2} onClick={() => onSellBrokenReward?.(offer.rewards)}>
+                Oferta {index + 1}: vender 2 sucatas por {offer.rewards.gold} ouro
+              </Button>
+            ))}
+          </div>
+          {(inventory.materials?.scrap || 0) < 2 ? <p className="mt-2 text-xs text-muted">São necessárias 2 sucatas no estoque para vender.</p> : null}
+        </section>
+      ) : null}
 
       {/* Arma em destaque */}
       <section

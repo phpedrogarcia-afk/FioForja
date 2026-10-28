@@ -5,18 +5,17 @@ import type { FinishedSword, ForgeRewardsData } from "../types";
 interface Props {
   sword: FinishedSword;
   rewards: ForgeRewardsData;
-  onClaim: (rewards: ForgeRewardsData) => void;
+  onClaim: (rewards: ForgeRewardsData) => boolean | void;
   onGallery: () => void;
   onAgain: () => void;
 }
 
 export function RewardsScreen({ sword, rewards, onClaim, onGallery, onAgain }: Props) {
-  const [claimed, setClaimed] = useState(false);
+  const [claimed, setClaimed] = useState(Boolean(rewards.claimed));
 
   const handleClaim = () => {
     if (claimed) return;
-    setClaimed(true);
-    onClaim(rewards);
+    if (onClaim(rewards) === true) setClaimed(true);
   };
 
   return (

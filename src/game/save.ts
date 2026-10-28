@@ -1,5 +1,5 @@
 import { normalizeOnboarding } from "./forgeOnboarding.ts";
-import type { CareerStats, EquippedWorkshopGear, FinishedSword, PlayerInventory, PlayerWallet, SaveData, SaveResult } from "./types.ts";
+import type { BrokenRewardOffer, CareerStats, EquippedWorkshopGear, FinishedSword, PlayerInventory, PlayerWallet, SaveData, SaveResult } from "./types.ts";
 import { DEFAULT_DESIGN } from "./catalog.ts";
 import { DEFAULT_COMMISSIONS } from "./commissions.ts";
 
@@ -68,6 +68,7 @@ export const defaultCareer: CareerStats = {
 
 export const defaultSaveData: SaveData = {
   version: VERSION,
+  brokenRewardOffers: [],
   gallery: [],
   trainingGallery: [],
   lastDesign: DEFAULT_DESIGN,
@@ -84,6 +85,18 @@ export const defaultSaveData: SaveData = {
 };
 
 const defaults = defaultSaveData;
+
+/** Fail closed for malformed or non-residual offers from old or damaged saves. */
+export function isValidBrokenRewardOffer(value: unknown): value is BrokenRewardOffer {
+  if (!value || typeof value !== "object") return false;
+  const offer = value as BrokenRewardOffer;
+  const r = offer.rewards;
+  return Boolean(r && typeof r.forgeRunId === "string" && r.forgeRunId.length > 0 &&
+    offer.swordId === `sword_${r.forgeRunId}` && r.rank === "FALHA / QUEBRA" &&
+    Number.isSafeInteger(r.gold) && r.gold >= 15 && r.gold <= 30 &&
+    Number.isFinite(r.scorePercent) && r.scorePercent >= 0 && r.scorePercent <= 100 &&
+    r.rubies === 0 && r.diamonds === 0 && Array.isArray(r.items) && r.items.length === 0 && r.claimed === false);
+}
 
 export const migrateSaveData = migrateSave;
 
@@ -218,8 +231,18 @@ export function migrateSave(raw: any): SaveData {
     ? raw.claimedStrikeRewardIds
     : [];
 
+  const seenOfferRuns = new Set<string>();
+  const brokenRewardOffers: BrokenRewardOffer[] = (Array.isArray(raw.brokenRewardOffers) ? raw.brokenRewardOffers : [])
+    .filter((offer: unknown): offer is BrokenRewardOffer => {
+      if (!isValidBrokenRewardOffer(offer) || claimedForgeRewardIds.includes(offer.rewards.forgeRunId!)) return false;
+      if (seenOfferRuns.has(offer.rewards.forgeRunId!)) return false;
+      seenOfferRuns.add(offer.rewards.forgeRunId!);
+      return true;
+    });
+
   return {
     version: VERSION,
+    brokenRewardOffers,
     gallery,
     trainingGallery: Array.isArray(raw.trainingGallery) ? raw.trainingGallery : [],
     lastDesign: { ...DEFAULT_DESIGN, ...(raw.lastDesign || {}) },

@@ -1,0 +1,17 @@
+✔ real broken forge persists an offer; selling two scrap credits exactly its gold once across restart (18.6567ms)
+✔ training break grants no gold, loot, scrap, career, offer or economic claim (2.5361ms)
+✔ failed completion write leaves checkpoint and resources intact, exact retry persists one offer (4.6138ms)
+✔ claim fails closed when scrap is insufficient or save write fails; retry credits exactly once (3.7762ms)
+✔ selling or recycling two scrap are alternative outcomes, never restored iron plus its gold (4.3316ms)
+✔ old save and a physically completed legacy checkpoint recover without fabricating a claim (1.836ms)
+✔ ordinary intact forge reward remains claimable and broken swords cannot enter fusion (8.5544ms)
+✔ recycling retires the consumed offers atomically and cannot reroll old sale prices (4.8054ms)
+✔ stale completion retry cannot overwrite a confirmed sale or restore its offer (2.3436ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 194.3156

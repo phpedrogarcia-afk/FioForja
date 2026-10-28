@@ -105,12 +105,13 @@ export function GameApp() {
   const [images, setImages] = useState<GameImages | null>(null);
   const [hud, setHud] = useState<HudSnapshot>(EMPTY_HUD);
   const [finished, setFinished] = useState<FinishedSword | null>(null);
+  const [lastBrokenSale, setLastBrokenSale] = useState<{ swordId: string; gold: number } | null>(null);
   const [muted, setMutedUi] = useState(false);
   const [forgeKey, setForgeKey] = useState(0);
   const [reducedMotion, setReducedMotion] = useState(false);
   const [errorToast, setErrorToast] = useState<string | null>(null);
   const [flash, setFlash] = useState<string | null>(null);
-  const [pendingFailedSave, setPendingFailedSave] = useState<{ sword: FinishedSword; uncommittedSave: SaveData } | null>(null);
+  const [pendingFailedSave, setPendingFailedSave] = useState<{ sword: FinishedSword; uncommittedSave: SaveData; expectedSave: SaveData } | null>(null);
   const [recoveryAttempt, setRecoveryAttempt] = useState<ActiveForgeAttempt | null>(null);
   const [confirmExitForge, setConfirmExitForge] = useState(false);
 
@@ -248,6 +249,7 @@ export function GameApp() {
       setHud({ ...EMPTY_HUD, ...attempt.snapshot.state, message: "Retomando o último ponto salvo da forja." });
       setReheating(attempt.snapshot.state.reheating);
       setFinished(null);
+      setLastBrokenSale(null);
       setForgeKey((k) => k + 1);
       setRecoveryAttempt(null);
       go("forge");
@@ -277,6 +279,7 @@ export function GameApp() {
       setHud({ ...EMPTY_HUD, ...res.payload!.snapshot!.state, message: "" });
       setReheating(false);
       setFinished(null);
+      setLastBrokenSale(null);
       setForgeKey((k) => k + 1);
       go("forge");
       return true;
@@ -328,19 +331,32 @@ export function GameApp() {
   }, []);
 
   const handleClaimRewards = useCallback(
-    (rewards: ForgeRewardsData) => {
+    (rewards: ForgeRewardsData): boolean => {
       const res = executeClaimRewardsTransaction(save.current, rewards, finished);
       if (!res.success) {
         showError(res.error || "Erro ao resgatar recompensas.");
-        return;
+        return false;
       }
       sync(res.save);
       const rarityOrder: import("./types").RarityGrade[] = ["Relíquia", "Lendária", "Épica", "Rara", "Incomum", "Comum"];
       const highest = rarityOrder.find((r) => rewards.items.some((it) => it.rarity === r)) || "Comum";
       playLootFanfare(highest);
+      return true;
     },
     [finished, showError, sync],
   );
+
+  const handleSellBrokenReward = useCallback((rewards: ForgeRewardsData, sword?: FinishedSword | null): boolean => {
+    const res = executeClaimRewardsTransaction(save.current, rewards, sword);
+    if (!res.success) {
+      showError(res.error || "Não foi possível vender a sucata.");
+      return false;
+    }
+    sync(res.save);
+    if (sword) setLastBrokenSale({ swordId: sword.id, gold: rewards.gold });
+    else showFlash(`2 sucatas vendidas por ${rewards.gold} ouro.`);
+    return true;
+  }, [showError, showFlash, sync]);
 
   const handleApplyComponentFusion = useCallback(
     (outcome: ComponentFusionOutcome): boolean => {
@@ -460,7 +476,7 @@ export function GameApp() {
       if (!res.success) {
         showError(res.error || "Falha ao registrar lâmina finalizada no armazenamento.");
         if (res.payload && res.uncommittedSave) {
-          setPendingFailedSave({ sword: res.payload, uncommittedSave: res.uncommittedSave });
+          setPendingFailedSave({ sword: res.payload, uncommittedSave: res.uncommittedSave, expectedSave: res.save });
         }
         return;
       }
@@ -475,8 +491,14 @@ export function GameApp() {
 
   const handleRetryPersist = useCallback(() => {
     if (!pendingFailedSave) return;
-    const res = retryPersistSave(pendingFailedSave.uncommittedSave);
+    const res = retryPersistSave(pendingFailedSave.uncommittedSave, pendingFailedSave.expectedSave);
     if (!res.success) {
+      if (res.code === "STALE_RETRY") {
+        sync(res.save);
+        setPendingFailedSave(null);
+        setRecoveryAttempt(res.save.activeForgeAttempt || null);
+        go("home");
+      }
       showError(res.error || "Falha persistente ao tentar salvar novamente.");
       return;
     }
@@ -688,6 +710,9 @@ export function GameApp() {
           onUpgrade={handleUpgradeSword}
           onInstallComponent={handleInstallComponent}
           onClaimRewards={() => go("rewards")}
+          brokenOffer={save.current.brokenRewardOffers?.find((offer) => offer.swordId === finished.id)?.rewards}
+          soldBrokenReward={lastBrokenSale?.swordId === finished.id ? lastBrokenSale.gold : null}
+          onSellBrokenReward={(rewards) => handleSellBrokenReward(rewards, finished)}
           onAgain={() => go("forgePrep")}
           onGallery={() => go("collection")}
           onTitle={() => go("home")}
@@ -729,6 +754,8 @@ export function GameApp() {
                 wallet={wallet}
                 inventory={inventory}
                 career={career}
+                brokenRewardOffers={save.current.brokenRewardOffers}
+                onSellBrokenReward={handleSellBrokenReward}
                 commissions={save.current.commissions}
                 activeAttempt={activeAttempt}
                 onResumeAttempt={() => activeAttempt && resumeAttempt(activeAttempt)}

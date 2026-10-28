@@ -1,0 +1,45 @@
+{
+  "scope": "392x819 browser with synthetic saves; no Android/device",
+  "checks": [
+    {
+      "name": "real broken checkpoint recovers to reveal with correct offer and no loot",
+      "pass": true
+    },
+    {
+      "name": "failed write does not falsely display sale or credit",
+      "pass": true
+    },
+    {
+      "name": "sale consumes two scrap, shows exact gold, credits once",
+      "pass": true
+    },
+    {
+      "name": "sale persists on restart",
+      "pass": true
+    },
+    {
+      "name": "pending offer survives restart and sells from Home",
+      "pass": true
+    },
+    {
+      "name": "recycling retires corresponding offers",
+      "pass": true
+    },
+    {
+      "name": "legacy inconsistent shortage disables sale and explains why",
+      "pass": true
+    },
+    {
+      "name": "stale finish retry preserves a later confirmed sale and returns to current Home",
+      "pass": true
+    },
+    {
+      "name": "intact RewardsScreen does not show collected after failed claim",
+      "pass": true
+    },
+    {
+      "name": "intact RewardsScreen confirms successful persisted claim",
+      "pass": true
+    }
+  ]
+}

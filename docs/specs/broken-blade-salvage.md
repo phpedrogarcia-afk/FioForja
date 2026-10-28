@@ -1,0 +1,13 @@
+# ECO-01 — Venda opcional da sucata
+
+Política humana aprovada: uma quebra real entrega duas sucatas e gera uma oferta opcional de venda de duas sucatas por ouro. A venda consome as duas unidades do estoque; o jogador pode guardá-las e reciclá-las em vez disso. As sucatas são fungíveis: não há identificação individual de origem. A oferta pertence à tentativa, persiste no save e pode ser acessada no Início após reinício.
+
+A oferta é gravada junto com a conclusão física e os recursos, e a venda grava simultaneamente o débito das sucatas, o crédito de ouro, a remoção da oferta e o identificador já resgatado. Falha de gravação não aplica a venda. Uma tentativa já resgatada não pode ser revendida; sucata insuficiente mantém a oferta. Reciclar encerra uma oferta por par consumido, começando pelas mais antigas, e registra essas tentativas como resolvidas na mesma gravação. Isso preserva 2 sucatas → 1 ferro e elimina o acúmulo gratuito de ofertas por reciclagem. A recuperação de finalização no GameApp leva o estado-base esperado; se o progresso salvo mudou, a regravação antiga é rejeitada. Assim um retry não restaura uma oferta já vendida nem descarta o crédito confirmado. O sistema de save v5 aceita saves anteriores, sem oferta por padrão. Quebras já concluídas em saves antigos não têm registro suficiente para recuperar sua oferta retroativamente.
+
+Não há quatro cartas para uma fratura física. Forja íntegra, mesmo com qualidade baixa e tier BROKEN, conserva seu caminho anterior de loot. Treino quebrado não oferece venda nem moeda. A carreira e as duas sucatas iniciais mantêm as regras existentes.
+
+O [documento de loot](../canon/loot-drops.md) também descreve 85% sucata/cinzas e 15% ferro na faixa de falha, além de mencionar somente sucata/cinzas na proteção contra abuso. ECO-01 não cria esse sorteio nem altera a tabela das forjas íntegras: aplica a decisão humana desta missão de duas sucatas garantidas e venda opcional, sem quatro cartas na quebra física.
+
+O [cânone econômico](../canon/economia.md) diz 15–25 de ouro; o código existente sorteia 15–30. ECO-01 mantém 15–30 sem aprová-lo como cânone nem alterar esse balanceamento. Venda e reciclagem são alternativas, o que interrompe o ciclo direto que devolvia ferro e acrescentaria ouro. Essa propriedade não demonstra ausência de todas as explorações da economia, inclusive aquelas envolvendo recompensas preexistentes por golpes.
+
+Código: `src/game/transactions.ts`, `src/game/save.ts`, `src/game/loot.ts`, `src/game/types.ts`, telas de Revelação, Início e Recompensas; regressões em `src/game/broken-reward-eco01.test.ts`. A integração na linha principal e a avaliação visual física no Poco permanecem pendentes.

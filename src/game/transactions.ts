@@ -13,7 +13,7 @@ import type {
   SimState,
   SwordDesign,
 } from "./types.ts";
-import { writeSave, defaultWallet, defaultInventory, defaultCareer, defaultEquippedGear, generateUniqueId } from "./save.ts";
+import { writeSave, defaultWallet, defaultInventory, defaultCareer, defaultEquippedGear, generateUniqueId, isValidBrokenRewardOffer, loadSave, migrateSave } from "./save.ts";
 import { recalculateSwordStats, CANONICAL_PRESETS } from "./catalog.ts";
 import {
   applyComponentFusionTransaction,
@@ -448,6 +448,26 @@ export function executeClaimRewardsTransaction(
   const storedSword = runId ? currentSave.gallery.find(s => s.forgeRunId === runId) : null;
   const reject = (code: string): TransactionExecutionResult => ({ success: false, save: currentSave, code, error: "Recompensa sem lâmina econômica correspondente ou payload incompatível." });
   if (finishedSword?.isTraining || currentSave.trainingGallery?.some(s => s.forgeRunId === runId)) return reject("TRAINING_MODE_NO_REWARDS");
+  const offers = Array.isArray(currentSave.brokenRewardOffers) ? currentSave.brokenRewardOffers : [];
+  const offer = runId ? offers.find(o => o?.rewards?.forgeRunId === runId) : undefined;
+  if (!storedSword && runId && claimedRuns.includes(runId)) {
+    return { success: false, save: currentSave, code: "ALREADY_CLAIMED", error: "Esta recompensa já foi vendida ou destinada à reciclagem." };
+  }
+  if (offer) {
+    if (storedSword || !isValidBrokenRewardOffer(offer) || (finishedSword && finishedSword.id !== offer.swordId) || !sameForgeValue(rewards, offer.rewards)) return reject("INVALID_REWARD_PAYLOAD");
+    const scrap = currentInventory.materials?.scrap ?? 0;
+    if (!Number.isSafeInteger(scrap) || scrap < 2) return { success: false, save: currentSave, code: "INSUFFICIENT_SCRAP", error: "São necessárias duas sucatas para vender os fragmentos." };
+    const nextSave: SaveData = {
+      ...currentSave,
+      wallet: { ...currentWallet, gold: currentWallet.gold + offer.rewards.gold },
+      inventory: { ...currentInventory, materials: { ...currentInventory.materials, scrap: scrap - 2 } },
+      brokenRewardOffers: offers.filter(o => o !== offer),
+      claimedForgeRewardIds: [...claimedRuns, runId!],
+    };
+    const saved = writeSave(nextSave);
+    if (!saved.ok) return { success: false, save: currentSave, code: saved.code || "PERSISTENCE_FAILED", error: saved.error || "Falha ao gravar venda dos fragmentos." };
+    return { success: true, save: nextSave };
+  }
   if (!storedSword || storedSword.isTraining || storedSword.broken || finishedSword && finishedSword.id !== storedSword.id) return reject("REWARD_SWORD_NOT_FOUND");
   const canonicalRewards = storedSword.pendingRewards;
   if (!canonicalRewards || !sameForgeValue(rewards, canonicalRewards) || ![rewards.gold, rewards.rubies, rewards.diamonds].every(v => Number.isFinite(v) && v >= 0) || !rewards.items.every(i => i.quantity === undefined || Number.isSafeInteger(i.quantity) && i.quantity > 0)) return reject("INVALID_REWARD_PAYLOAD");
@@ -541,6 +561,7 @@ export function executeFinishSwordTransaction(
   const core = attempt.activeCoreId ? currentSave.inventory.fusionCores.find(c => c.id === attempt.activeCoreId) : null;
   if (attempt.activeCoreId && (!core || !sameForgeValue(core, snapshot.state.activeCore))) return reject("CORE_NOT_FOUND");
   if ([...currentSave.gallery, ...(currentSave.trainingGallery || [])].some(s => s.forgeRunId === attempt.forgeRunId)) return reject("ALREADY_COMPLETED");
+  if (!attempt.isTraining && sim.broken && ((currentSave.claimedForgeRewardIds || []).includes(attempt.forgeRunId) || (currentSave.brokenRewardOffers || []).some(o => o.rewards?.forgeRunId === attempt.forgeRunId))) return reject("ALREADY_COMPLETED");
   const canonicalSim = restoreForgeSnapshot(snapshot)!;
   const sword = finishSword(canonicalSim, attempt.design);
   sword.id = `sword_${attempt.forgeRunId}`;
@@ -632,6 +653,9 @@ export function executeFinishSwordTransaction(
 
   const nextSave: SaveData = {
     ...currentSave,
+    brokenRewardOffers: sim.broken && !isTraining
+      ? [...(currentSave.brokenRewardOffers || []), { swordId: sword.id, rewards: sword.pendingRewards! }]
+      : currentSave.brokenRewardOffers,
     gallery: nextGallery,
     trainingGallery: nextTrainingGallery,
     career: nextCareer,
@@ -923,12 +947,22 @@ export function executeCancelForgeTransaction(
 /**
  * 11. Retry Persistence Transaction: Re-attempts persisting an uncommitted save without generating new RNG/attributes/rewards.
  */
-export function retryPersistSave(uncommittedSave: SaveData): TransactionExecutionResult {
+export function retryPersistSave(uncommittedSave: SaveData, expectedSave?: SaveData): TransactionExecutionResult {
+  // Economic completion retries must not overwrite a later confirmed sale or purchase.
+  let committedSave: SaveData | undefined;
+  if (expectedSave || uncommittedSave.brokenRewardOffers?.length) {
+    const committed = loadSave();
+    committedSave = committed;
+    if (sameForgeValue(migrateSave(uncommittedSave), committed)) return { success: true, save: committed, code: "ALREADY_PERSISTED" };
+    if (!expectedSave || !sameForgeValue(migrateSave(expectedSave), committed)) {
+      return { success: false, save: committed, code: "STALE_RETRY", error: "O progresso mudou desde esta tentativa de gravação. Reabra o último estado salvo." };
+    }
+  }
   const writeRes = writeSave(uncommittedSave);
   if (!writeRes.ok) {
     return {
       success: false,
-      save: uncommittedSave,
+      save: committedSave || uncommittedSave,
       uncommittedSave,
       error: writeRes.error || "Falha repetida ao gravar no armazenamento local.",
       code: writeRes.code || "PERSISTENCE_FAILED",
@@ -1053,9 +1087,15 @@ export function executeRecycleScrapTransaction(
     materials: res.nextMaterials,
   };
 
+  // Recycling and selling are exclusive uses of the same fungible scrap pairs.
+  // Retire oldest offers first so a free recycle loop cannot retain/reroll them.
+  const offers = currentSave.brokenRewardOffers || [];
+  const retired = offers.slice(0, res.ironCreated);
   const nextSave: SaveData = {
     ...currentSave,
     inventory: nextInventory,
+    brokenRewardOffers: offers.slice(retired.length),
+    claimedForgeRewardIds: [...new Set([...(currentSave.claimedForgeRewardIds || []), ...retired.map(o => o.rewards.forgeRunId!)])],
   };
 
   const writeRes = writeSave(nextSave);
