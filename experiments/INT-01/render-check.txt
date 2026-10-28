@@ -1,0 +1,2 @@
+18:50:17 [vite] (client) Re-optimizing dependencies because vite config has changed
+CONTACTS 288 VIEWPORTS 64

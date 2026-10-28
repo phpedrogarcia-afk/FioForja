@@ -1,0 +1,226 @@
+✖ INT-01 raw portrait contact stays within actual 117.8-unit billet (1.3022ms)
+✖ INT-01 hammer tracks blade during impact deflection (3.4135ms)
+✖ INT-01 reduced-motion quench line remains static over time (1.7049ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 0
+ℹ fail 3
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 113.7992
+
+✖ failing tests:
+
+test at src\game\visuals\forgeIntegration.test.ts:7:1
+✖ INT-01 raw portrait contact stays within actual 117.8-unit billet (1.3022ms)
+  AssertionError [ERR_ASSERTION]: base: 6.079946113510438 off centerline
+      at TestContext.<anonymous> (file:///C:/Users/phped/.codex/worktrees/living-forge-integration-int01/FioForja/src/game/visuals/forgeIntegration.test.ts:15:12)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.start (node:internal/test_runner/test:1257:17)
+      at startSubtestAfterBootstrap (node:internal/test_runner/harness:387:17) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at src\game\visuals\forgeIntegration.test.ts:18:1
+✖ INT-01 hammer tracks blade during impact deflection (3.4135ms)
+  AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+    assert.ok(Math.abs(motion.y+344*420/384-y-motion.bladeDeflectionY)<1e-6)
+
+      at TestContext.<anonymous> (file:///C:/Users/phped/.codex/worktrees/living-forge-integration-int01/FioForja/src/game/visuals/forgeIntegration.test.ts:23:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }
+
+test at src\game\visuals\forgeIntegration.test.ts:25:1
+✖ INT-01 reduced-motion quench line remains static over time (1.7049ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+
+    [
+      [
+        860,
+  +     220
+  -     220.322294710376
+      ],
+      [
+        877.5,
+  +     221.80685591486412
+  -     222.06366954542358
+      ],
+      [
+        895,
+  +     222.9825250750951
+  -     223.0841452361091
+      ],
+      [
+        912.5,
+  +     223.11631241881022
+  -     223.02724026440612
+      ],
+      [
+        930,
+  +     222.16148217776367
+  -     221.91283317409682
+      ],
+      [
+        947.5,
+  +     220.45158402579156
+  -     220.13021842351955
+      ],
+      [
+        965,
+  +     218.58393458145648
+  -     218.30211463119932
+      ],
+      [
+        982.5,
+  +     217.2109575282765
+  -     217.06713104666997
+      ],
+      [
+        1000,
+  +     216.81227325172532
+  -     216.85668296670838
+      ],
+      [
+        1017.5,
+  +     217.52715363982085
+  -     217.7442859602744
+      ],
+      [
+        1035,
+  +     219.10587040576343
+  -     219.419874765217
+      ],
+      [
+        1052.5,
+  +     220.99693236324282
+  -     221.29811800497708
+      ],
+      [
+        1070,
+  +     222.5397371643173
+  -     222.72289127850917
+      ],
+      [
+        1087.5,
+  +     223.19533870519874
+  -     223.19648029038407
+      ],
+      [
+        1105,
+  +     222.7347165058825
+  -     222.5534467735124
+      ],
+      [
+        1122.5,
+  +     221.31877915277363
+  -     221.01842083552793
+      ],
+      [
+        1140,
+  +     219.44215430008646
+  -     219.12763119954215
+      ],
+      [
+        1157.5,
+  +     217.76040099970066
+  -     217.54158508376426
+      ],
+      [
+        1175,
+  +     216.86100406378722
+  -     216.81433402726876
+      ],
+      [
+        1192.5,
+  +     217.05814871787302
+  -     217.19992774723377
+      ],
+      [
+        1210,
+  +     218.28296666239862
+  -     218.56366726367457
+      ],
+      [
+        1227.5,
+  +     220.10759375110763
+  -     220.42915912846613
+      ],
+      [
+        1245,
+  +     221.89463524706312
+  -     222.1447333626988
+      ],
+      [
+        1262.5,
+  +     223.01982614222112
+  -     223.11109052897453
+      ],
+      [
+        1280,
+  +     223.0901048849577
+  -     222.99065426684294
+      ]
+    ]
+
+      at TestContext.<anonymous> (file:///C:/Users/phped/.codex/worktrees/living-forge-integration-int01/FioForja/src/game/visuals/forgeIntegration.test.ts:27:10)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [
+      [ 860, 220 ],                 [ 877.5, 221.80685591486412 ],
+      [ 895, 222.9825250750951 ],   [ 912.5, 223.11631241881022 ],
+      [ 930, 222.16148217776367 ],  [ 947.5, 220.45158402579156 ],
+      [ 965, 218.58393458145648 ],  [ 982.5, 217.2109575282765 ],
+      [ 1000, 216.81227325172532 ], [ 1017.5, 217.52715363982085 ],
+      [ 1035, 219.10587040576343 ], [ 1052.5, 220.99693236324282 ],
+      [ 1070, 222.5397371643173 ],  [ 1087.5, 223.19533870519874 ],
+      [ 1105, 222.7347165058825 ],  [ 1122.5, 221.31877915277363 ],
+      [ 1140, 219.44215430008646 ], [ 1157.5, 217.76040099970066 ],
+      [ 1175, 216.86100406378722 ], [ 1192.5, 217.05814871787302 ],
+      [ 1210, 218.28296666239862 ], [ 1227.5, 220.10759375110763 ],
+      [ 1245, 221.89463524706312 ], [ 1262.5, 223.01982614222112 ],
+      [ 1280, 223.0901048849577 ]
+    ],
+    expected: [
+      [ 860, 220.322294710376 ],    [ 877.5, 222.06366954542358 ],
+      [ 895, 223.0841452361091 ],   [ 912.5, 223.02724026440612 ],
+      [ 930, 221.91283317409682 ],  [ 947.5, 220.13021842351955 ],
+      [ 965, 218.30211463119932 ],  [ 982.5, 217.06713104666997 ],
+      [ 1000, 216.85668296670838 ], [ 1017.5, 217.7442859602744 ],
+      [ 1035, 219.419874765217 ],   [ 1052.5, 221.29811800497708 ],
+      [ 1070, 222.72289127850917 ], [ 1087.5, 223.19648029038407 ],
+      [ 1105, 222.5534467735124 ],  [ 1122.5, 221.01842083552793 ],
+      [ 1140, 219.12763119954215 ], [ 1157.5, 217.54158508376426 ],
+      [ 1175, 216.81433402726876 ], [ 1192.5, 217.19992774723377 ],
+      [ 1210, 218.56366726367457 ], [ 1227.5, 220.42915912846613 ],
+      [ 1245, 222.1447333626988 ],  [ 1262.5, 223.11109052897453 ],
+      [ 1280, 222.99065426684294 ]
+    ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

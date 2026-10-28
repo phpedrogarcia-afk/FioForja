@@ -1,33 +1,19 @@
+import { getBladeGeometry } from "./visuals/workpieceGeometry.ts";
+import { getForgeLayout } from "./visuals/forgeLayout.ts";
 import { useEffect, useRef, useState } from "react";
 import type { MutableRefObject } from "react";
 import { drawSheetFrame, type GameImages } from "./assets";
 import { createForgeSnapshot, restoreForgeSnapshot, stepSim, type SimEvent, type SimInput } from "./sim";
 import { drawFinishedSword } from "./swordDraw";
-import type { ForgePhase, ForgeSnapshot, HudSnapshot, SimState, SwordDesign } from "./types";
+import type { ForgeSnapshot, HudSnapshot, SimState, SwordDesign } from "./types";
 import { playClang, playCoinJingle, playCrack, playHiss, playPull, playRuneHum, playShatter, playWhoosh } from "./audio";
+import { calculateForgeMotion, getWorkpieceImpactPoint } from "./visuals/forgeMotion";
+import { ForgeAtmosphere } from "./visuals/forgeAtmosphere";
+import { drawContactFlash, drawVolumetricSteam, drawQuenchWaterSurface } from "./visuals/forgeEffects";
 
 const VW = 1280;
 const VH = 720;
 
-function getR4BLayout(phase: ForgePhase, portrait: boolean) {
-  const anvil = portrait
-    ? { x: 235, y: 140, size: 740 }
-    : { x: 145, y: 92, size: 940 };
-  const onAnvil = phase === "forge";
-  const blade = phase === "heat"
-    ? { x: 200, y: 340, length: 300, angle: -0.16 }
-    : phase === "quench"
-      ? { x: 970, y: 360, length: 320, angle: 0.12 }
-      : portrait
-        ? { x: 530, y: 420, length: 350, angle: -0.19 }
-        : { x: 525, y: 430, length: 520, angle: -0.19 };
-  return {
-    anvil,
-    blade,
-    focusX: portrait ? (phase === "heat" ? 270 : phase === "quench" ? 1050 : 680) : VW / 2,
-    impact: onAnvil ? [blade.x + (portrait ? 130 : 165), blade.y - (portrait ? 25 : 31)] as const : null,
-  };
-}
 
 interface Spark {
   x: number;
@@ -88,6 +74,8 @@ export function ForgeCanvas({
   const pendingRef = useRef<ForgeSnapshot | null>(null);
   const retryRef = useRef<() => void>(() => {});
   const [checkpointError, setCheckpointError] = useState<string | null>(null);
+  const atmosphereRef = useRef<ForgeAtmosphere | null>(null);
+  if (!atmosphereRef.current) atmosphereRef.current = new ForgeAtmosphere();
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -103,6 +91,7 @@ export function ForgeCanvas({
     const sim = simRef.current;
     if (!sim) return;
     const design = snapshot.design;
+    const atmosphere = atmosphereRef.current!;
     let checkpointAcc = 0;
     let waitingForHold = sim.charging || sim.quenching;
     const commit = (checkpoint: ForgeSnapshot): boolean => {
@@ -134,6 +123,26 @@ export function ForgeCanvas({
     let hudAcc = 0;
     let finishedSent = false;
     let running = true;
+    let recoveryElapsed = 1.0;
+    let prevStrikeAnim = 0;
+    let currentFocusX: number | null = null;
+    let strikeVisualZone = sim.targetZone;
+    let pendingImpact: {
+      sparkData: {
+        n: number;
+        x: number;
+        y: number;
+        force: number;
+        isPerfect: boolean;
+      };
+    } | null = null;
+    let activeFlash: {
+      x: number;
+      y: number;
+      isPerfect: boolean;
+      time: number;
+      duration: number;
+    } | null = null;
 
     const resize = () => {
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -151,15 +160,16 @@ export function ForgeCanvas({
       for (let i = 0; i < n; i++) {
         const a = -Math.PI / 2 + (Math.random() - 0.5) * 1.8;
         const sp = 90 + Math.random() * 260 * force;
+        const isScale = Math.random() < 0.32;
         sparks.push({
           x,
           y,
-          vx: Math.cos(a) * sp,
-          vy: Math.sin(a) * sp - 50,
-          life: 0.28 + Math.random() * 0.42,
-          max: 0.7,
-          size: 1.5 + Math.random() * (isPerfect ? 3.5 : 2.5),
-          color: isPerfect && Math.random() > 0.5 ? "#00f2fe" : undefined,
+          vx: Math.cos(a) * (isScale ? sp * 0.55 : sp),
+          vy: Math.sin(a) * (isScale ? sp * 0.55 : sp) - (isScale ? 25 : 50),
+          life: isScale ? 0.38 + Math.random() * 0.35 : 0.28 + Math.random() * 0.42,
+          max: 0.75,
+          size: isScale ? 2.2 + Math.random() * 2.4 : 1.5 + Math.random() * (isPerfect ? 3.5 : 2.5),
+          color: isScale ? "rgba(35, 20, 14, 0.92)" : isPerfect && Math.random() > 0.5 ? "#00f2fe" : undefined,
         });
         if (sparks.length > 200) sparks.shift();
       }
@@ -209,51 +219,81 @@ export function ForgeCanvas({
       inputRef.current.switchZone = undefined;
       inputRef.current.switchHammer = undefined;
 
-      // Audio dispatch
-      if (ev.sfx === "clang") playClang(ev.force ?? 0.6, ev.kind ?? "good", sim.targetZone);
-      if (ev.sfx === "whoosh") playWhoosh();
-      if (ev.sfx === "hiss") {
-        playHiss();
-        const layout = getR4BLayout("quench", canvas.width < canvas.height);
-        emitSteam(35, layout.blade.x, layout.blade.y);
-      }
-      if (ev.sfx === "pull") playPull();
+      // Canonical physical event feedback is never delayed or overwritten by animation.
+      if (ev.sfx === "clang") playClang(ev.force ?? .6, ev.kind ?? "good", sim.targetZone);
       if (ev.sfx === "crack") playCrack();
       if (ev.sfx === "shatter") playShatter();
       if (ev.sfx === "rune") playRuneHum();
-
       if (ev.trauma && shake && !reducedMotion) trauma = Math.min(1, trauma + ev.trauma);
-      if (ev.hitstop && !reducedMotion) hitstop = Math.max(hitstop, ev.hitstop);
+      // Audio dispatch
+      if (ev.sfx === "whoosh") playWhoosh();
+      if (ev.sfx === "hiss") {
+        playHiss();
+        const layout = getForgeLayout("quench", canvas.width < canvas.height, design);
+        emitSteam(35, layout.blade.x, layout.blade.y);
+      }
+      if (ev.sfx === "pull") playPull();
 
       if (ev.kind) {
+        strikeVisualZone = sim.targetZone;
         const force = ev.kind === "weak" ? 0.35 : ev.kind === "hard" ? 1 : 0.7;
-        const baseImpact = getR4BLayout("forge", canvas.width < canvas.height).impact!;
-        const zoneOffsetX = sim.targetZone === "base" ? -70 : sim.targetZone === "tip" ? 95 : 0;
-        const zoneOffsetY = sim.targetZone === "base" ? 14 : sim.targetZone === "tip" ? -18 : 0;
-        emitSparks(
-          ev.kind === "perfect" ? 48 : 26,
-          baseImpact[0] + zoneOffsetX,
-          baseImpact[1] + zoneOffsetY,
-          force,
-          ev.kind === "perfect",
-        );
-
+        const portrait = canvas.width < canvas.height;
+        const blade = getForgeLayout("forge", portrait, design).blade;
+        const [impactX, impactY] = getWorkpieceImpactPoint(blade.x, blade.y, sim.targetZone, portrait, { bladeLength: blade.length, bladeAngle: blade.angle, bladeShape: sim.shape, bladeWarp: sim.warp, bladeQuality: sim.quality, design });
+        pendingImpact = {
+          sparkData: {
+            n: ev.kind === "perfect" ? 48 : 26,
+            x: impactX,
+            y: impactY,
+            force,
+            isPerfect: ev.kind === "perfect",
+          },
+        };
         if (ev.goldReward) {
           playCoinJingle();
-          goldPops.push({
-            text: ev.goldReward.text,
-            x: baseImpact[0] + zoneOffsetX,
-            y: baseImpact[1] + zoneOffsetY - 30,
-            vy: -75,
-            life: 0.95,
-            max: 0.95,
-          });
+          goldPops.push({ text: ev.goldReward.text, x: impactX, y: impactY - 30, vy: -75, life: .95, max: .95 });
         }
+      }
+
+      // Preserve baseline physical dt/hitstop timing; delayed flash/sparks are decorative only.
+      if (ev.hitstop && !reducedMotion) hitstop = Math.max(hitstop, ev.hitstop);
+
+      // Synchronize strike impact feedback to the visual contact point (p >= 0.38)
+      const strikeProgress = sim.strikeAnim > 0 ? 1 - sim.strikeAnim / 0.38 : 1;
+      if (pendingImpact && (sim.done || strikeProgress >= 0.38 || sim.strikeAnim <= 0.04)) {
+        activeFlash = {
+          x: pendingImpact.sparkData.x,
+          y: pendingImpact.sparkData.y,
+          isPerfect: pendingImpact.sparkData.isPerfect,
+          time: 0,
+          duration: pendingImpact.sparkData.isPerfect ? 0.16 : 0.11,
+        };
+        emitSparks(
+          pendingImpact.sparkData.n,
+          pendingImpact.sparkData.x,
+          pendingImpact.sparkData.y,
+          pendingImpact.sparkData.force,
+          pendingImpact.sparkData.isPerfect,
+        );
+        pendingImpact = null;
       }
 
       if (sim.done && !pendingRef.current && !finishedSent) {
         finishedSent = true;
         onFinished(sim);
+      }
+      if (prevStrikeAnim > 0 && sim.strikeAnim <= 0) {
+        recoveryElapsed = 0.0;
+      }
+      prevStrikeAnim = sim.strikeAnim;
+      if (recoveryElapsed < 1.0) {
+        recoveryElapsed = Math.min(1.0, recoveryElapsed + dt / 0.28);
+      }
+
+      // Update active contact flash
+      if (activeFlash) {
+        activeFlash.time += dt;
+        if (activeFlash.time >= activeFlash.duration) activeFlash = null;
       }
 
       // Update particles
@@ -288,7 +328,7 @@ export function ForgeCanvas({
 
       // Continuous steam during quench
       if (sim.phase === "quench" && sim.quenching && Math.random() < 0.4) {
-        const layout = getR4BLayout("quench", canvas.width < canvas.height);
+        const layout = getForgeLayout("quench", canvas.width < canvas.height, design);
         emitSteam(4, layout.blade.x, layout.blade.y);
       }
 
@@ -327,19 +367,28 @@ export function ForgeCanvas({
       const cssH = canvas.height / dpr;
       const scale = Math.max(cssW / VW, cssH / VH);
       const portrait = cssW / cssH < 1;
-      const focusX = getR4BLayout(sim.phase, portrait).focusX;
-      const ox = cssW / 2 - focusX * scale;
+      const targetFocusX = getForgeLayout(sim.phase, portrait, design).focusX;
+      if (currentFocusX === null) currentFocusX = targetFocusX;
+      if (Math.abs(currentFocusX - targetFocusX) > 0.5) {
+        const factor = reducedMotion ? 1 : 1 - Math.exp(-dt * 9.5);
+        currentFocusX += (targetFocusX - currentFocusX) * factor;
+      } else {
+        currentFocusX = targetFocusX;
+      }
+      const ox = cssW / 2 - currentFocusX * scale;
       const oy = (cssH - VH * scale) / 2;
       const shakeAmt = trauma * trauma;
       const sx = shake && !reducedMotion ? Math.sin(time * 47) * 16 * shakeAmt : 0;
       const sy = shake && !reducedMotion ? Math.sin(time * 53 + 1) * 12 * shakeAmt : 0;
+
+      atmosphere.update(dt, reducedMotion);
 
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, cssW, cssH);
       ctx.save();
       ctx.translate(ox + sx, oy + sy);
       ctx.scale(scale, scale);
-      paint(ctx, images, design, sim, sparks, steams, goldPops, time, portrait);
+      paint(ctx, images, design, sim, sparks, steams, goldPops, time, portrait, recoveryElapsed, reducedMotion, atmosphere, activeFlash, strikeVisualZone);
       ctx.restore();
 
       raf = requestAnimationFrame(loop);
@@ -376,6 +425,11 @@ function paint(
   goldPops: GoldPop[],
   time: number,
   portrait: boolean,
+  recoveryProgress: number,
+  reducedMotion: boolean,
+  atmosphere: ForgeAtmosphere,
+  activeFlash: { x: number; y: number; isPerfect: boolean; time: number; duration: number } | null,
+  strikeVisualZone: SimState["targetZone"],
 ) {
   // 1. Dark medieval forge backdrop
   ctx.fillStyle = "#120c08";
@@ -389,10 +443,10 @@ function paint(
 
   // 2. Animated Hearth Fire in the furnace
   if (images.fire) {
-    const fi = Math.floor(time * 9) % 4;
+    const fi = reducedMotion ? 0 : Math.floor(time * 9) % 4;
     ctx.save();
     ctx.globalCompositeOperation = "lighter";
-    const flicker = 0.75 + Math.sin(time * 8.5) * 0.12;
+    const flicker = reducedMotion ? .75 : 0.75 + Math.sin(time * 8.5) * 0.12;
     ctx.globalAlpha = flicker;
     drawSheetFrame(ctx, images.fire, 2, 2, fi, 95, 260, 240, 240);
     // Warm fire glow on surrounding stone
@@ -403,21 +457,48 @@ function paint(
     ctx.fillStyle = fg;
     ctx.fillRect(0, 150, 420, 450);
     ctx.restore();
+
+    // Ambient convective ember motes drifting up from hearth
+    atmosphere.drawAmbientEmbers(ctx);
   }
 
-  const layout = getR4BLayout(sim.phase, portrait);
+  const layout = getForgeLayout(sim.phase, portrait, design);
   const { anvil, blade } = layout;
   const onAnvil = sim.phase === "forge";
+
+  const visibleZone = sim.strikeAnim > 0 ? strikeVisualZone : sim.targetZone;
+  const motion = calculateForgeMotion({
+    phase: sim.phase,
+    charging: sim.charging,
+    force: sim.force,
+    strikeAnim: sim.strikeAnim,
+    targetZone: visibleZone,
+    time,
+    bladeX: blade.x,
+    bladeY: blade.y,
+    bladeAngle: blade.angle,
+    bladeLength: blade.length,
+    bladeShape: sim.shape,
+    bladeWarp: sim.warp,
+    bladeQuality: sim.quality,
+    design,
+    isPortrait: portrait,
+    recoveryProgress,
+    reducedMotion,
+  });
+
+  const anvilY = anvil.y + motion.anvilShockY;
   const bladeX = blade.x;
-  const bladeY = blade.y;
+  const bladeY = blade.y + motion.bladeDeflectionY;
   const heatBoost = sim.heat;
 
   // 3. Render Anvil (if in forge phase or quench)
   if (sim.phase !== "heat") {
+    atmosphere.drawAnvilFloorShadow(ctx, anvil.x, anvilY, anvil.size);
     if (images.r4bAnvil) {
-      ctx.drawImage(images.r4bAnvil, anvil.x, anvil.y, anvil.size, anvil.size);
+      ctx.drawImage(images.r4bAnvil, anvil.x, anvilY, anvil.size, anvil.size);
     } else if (images.anvil) {
-      ctx.drawImage(images.anvil, anvil.x, anvil.y, anvil.size, anvil.size);
+      ctx.drawImage(images.anvil, anvil.x, anvilY, anvil.size, anvil.size);
     }
   }
 
@@ -436,25 +517,9 @@ function paint(
 
   // 5. Workpiece Contact Shadow & Thermal Cast on Anvil
   if (onAnvil) {
-    ctx.save();
-    ctx.translate(bladeX, bladeY + 8);
-    ctx.rotate(blade.angle);
-    ctx.fillStyle = "rgba(6,3,1,0.52)";
-    ctx.beginPath();
-    ctx.ellipse(blade.length * 0.35, 2, blade.length * 0.35, 12, 0, 0, Math.PI * 2);
-    ctx.fill();
-
-    // Incandescent anvil face thermal cast
-    if (heatBoost > 0.25) {
-      ctx.globalCompositeOperation = "lighter";
-      const castG = ctx.createRadialGradient(blade.length * 0.35, 0, 8, blade.length * 0.35, 0, blade.length * 0.45);
-      castG.addColorStop(0, `rgba(255, 120, 20, ${heatBoost * 0.38})`);
-      castG.addColorStop(0.6, `rgba(200, 50, 10, ${heatBoost * 0.16})`);
-      castG.addColorStop(1, "rgba(0,0,0,0)");
-      ctx.fillStyle = castG;
-      ctx.fillRect(0, -20, blade.length * 0.8, 40);
-    }
-    ctx.restore();
+    const contactLength = getBladeGeometry(design, blade.length, sim.shape, sim.quality, sim.warp).bladeLen;
+    atmosphere.drawBladeContactShadow(ctx, bladeX, bladeY, contactLength, blade.angle);
+    atmosphere.drawAnvilThermalCast(ctx, bladeX, bladeY, contactLength, blade.angle, heatBoost, time, reducedMotion);
   }
 
   // 6. Blacksmith Tongs (Tenaz) holding the workpiece tang
@@ -474,6 +539,8 @@ function paint(
     broken: sim.broken,
     runicCharge: sim.runicCharge,
     physicalProfile: sim.physicalProfile,
+    targetZone: sim.targetZone,
+    zoneProgress: sim.zoneProgress,
   });
 
   // 8. Quench Bath Trough & Water
@@ -491,7 +558,7 @@ function paint(
     // Water surface turbulence and boiling foam
     if (sim.quenching) {
       ctx.globalCompositeOperation = "lighter";
-      const bubbleTime = time * 14;
+      const bubbleTime = reducedMotion ? 0 : time * 14;
       for (let b = 0; b < 18; b++) {
         const bx = 890 + ((b * 41 + Math.sin(bubbleTime + b) * 18) % 360);
         const by = 250 + ((b * 31 + bubbleTime * 12) % 200);
@@ -502,18 +569,13 @@ function paint(
       }
     }
     ctx.restore();
+
+    // Fluidic waterline meniscus ripples at trough surface
+    drawQuenchWaterSurface(ctx, 860, 220, 420, time, sim.quenching, reducedMotion);
   }
 
-  // 9. Rising Steam Particles (Quench)
-  for (const st of steams) {
-    const a = (st.life / st.max) * st.alpha;
-    ctx.save();
-    ctx.fillStyle = `rgba(240, 245, 255, ${a})`;
-    ctx.beginPath();
-    ctx.arc(st.x, st.y, st.size, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.restore();
-  }
+  // 9. Rising Volumetric Steam Clouds (Quench)
+  drawVolumetricSteam(ctx, steams);
 
   // 10. Flying Sparks & Hot Scale
   for (const p of sparks) {
@@ -524,13 +586,29 @@ function paint(
     ctx.fill();
   }
 
-  // Spark burst sprite sheet overlay
+  // Spark burst sprite sheet overlay (synchronized with physical hammer contact)
   if (sim.sparkAnim > 0 && images.sparks) {
-    const fi = Math.min(3, Math.floor((1 - sim.sparkAnim / 0.42) * 4));
-    ctx.save();
-    ctx.globalCompositeOperation = "lighter";
-    drawSheetFrame(ctx, images.sparks, 2, 2, fi, bladeX - 90, bladeY - 110, 210, 210);
-    ctx.restore();
+    const strikeProgress = sim.strikeAnim > 0 ? 1 - sim.strikeAnim / 0.38 : 1;
+    if (strikeProgress >= 0.38) {
+      const sparkProgress = Math.min(1, (strikeProgress - 0.38) / 0.58);
+      const fi = Math.min(3, Math.floor(sparkProgress * 4));
+      ctx.save();
+      ctx.globalCompositeOperation = "lighter";
+      const [impactX, impactY] = getWorkpieceImpactPoint(bladeX, bladeY, visibleZone, portrait, { bladeLength: blade.length, bladeAngle: blade.angle, bladeShape: sim.shape, bladeWarp: sim.warp, bladeQuality: sim.quality, design });
+      drawSheetFrame(ctx, images.sparks, 2, 2, fi, impactX - 105, impactY - 105, 210, 210);
+      ctx.restore();
+    }
+  }
+
+  // 10c. Visceral Contact Flash & Kinetic Shockwave Ring
+  if (activeFlash && !reducedMotion) {
+    drawContactFlash(
+      ctx,
+      activeFlash.x,
+      activeFlash.y,
+      activeFlash.time / activeFlash.duration,
+      activeFlash.isPerfect,
+    );
   }
 
   // 10b. Floating Real-time Strike Gold Rewards
@@ -548,7 +626,7 @@ function paint(
 
   // 11. Blacksmith Hand & Hammer
   if (onAnvil && sim.phase === "forge" && !sim.broken) {
-    drawHand(ctx, images, sim, time, bladeX, bladeY);
+    drawHand(ctx, images, motion);
   }
 
   // 12. Broken Sword Failure Overlay
@@ -639,42 +717,22 @@ function drawTongs(ctx: CanvasRenderingContext2D, x: number, y: number, angle: n
 function drawHand(
   ctx: CanvasRenderingContext2D,
   images: GameImages,
-  sim: SimState,
-  time: number,
-  bladeX: number,
-  bladeY: number,
+  motion: import("./visuals/forgeMotion").ForgeMotionState,
 ) {
   const size = 420;
-  const zoneOffsetX = sim.targetZone === "base" ? -75 : sim.targetZone === "tip" ? 95 : 0;
-  const zoneOffsetY = sim.targetZone === "base" ? 14 : sim.targetZone === "tip" ? -18 : 0;
-  // Position hammer so its striking head lands squarely on the anvil workpiece zone
-  const hx = bladeX - 105 + zoneOffsetX;
-  const hy = bladeY - 265 + zoneOffsetY;
-
-  if (sim.strikeAnim > 0 && images.strike) {
-    const t = 1 - sim.strikeAnim / 0.38;
-    const frame = Math.min(5, Math.floor(t * 6));
-    drawSheetFrame(ctx, images.strike, 3, 2, frame, hx, hy, size, size * 0.66);
-    featherShoulder(ctx, hx, hy, size);
-    return;
-  }
-
-  const charge = sim.charging ? sim.force : 0;
-  const bob = Math.sin(time * 2.2) * 3;
   ctx.save();
-  const pivotX = hx + size * 0.78;
-  const pivotY = hy + size * 0.18;
+  const pivotX = motion.x + size * 0.78;
+  const pivotY = motion.y + size * 0.22;
   ctx.translate(pivotX, pivotY);
-  ctx.rotate(-charge * 0.22 + bob * 0.01);
+  ctx.rotate(motion.rotation);
   ctx.translate(-pivotX, -pivotY);
 
   if (images.strike) {
-    // Frame 0 of hand-strike is the authentic high ready stance with hammer raised!
-    drawSheetFrame(ctx, images.strike, 3, 2, 0, hx, hy, size, size * 0.66);
+    drawSheetFrame(ctx, images.strike, 3, 2, motion.frame, motion.x, motion.y, size, size);
   } else if (images.hand) {
-    ctx.drawImage(images.hand, hx, hy, size, size);
+    ctx.drawImage(images.hand, motion.x, motion.y, size, size);
   }
-  featherShoulder(ctx, hx, hy, size);
+  featherShoulder(ctx, motion.x, motion.y, size);
   ctx.restore();
 }
 
@@ -682,7 +740,7 @@ function featherShoulder(ctx: CanvasRenderingContext2D, hx: number, hy: number, 
   // Soft atmospheric feather over the cut shoulder edge so it emerges seamlessly from forge shadow
   ctx.save();
   const cx = hx + size * 0.88;
-  const cy = hy + size * 0.15;
+  const cy = hy + size * 0.22;
   const fade = ctx.createRadialGradient(cx, cy, 12, cx, cy, 80);
   fade.addColorStop(0, "rgba(18, 12, 8, 0.95)");
   fade.addColorStop(0.55, "rgba(18, 12, 8, 0.6)");

@@ -1,0 +1,66 @@
+{
+  "base": "74b0065415f72b675bbd9b0242f6640842953dc4",
+  "normalization": "CRLF to LF only",
+  "checks": [
+    {
+      "path": "src/game/sim.ts",
+      "unchanged": true,
+      "normalized_sha256": "e1de0338b9382bff8cfb7852d9b6a36a5ea879809c7ce9ed2235f27a742d2b46"
+    },
+    {
+      "path": "src/game/types.ts",
+      "unchanged": true,
+      "normalized_sha256": "590c55881c2467f4a5c9998afa413a2a0dae8dba1f95d36a38b0c4d0c44b51af"
+    },
+    {
+      "path": "src/game/save.ts",
+      "unchanged": true,
+      "normalized_sha256": "c46df747bb3926cac65c640714bd825b135fcd0c4fe159077bab8956eb0682d7"
+    },
+    {
+      "path": "src/game/transactions.ts",
+      "unchanged": true,
+      "normalized_sha256": "1be6dc2769309960d3e82723d91a7d8db15210ddbb700e53fb708e6b540ca359"
+    },
+    {
+      "path": "src/game/GameApp.tsx",
+      "unchanged": true,
+      "normalized_sha256": "8aa198f2719f280f5864e1f065d9e75e1a8f76f37257dc4d833f4560ab2d08ef"
+    },
+    {
+      "path": "src/game/forgeOnboarding.ts",
+      "unchanged": true,
+      "normalized_sha256": "201fc1e14be1f03a3dab371d18f750215d92011984031acb48de29a85696ac55"
+    },
+    {
+      "path": "src/game/screens/ForgeHud.tsx",
+      "unchanged": true,
+      "normalized_sha256": "1328c54a66615750df6395d29938c2f4572aa1d982fb524ee7f8aeb813b1354a"
+    },
+    {
+      "path": "src/game/screens/DesignScreen.tsx",
+      "unchanged": true,
+      "normalized_sha256": "f771a1e7fe3fd9b589011d0290adacd1a8e44b14d670ceab0d09c29e12fa778e"
+    },
+    {
+      "path": "src/game/screens/ShopScreen.tsx",
+      "unchanged": true,
+      "normalized_sha256": "e7985bdcd1469fc61c70d66f7f4714a5ad3260fa9613bcfcb118d769025498c8"
+    },
+    {
+      "path": "src/game/screens/CraftScreen.tsx",
+      "unchanged": true,
+      "normalized_sha256": "ab087a4040abf2fae08d768a0b6a155ab92e8a1f07a86941805d83397e61fcf3"
+    },
+    {
+      "path": "src/game/screens/CollectionScreen.tsx",
+      "unchanged": true,
+      "normalized_sha256": "befce92b2a67706c7498eb2e62f2f26f01438c8f194e5bf5c7d610e9e801e44e"
+    },
+    {
+      "path": "src/game/catalog.ts",
+      "unchanged": true,
+      "normalized_sha256": "6d4c6cc5eb9bc0d7fc6cce0b207158f33306d7e73b49b661c634f277cc833eeb"
+    }
+  ]
+}

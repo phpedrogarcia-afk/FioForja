@@ -1,0 +1,32 @@
+✔ INT-01 raw portrait contact stays within actual 117.8-unit billet (1.0885ms)
+✔ INT-01 hammer tracks blade during impact deflection (0.3339ms)
+✔ INT-01 reduced-motion quench line remains static over time (0.8349ms)
+✖ INT-01 deformed long-blade tip contacts the actual curved contour (0.6041ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 3
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 110.7481
+
+✖ failing tests:
+
+test at src\game\visuals\forgeIntegration.test.ts:30:1
+✖ INT-01 deformed long-blade tip contacts the actual curved contour (0.6041ms)
+  AssertionError [ERR_ASSERTION]: contact 11.542056243244927 outside actual Bezier contour
+      at TestContext.<anonymous> (file:///C:/Users/phped/.codex/worktrees/living-forge-integration-int01/FioForja/src/game/visuals/forgeIntegration.test.ts:34:9)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1397:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:969:18)
+      at Test.postRun (node:internal/test_runner/test:1537:19)
+      at Test.run (node:internal/test_runner/test:1462:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:969:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: false,
+    expected: true,
+    operator: '==',
+    diff: 'simple'
+  }

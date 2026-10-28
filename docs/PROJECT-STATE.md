@@ -1,3 +1,5 @@
+**INT-01 — 28/10/2026:** [integração visual candidata](../experiments/INT-01/README.md) sobre ECO-01 `74b0065` (contém M04A). Aproveita Forja Viva com reparos de contato, enquadramento e movimento reduzido. 533 testes/526 PASS/7 SKIP; APK experimental 0.2.10/código12 separado do padrão 0.2.8. Android PARTIAL; Poco e aceitação humana pendentes. Sem merge/push. Os registros abaixo mantêm seus envelopes históricos.
+
 ## ECO-01 — 28/10/2026
 Correção experimental em `codex/broken-blade-reward-eco01`, baseada na M04A `0f41576`: quebra real gera oferta de venda de 2 sucatas por ouro, persistida e resgatável uma vez; vender e reciclar são alternativas. Mantém fórmula implementada 15–30 e registra divergência com cânone 15–25; sem quatro cartas em quebra física. Ver [política e limites](specs/broken-blade-salvage.md). Sem alteração de simulação, Canvas ou APK do Poco.
 

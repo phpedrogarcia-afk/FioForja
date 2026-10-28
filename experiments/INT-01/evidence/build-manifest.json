@@ -1,0 +1,77 @@
+{
+  "base": "74b0065415f72b675bbd9b0242f6640842953dc4",
+  "apk_sha256": "dc560b23f241d6eb3e01e881c809ddb74bbc130318b07f5078d45de46b1e029f",
+  "compiled_bundle_matches_apk": [
+    {
+      "asset": "assets/public/index.html",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/assets/index-BxYItyyN.css",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/assets/index-DlrN4G-7.js",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/assets/web-toHQ0B4P.js",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/anvil.png",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/bg-forge.jpg",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/fire.png",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/forge-action.jpg",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/hand-strike.png",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/hand.png",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/inspection-velvet.jpg",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/rewards-chest.jpg",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/sparks.png",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/experimental/r4b-anvil.png",
+      "equal": true
+    },
+    {
+      "asset": "assets/public/game/experimental/r4b-forge-bg.png",
+      "equal": true
+    }
+  ],
+  "source_sha256": {
+    "src/game/ForgeCanvas.tsx": "d0eddabe20b4f7f4645df667af12b2f03cf2dff19e68c2c830e57b367c408541",
+    "src/game/swordDraw.ts": "9f46ac7b759247295916b0e2bb9484cee2e9776dfac450b3c89853fbf4504238",
+    "src/game/visuals/forgeAtmosphere.ts": "e857c18b0ff8c51963ea0973d17520c1c04937b74668d9c2bed7171bfe5f32d9",
+    "src/game/visuals/forgeEffects.ts": "484980292574a7c300a92748ffad02b5fff76d5c79d58cac5964fd8611ac20cf",
+    "src/game/visuals/forgeLayout.ts": "7d7f19aced53832cb51ea2c2ad5006eeb71f0597596d3cfd22cdbc84795909cf",
+    "src/game/visuals/forgeMetallurgy.ts": "884bebd114d4dc9dc65fdab79affd1777a40f0a4ed4c62b600748825f2ca2d77",
+    "src/game/visuals/forgeMotion.ts": "055580b402d3afebddb050bc2601c5399eee48586b98e7a48e89c8830a2c3dfe",
+    "src/game/visuals/workpieceGeometry.ts": "806d6c437656756564d79d309ff4848a9b41f5906bb7c990da8a069b915dab2e"
+  },
+  "note": "source tree before final documentation commit; metallurgy comment changed after package but compiled behavior unaffected"
+}

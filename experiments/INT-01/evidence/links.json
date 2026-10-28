@@ -1,0 +1,382 @@
+[
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/preserved-contracts.json",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "red.txt",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "red-warp.txt",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "green.txt",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "tests-final.txt",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/checks.json",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/render-checks.json",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/other-screens.json",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/renderer-profiles.jpg",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/checks-post-shadow.json",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/checks-bad-strike.json",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/before-rest-392x819.jpg",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/after-rest-392x819.jpg",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/after-quench-819x392.jpg",
+    "exists": true
+  },
+  {
+    "source": "experiments\\INT-01\\README.md",
+    "target": "evidence/android-checks.json",
+    "exists": true
+  },
+  {
+    "source": ".project-intelligence\\experiments\\INT-01.md",
+    "target": "../../experiments/INT-01/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/INT-01/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/forge-onboarding.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/M04A-first-forge/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/preparation.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/M03A-choice-to-anvil/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/preparation.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/M03A-intuitive-preparation/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "DECISIONS.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "DECISIONS.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/mobile-ux-v1/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../.project-intelligence/experiments/CODEX08-review.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "CONSTITUTION.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "PROJECT-STATE.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "INVARIANTS.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "DECISIONS.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "GLOSSARY.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "HANDOFF-CODEX.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "canon/estetica.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "canon/galeria.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "canon/fusao-hibrida.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "canon/loot-drops.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "canon/economia.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/weapon-attributes-and-rarity.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/save-persistence-v5.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/audio-signatures.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/weapon-identity-model.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/weapon-visual-dna.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/finished-weapon-state.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/android-apk.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/mobile-navigation.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/shop.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/collection.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "specs/android-apk.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/mobile-core-integration/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/M03-cross-agent-integration/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "HANDOFF-DEEPSEEK-WEAPON-DNA.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\AI-START-HERE.md",
+    "target": "../experiments/M02-weapon-dna/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/INT-01/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "specs/broken-blade-salvage.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "specs/forge-onboarding.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M04A-first-forge/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M03A-choice-to-anvil/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "specs/preparation.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M03A-intuitive-preparation/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M03A-intuitive-preparation/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "specs/preparation.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M02B-shop-categories/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M02A-shop-essential/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M02A-shop-essential/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../.project-intelligence/experiments/CODEX08-review.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/CODEX08-review/android-summary.json",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/CODEX08-review/poco-summary.json",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "DECISIONS.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/mobile-ux-v1/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "specs/android-apk.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M03-cross-agent-integration/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "../experiments/M03-cross-agent-integration/README.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "canon/estetica.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "canon/galeria.md",
+    "exists": true
+  },
+  {
+    "source": "docs\\PROJECT-STATE.md",
+    "target": "DECISIONS.md",
+    "exists": true
+  }
+]

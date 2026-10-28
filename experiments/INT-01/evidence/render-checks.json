@@ -1,0 +1,3686 @@
+{
+  "contacts": [
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 19.773436800000002,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 49.433592000000004,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 77.11640352,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 19.773436800000002,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 49.433592000000004,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 77.11640352,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 19.773436800000002,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 49.433592000000004,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 77.11640352,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 23.72812416,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 59.3203104,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 92.539684224,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 23.72812416,
+      "y": 0.22035735922239041
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 59.3203104,
+      "y": 0.6627616597441102
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 92.539684224,
+      "y": 1.078846130937337
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 23.72812416,
+      "y": 0.4355901286954227
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 59.3203104,
+      "y": 1.310110257633708
+    },
+    {
+      "profile": "short",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 92.539684224,
+      "y": 2.132602816969156
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 40.01519184000001,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 100.03797960000001,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 156.05924817600004,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 40.01519184000001,
+      "y": 3.261074097789823
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 100.03797960000001,
+      "y": 9.375007445029913
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 156.05924817600004,
+      "y": 13.730437387548385
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 40.01519184000001,
+      "y": 6.446309263072907
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 100.03797960000001,
+      "y": 18.531991461105644
+    },
+    {
+      "profile": "short",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 156.05924817600004,
+      "y": 27.141562277711927
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 52.035360000000004,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 130.0884,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 202.93790400000003,
+      "y": 0
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 52.035360000000004,
+      "y": 3.4056240240857
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 130.0884,
+      "y": 9.442119942046702
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 202.93790400000003,
+      "y": 13.730437387548385
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 52.035360000000004,
+      "y": 6.732047489471732
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 130.0884,
+      "y": 18.664655699394643
+    },
+    {
+      "profile": "short",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 202.93790400000003,
+      "y": 27.141562277711927
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 25.35056,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 63.376400000000004,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 98.86718400000001,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 25.35056,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 63.376400000000004,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 98.86718400000001,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 25.35056,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 63.376400000000004,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 98.86718400000001,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 30.420671999999996,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 76.05167999999999,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 118.6406208,
+      "y": 0
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 30.420671999999996,
+      "y": 0.23317966006831714
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 76.05167999999999,
+      "y": 0.6688852975178845
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 118.6406208,
+      "y": 1.0788461309373374
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 30.420671999999996,
+      "y": 0.46093653734434703
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 76.05167999999999,
+      "y": 1.3222151230004697
+    },
+    {
+      "profile": "long",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 118.6406208,
+      "y": 2.1326028169691558
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 51.301528,
+      "y": 0.053179285437814805
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 128.25382,
+      "y": 0.11150392446090862
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 200.0759592,
+      "y": -0.5903064017101971
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 51.301528,
+      "y": 4.3707133997392855
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 128.25382,
+      "y": 12.794076123940885
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 200.0759592,
+      "y": 18.46258904957544
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 51.301528,
+      "y": 8.587839743940723
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 128.25382,
+      "y": 25.18170478389807
+    },
+    {
+      "profile": "long",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 200.0759592,
+      "y": 37.07239390897071
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 66.712,
+      "y": 0.07600527495047782
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 166.78,
+      "y": 0.15435236991911339
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 260.1768,
+      "y": -0.7997958137377759
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 66.712,
+      "y": 4.499824454608795
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 166.78,
+      "y": 12.854697795917632
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 260.1768,
+      "y": 18.253827066900563
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 66.712,
+      "y": 8.820764118461106
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 166.78,
+      "y": 25.25968635154409
+    },
+    {
+      "profile": "long",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 260.1768,
+      "y": 36.86434243868685
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 29.913660800000002,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 74.784152,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 116.66327712000002,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 29.913660800000002,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 74.784152,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 116.66327712000002,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 29.913660800000002,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 74.784152,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 116.66327712000002,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 35.89639296,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 89.7409824,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 139.995932544,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 35.89639296,
+      "y": 0.2399539542333642
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 89.7409824,
+      "y": 0.6721204509111964
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 139.995932544,
+      "y": 1.0788461309373378
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 35.89639296,
+      "y": 0.4743275839496732
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 89.7409824,
+      "y": 1.3286101936616674
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 139.995932544,
+      "y": 2.132602816969155
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 60.53580304,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 151.3395076,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 236.08963185599998,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 60.53580304,
+      "y": 0.6165440808981648
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 151.3395076,
+      "y": 9.864705919101834
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 236.08963185599998,
+      "y": 18.496323051676153
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 60.53580304,
+      "y": 1.2187499273568383
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 151.3395076,
+      "y": 19.500000072643157
+    },
+    {
+      "profile": "claymore",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 236.08963185599998,
+      "y": 36.56249905563891
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 78.72016,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 196.8004,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 307.008624,
+      "y": 0
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 78.72016,
+      "y": 0.6165440808981657
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 196.8004,
+      "y": 9.864705919101834
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 307.008624,
+      "y": 18.496323051676153
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 78.72016,
+      "y": 1.2187499273568392
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 196.8004,
+      "y": 19.50000007264316
+    },
+    {
+      "profile": "claymore",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 307.008624,
+      "y": 36.56249905563891
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 23.3225152,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 58.306288,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 90.95780928,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 23.3225152,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 58.306288,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 90.95780928,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 23.3225152,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 58.306288,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 90.95780928,
+      "y": 0
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 27.987018239999998,
+      "y": 0.015103408245187744
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 69.9675456,
+      "y": 0.04394083265086213
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 109.149371136,
+      "y": 0.07107072390711044
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 27.987018239999998,
+      "y": 0.2443715604956722
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 69.9675456,
+      "y": 0.7109580612569344
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 109.149371136,
+      "y": 1.1499168548444478
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 27.987018239999998,
+      "y": 0.4683078952519599
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 69.9675456,
+      "y": 1.362463261290773
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 109.149371136,
+      "y": 2.203673540876266
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 47.19740576000001,
+      "y": 1.6169930832172832
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 117.99351440000001,
+      "y": 4.537513632278889
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 184.06988246400002,
+      "y": 5.504630744941764
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 47.19740576000001,
+      "y": 5.456998290223172
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 117.99351440000001,
+      "y": 15.313117224227621
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 184.06988246400002,
+      "y": 22.58957795293644
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 47.19740576000001,
+      "y": 9.207701050554505
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 117.99351440000001,
+      "y": 25.83812538380545
+    },
+    {
+      "profile": "falchion",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 184.06988246400002,
+      "y": 39.27720080725683
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 61.375040000000006,
+      "y": 2.4641083053280948
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 153.4376,
+      "y": 6.714262553482655
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 239.36265600000002,
+      "y": 8.321105097356092
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 61.375040000000006,
+      "y": 6.43018570195561
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 153.4376,
+      "y": 17.521127194046365
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 239.36265600000002,
+      "y": 25.406052305350766
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 61.375040000000006,
+      "y": 10.30402874052202
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 153.4376,
+      "y": 28.076669401108592
+    },
+    {
+      "profile": "falchion",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 239.36265600000002,
+      "y": 42.09367515967115
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 26.8715936,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 67.178984,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 104.79921504,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 26.8715936,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 67.178984,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 104.79921504,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 26.8715936,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 67.178984,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 104.79921504,
+      "y": 0
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 32.245912319999995,
+      "y": 0.03876256532422495
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 80.61478079999999,
+      "y": 0.11019851357196275
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 125.75905804799999,
+      "y": 0.1774193071449237
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 32.245912319999995,
+      "y": 0.2744688382107823
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 80.61478079999999,
+      "y": 0.7802904100815451
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 125.75905804799999,
+      "y": 1.256265438082261
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 32.245912319999995,
+      "y": 0.5046935698674204
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 80.61478079999999,
+      "y": 1.4347987741141606
+    },
+    {
+      "profile": "saber",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 125.75905804799999,
+      "y": 2.3100221241140795
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 54.37961968,
+      "y": 2.1402572939875135
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 135.9490492,
+      "y": 6.237783390091667
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 212.080516752,
+      "y": 8.4144887237998
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 54.37961968,
+      "y": 6.554904626245044
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 135.9490492,
+      "y": 20.263466705992947
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 212.080516752,
+      "y": 31.881515204372626
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 54.37961968,
+      "y": 10.86688574147333
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 135.9490492,
+      "y": 33.96297134012909
+    },
+    {
+      "profile": "saber",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 212.080516752,
+      "y": 54.80279688307167
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 70.71472,
+      "y": 3.5057975380810906
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 176.7868,
+      "y": 10.128245725364073
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 275.787408,
+      "y": 14.165086546295116
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 70.71472,
+      "y": 8.029933760750387
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 176.7868,
+      "y": 24.182361845256967
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 275.787408,
+      "y": 37.63546769754277
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 70.71472,
+      "y": 12.448857513125049
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 176.7868,
+      "y": 37.9096380553849
+    },
+    {
+      "profile": "saber",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 275.787408,
+      "y": 60.56002603131954
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 27.3786048,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 68.446512,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 106.77655872,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 27.3786048,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 68.446512,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 106.77655872,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 27.3786048,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 68.446512,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 106.77655872,
+      "y": 0
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 32.854325759999995,
+      "y": 0.033528076658629224
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 82.13581439999999,
+      "y": 0.09505682878231125
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 128.13187046399997,
+      "y": 0.1529565579739982
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 32.854325759999995,
+      "y": 0.27001114256994363
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 82.13581439999999,
+      "y": 0.7655196929401393
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 128.13187046399997,
+      "y": 1.2318026889113352
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 32.854325759999995,
+      "y": 0.5009946022972747
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 82.13581439999999,
+      "y": 1.4203903974663907
+    },
+    {
+      "profile": "katana",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 128.13187046399997,
+      "y": 2.285559374943154
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 55.40565024,
+      "y": 1.7913510618536734
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 138.5141256,
+      "y": 5.425012819259887
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 216.082035936,
+      "y": 7.277406337856975
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 55.40565024,
+      "y": 6.7428172649647
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 138.5141256,
+      "y": 20.87771376905168
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 216.082035936,
+      "y": 33.265460726886644
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 55.40565024,
+      "y": 11.579133091259191
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 138.5141256,
+      "y": 35.97104958047623
+    },
+    {
+      "profile": "katana",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 216.082035936,
+      "y": 58.64914175803191
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 72.04896000000001,
+      "y": 3.0016176736477527
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 180.1224,
+      "y": 8.922869082014419
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 280.990944,
+      "y": 12.49092796048232
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 72.04896000000001,
+      "y": 8.073114091321559
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 180.1224,
+      "y": 24.402355744136482
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 280.990944,
+      "y": 38.481254206945465
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 72.04896000000001,
+      "y": 13.02666873184016
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 180.1224,
+      "y": 39.52185434434874
+    },
+    {
+      "profile": "katana",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 280.990944,
+      "y": 63.867154261630404
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 26.364582400000003,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 65.911456,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 102.82187136,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 26.364582400000003,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 65.911456,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 102.82187136,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 26.364582400000003,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 65.911456,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 102.82187136,
+      "y": 0
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 31.63749888,
+      "y": 0.011661788031128495
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 79.0937472,
+      "y": 0.033248316567558334
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 123.386245632,
+      "y": 0.05356054555318446
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 31.63749888,
+      "y": 0.2465599722682832
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 79.0937472,
+      "y": 0.7029542973154963
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 123.386245632,
+      "y": 1.1324066764905218
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 31.63749888,
+      "y": 0.475995408034807
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 79.0937472,
+      "y": 1.3570857203716216
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 123.386245632,
+      "y": 2.18616336252234
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 53.35358912000001,
+      "y": 0.022140907416586142
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 133.3839728,
+      "y": 1.0398431417743925
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 208.07899756800003,
+      "y": 1.11930034306444
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 53.35358912000001,
+      "y": 2.8367821703933114
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 133.3839728,
+      "y": 11.46727092865361
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 208.07899756800003,
+      "y": 18.43022407958664
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 53.35358912000001,
+      "y": 5.585966659812438
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 133.3839728,
+      "y": 21.65220039490773
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 208.07899756800003,
+      "y": 35.338568194329255
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 69.38048,
+      "y": 0.11858643326890661
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 173.4512,
+      "y": 1.778461577726624
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 270.583872,
+      "y": 2.1243066786660867
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 69.38048,
+      "y": 2.980852924132015
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 173.4512,
+      "y": 12.214150604170316
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 270.583872,
+      "y": 19.435451014232378
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 69.38048,
+      "y": 5.776555077998308
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 173.4512,
+      "y": 22.40714918813858
+    },
+    {
+      "profile": "elven_blade",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 270.583872,
+      "y": 36.34401059780875
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 28.8996384,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 72.249096,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 112.70858976,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 28.8996384,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 72.249096,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 112.70858976,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 28.8996384,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 72.249096,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.16,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 112.70858976,
+      "y": 0
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 34.679566079999994,
+      "y": 0.0064934280078787765
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 86.69891519999999,
+      "y": 0.018271285946116933
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 135.250307712,
+      "y": 0.02935529900511069
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 34.679566079999994,
+      "y": 0.24513551036582726
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 86.69891519999999,
+      "y": 0.6897652518834496
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 135.250307712,
+      "y": 1.108201429942448
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 34.679566079999994,
+      "y": 0.4782277768549861
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 86.69891519999999,
+      "y": 1.3456430790780525
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.3,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 135.250307712,
+      "y": 2.161958115974266
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 58.48374192,
+      "y": 2.6291592902794036e-8
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 146.2093548,
+      "y": 0.4268707072782618
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 228.086593488,
+      "y": 0.8252833674046389
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 58.48374192,
+      "y": 3.189133703784819e-7
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 146.2093548,
+      "y": 8.541386594479093
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 228.086593488,
+      "y": 16.513347415992918
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 58.48374192,
+      "y": 5.629943888862954e-7
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 146.2093548,
+      "y": 16.46719280988456
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 0.58,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 228.086593488,
+      "y": 31.836572765776808
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0,
+      "zone": "base",
+      "inside": true,
+      "x": 76.05168,
+      "y": 4.5330335041171566e-8
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0,
+      "zone": "mid",
+      "inside": true,
+      "x": 190.1292,
+      "y": 0.7359839780659669
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0,
+      "zone": "tip",
+      "inside": true,
+      "x": 296.601552,
+      "y": 1.4229023575942037
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "base",
+      "inside": true,
+      "x": 76.05168,
+      "y": 3.4802948967183056e-7
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "mid",
+      "inside": true,
+      "x": 190.1292,
+      "y": 8.850499865266803
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0.48,
+      "zone": "tip",
+      "inside": true,
+      "x": 296.601552,
+      "y": 17.110966406182484
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "base",
+      "inside": true,
+      "x": 76.05168,
+      "y": 5.921105099560009e-7
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "mid",
+      "inside": true,
+      "x": 190.1292,
+      "y": 16.776306080672263
+    },
+    {
+      "profile": "relic_blade",
+      "shape": 1,
+      "warp": 0.9,
+      "zone": "tip",
+      "inside": true,
+      "x": 296.601552,
+      "y": 32.43419175596638
+    }
+  ],
+  "viewport": [
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "short",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 292.7025022923418,
+          "y": 403.4595607405168
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "short",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 285.0748451779373,
+          "y": 494.277464547033
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "long",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 346.20099246855466,
+          "y": 389.22780990381324
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "long",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 337.11265828400974,
+          "y": 507.0119865868227
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "claymore",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 346.20099246855466,
+          "y": 389.22780990381324
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "claymore",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 337.11265828400974,
+          "y": 507.0119865868227
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "falchion",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 342.84568646447156,
+          "y": 390.1203935799828
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "falchion",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 333.8489626885071,
+          "y": 506.21330576202746
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "saber",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 346.20099246855466,
+          "y": 389.22780990381324
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "saber",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 337.11265828400974,
+          "y": 507.0119865868227
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "katana",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 346.20099246855466,
+          "y": 389.22780990381324
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "katana",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 337.11265828400974,
+          "y": 507.0119865868227
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "elven_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 346.20099246855466,
+          "y": 389.22780990381324
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "elven_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 337.11265828400974,
+          "y": 507.0119865868227
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "relic_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 13.333333333333371,
+          "y": 477.77777777777777
+        },
+        {
+          "x": 346.20099246855455,
+          "y": 389.22780990381324
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "profile": "relic_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 13.333333333333258,
+          "y": 427.77777777777777
+        },
+        {
+          "x": 337.11265828400974,
+          "y": 507.0119865868227
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "short",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 311.3791867217849,
+          "y": 413.04172530810405
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "short",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 303.5703727509133,
+          "y": 506.016554330025
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "long",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 366.14826603968277,
+          "y": 398.47197038902874
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "long",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 356.8440839182549,
+          "y": 519.0535212682596
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "claymore",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 366.14826603968277,
+          "y": 398.47197038902874
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "claymore",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 356.8440839182549,
+          "y": 519.0535212682596
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "falchion",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 362.71327151800267,
+          "y": 399.3857529275074
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "falchion",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 353.502875552359,
+          "y": 518.2358717738756
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "saber",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 366.14826603968277,
+          "y": 398.47197038902874
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "saber",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 356.8440839182549,
+          "y": 519.0535212682596
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "katana",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 366.14826603968277,
+          "y": 398.47197038902874
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "katana",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 356.8440839182549,
+          "y": 519.0535212682596
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "elven_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 366.14826603968277,
+          "y": 398.47197038902874
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "elven_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 356.8440839182549,
+          "y": 519.0535212682596
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "relic_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 489.125
+        },
+        {
+          "x": 366.14826603968265,
+          "y": 398.47197038902874
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 392,
+      "height": 819,
+      "profile": "relic_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 25.375,
+          "y": 437.9375
+        },
+        {
+          "x": 356.8440839182549,
+          "y": 519.0535212682596
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "short",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1017.6398919871654,
+          "y": 370.742482769724
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "short",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1221.4679802044968,
+          "y": 474.55055852665805
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "long",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1146.6406868425197,
+          "y": 345.93307085862057
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "long",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1271.44867351122,
+          "y": 486.7816689920623
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "claymore",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1252.1867917241734,
+          "y": 325.6344611131722
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "claymore",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1271.44867351122,
+          "y": 486.7816689920623
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "falchion",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1099.7313068951182,
+          "y": 354.9546751899309
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "falchion",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1268.313995882227,
+          "y": 486.01456101862226
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "saber",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1181.822721803071,
+          "y": 339.1668676101378
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "saber",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1271.44867351122,
+          "y": 486.7816689920623
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "katana",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1193.5500667899212,
+          "y": 336.91146652731015
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "katana",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1271.44867351122,
+          "y": 486.7816689920623
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "elven_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1170.0953768162208,
+          "y": 341.42226869296536
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "elven_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1271.44867351122,
+          "y": 486.7816689920623
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "relic_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 560.2734375,
+          "y": 458.703125
+        },
+        {
+          "x": 1228.7321017504723,
+          "y": 330.14526327882743
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "profile": "relic_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 960.46875,
+          "y": 410.6796875
+        },
+        {
+          "x": 1271.44867351122,
+          "y": 486.7816689920623
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "short",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 610.1369484169023,
+          "y": 188.0513128758448
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "short",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 732.3442721723887,
+          "y": 250.29056181063905
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "long",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 687.4807631947465,
+          "y": 173.1765629818523
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "long",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 762.3107347040185,
+          "y": 257.6238557133961
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "claymore",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 750.762066194801,
+          "y": 161.00631306858568
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "claymore",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 762.3107347040185,
+          "y": 257.6238557133961
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "falchion",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 659.3557396391668,
+          "y": 178.5855629433041
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "falchion",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 760.431304998202,
+          "y": 257.16392787280506
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "saber",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 708.5745308614314,
+          "y": 169.11981301076344
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "saber",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 762.3107347040185,
+          "y": 257.6238557133961
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "katana",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 715.6057867503263,
+          "y": 167.76756302040047
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "katana",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 762.3107347040185,
+          "y": 257.6238557133961
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "elven_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 701.5432749725366,
+          "y": 170.47206300112637
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "elven_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 762.3107347040185,
+          "y": 257.6238557133961
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "relic_blade",
+      "phase": "forge",
+      "pts": [
+        {
+          "x": 335.91796875,
+          "y": 240.78906249999997
+        },
+        {
+          "x": 736.699554417011,
+          "y": 163.7108130493116
+        }
+      ],
+      "inFrame": true
+    },
+    {
+      "width": 819,
+      "height": 392,
+      "profile": "relic_blade",
+      "phase": "quench",
+      "pts": [
+        {
+          "x": 575.859375,
+          "y": 211.99609375
+        },
+        {
+          "x": 762.3107347040185,
+          "y": 257.6238557133961
+        }
+      ],
+      "inFrame": true
+    }
+  ]
+}

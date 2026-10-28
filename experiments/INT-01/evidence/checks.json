@@ -1,0 +1,7900 @@
+[
+  {
+    "name": "no horizontal overflow first/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 740,
+            "width": 336,
+            "height": 48,
+            "top": 740,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    }
+  },
+  {
+    "name": "visual first/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 740,
+            "width": 336,
+            "height": 48,
+            "top": 740,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow ready/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 740,
+            "width": 336,
+            "height": 48,
+            "top": 740,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal pronto. Retire do fogo."
+    }
+  },
+  {
+    "name": "visual ready/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 740,
+            "width": 336,
+            "height": 48,
+            "top": 740,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal pronto. Retire do fogo."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow overheat/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 740,
+            "width": 336,
+            "height": 48,
+            "top": 740,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    }
+  },
+  {
+    "name": "visual overheat/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 740,
+            "width": 336,
+            "height": 48,
+            "top": 740,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow rest/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 266.203125,
+            "width": 58.328125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 81.328125,
+            "bottom": 310.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 266.203125,
+            "width": 70.78125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 158.109375,
+            "bottom": 310.203125,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 266.203125,
+            "width": 62.34375,
+            "height": 44,
+            "top": 266.203125,
+            "right": 226.453125,
+            "bottom": 310.203125,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 318.203125,
+            "width": 53.953125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 76.953125,
+            "bottom": 362.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 318.203125,
+            "width": 67.03125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 147.984375,
+            "bottom": 362.203125,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 318.203125,
+            "width": 67.625,
+            "height": 44,
+            "top": 318.203125,
+            "right": 219.609375,
+            "bottom": 362.203125,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual rest/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 266.203125,
+            "width": 58.328125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 81.328125,
+            "bottom": 310.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 266.203125,
+            "width": 70.78125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 158.109375,
+            "bottom": 310.203125,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 266.203125,
+            "width": 62.34375,
+            "height": 44,
+            "top": 266.203125,
+            "right": 226.453125,
+            "bottom": 310.203125,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 318.203125,
+            "width": 53.953125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 76.953125,
+            "bottom": 362.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 318.203125,
+            "width": 67.03125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 147.984375,
+            "bottom": 362.203125,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 318.203125,
+            "width": 67.625,
+            "height": 44,
+            "top": 318.203125,
+            "right": 219.609375,
+            "bottom": 362.203125,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow charge/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 266.203125,
+            "width": 58.328125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 81.328125,
+            "bottom": 310.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 266.203125,
+            "width": 70.78125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 158.109375,
+            "bottom": 310.203125,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 266.203125,
+            "width": 62.34375,
+            "height": 44,
+            "top": 266.203125,
+            "right": 226.453125,
+            "bottom": 310.203125,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 318.203125,
+            "width": 53.953125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 76.953125,
+            "bottom": 362.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 318.203125,
+            "width": 67.03125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 147.984375,
+            "bottom": 362.203125,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 318.203125,
+            "width": 67.625,
+            "height": 44,
+            "top": 318.203125,
+            "right": 219.609375,
+            "bottom": 362.203125,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual charge/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 266.203125,
+            "width": 58.328125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 81.328125,
+            "bottom": 310.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 266.203125,
+            "width": 70.78125,
+            "height": 44,
+            "top": 266.203125,
+            "right": 158.109375,
+            "bottom": 310.203125,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 266.203125,
+            "width": 62.34375,
+            "height": 44,
+            "top": 266.203125,
+            "right": 226.453125,
+            "bottom": 310.203125,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 318.203125,
+            "width": 53.953125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 76.953125,
+            "bottom": 362.203125,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 318.203125,
+            "width": 67.03125,
+            "height": 44,
+            "top": 318.203125,
+            "right": 147.984375,
+            "bottom": 362.203125,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 318.203125,
+            "width": 67.625,
+            "height": 44,
+            "top": 318.203125,
+            "right": 219.609375,
+            "bottom": 362.203125,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow perfect/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    }
+  },
+  {
+    "name": "visual perfect/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow cold/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 12,
+            "y": 744,
+            "width": 336,
+            "height": 44,
+            "top": 744,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    }
+  },
+  {
+    "name": "visual cold/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 12,
+            "y": 744,
+            "width": 336,
+            "height": 44,
+            "top": 744,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow reheat/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 12,
+            "y": 744,
+            "width": 336,
+            "height": 44,
+            "top": 744,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    }
+  },
+  {
+    "name": "visual reheat/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 12,
+            "y": 744,
+            "width": 336,
+            "height": 44,
+            "top": 744,
+            "right": 348,
+            "bottom": 788,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow quench/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    }
+  },
+  {
+    "name": "visual quench/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 220.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 286.109375,
+            "bottom": 56,
+            "left": 220.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 294.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 348,
+            "bottom": 56,
+            "left": 294.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 264.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 348,
+            "bottom": 104,
+            "left": 264.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow broken/360",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 330,
+      "buttons": [
+        {
+          "text": "Vender 2 sucatas por 27 ouro",
+          "box": {
+            "x": 29,
+            "y": 904.5,
+            "width": 302,
+            "height": 44,
+            "top": 904.5,
+            "right": 331,
+            "bottom": 948.5,
+            "left": 29
+          }
+        },
+        {
+          "text": "Limpar a Bigorna e Tentar Novamente",
+          "box": {
+            "x": 16,
+            "y": 973.5,
+            "width": 328,
+            "height": 48,
+            "top": 973.5,
+            "right": 344,
+            "bottom": 1021.5,
+            "left": 16
+          }
+        },
+        {
+          "text": "Voltar ao Título",
+          "box": {
+            "x": 16,
+            "y": 1033.5,
+            "width": 328,
+            "height": 48,
+            "top": 1033.5,
+            "right": 344,
+            "bottom": 1081.5,
+            "left": 16
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "visual broken/360",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 330,
+      "buttons": [
+        {
+          "text": "Vender 2 sucatas por 27 ouro",
+          "box": {
+            "x": 29,
+            "y": 904.5,
+            "width": 302,
+            "height": 44,
+            "top": 904.5,
+            "right": 331,
+            "bottom": 948.5,
+            "left": 29
+          }
+        },
+        {
+          "text": "Limpar a Bigorna e Tentar Novamente",
+          "box": {
+            "x": 16,
+            "y": 973.5,
+            "width": 328,
+            "height": 48,
+            "top": 973.5,
+            "right": 344,
+            "bottom": 1021.5,
+            "left": 16
+          }
+        },
+        {
+          "text": "Voltar ao Título",
+          "box": {
+            "x": 16,
+            "y": 1033.5,
+            "width": 328,
+            "height": 48,
+            "top": 1033.5,
+            "right": 344,
+            "bottom": 1081.5,
+            "left": 16
+          }
+        }
+      ]
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow first/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 759,
+            "width": 368,
+            "height": 48,
+            "top": 759,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    }
+  },
+  {
+    "name": "visual first/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 759,
+            "width": 368,
+            "height": 48,
+            "top": 759,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow ready/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 759,
+            "width": 368,
+            "height": 48,
+            "top": 759,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal pronto. Retire do fogo."
+    }
+  },
+  {
+    "name": "visual ready/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 759,
+            "width": 368,
+            "height": 48,
+            "top": 759,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal pronto. Retire do fogo."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow overheat/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 759,
+            "width": 368,
+            "height": 48,
+            "top": 759,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    }
+  },
+  {
+    "name": "visual overheat/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 12,
+            "y": 759,
+            "width": 368,
+            "height": 48,
+            "top": 759,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow rest/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual rest/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow charge/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual charge/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow perfect/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    }
+  },
+  {
+    "name": "visual perfect/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow cold/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 12,
+            "y": 763,
+            "width": 368,
+            "height": 44,
+            "top": 763,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    }
+  },
+  {
+    "name": "visual cold/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 12,
+            "y": 763,
+            "width": 368,
+            "height": 44,
+            "top": 763,
+            "right": 380,
+            "bottom": 807,
+            "left": 12
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow reheat/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    }
+  },
+  {
+    "name": "visual reheat/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 23,
+            "y": 255.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 81.328125,
+            "bottom": 299.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 87.328125,
+            "y": 255.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 255.484375,
+            "right": 158.109375,
+            "bottom": 299.484375,
+            "left": 87.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 164.109375,
+            "y": 255.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 255.484375,
+            "right": 226.453125,
+            "bottom": 299.484375,
+            "left": 164.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 23,
+            "y": 307.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 76.953125,
+            "bottom": 351.484375,
+            "left": 23
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 80.953125,
+            "y": 307.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 307.484375,
+            "right": 147.984375,
+            "bottom": 351.484375,
+            "left": 80.953125
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 151.984375,
+            "y": 307.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 307.484375,
+            "right": 219.609375,
+            "bottom": 351.484375,
+            "left": 151.984375
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow quench/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    }
+  },
+  {
+    "name": "visual quench/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 252.90625,
+            "y": 12,
+            "width": 65.203125,
+            "height": 44,
+            "top": 12,
+            "right": 318.109375,
+            "bottom": 56,
+            "left": 252.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 326.109375,
+            "y": 12,
+            "width": 53.890625,
+            "height": 44,
+            "top": 12,
+            "right": 380,
+            "bottom": 56,
+            "left": 326.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 296.421875,
+            "y": 60,
+            "width": 83.578125,
+            "height": 44,
+            "top": 60,
+            "right": 380,
+            "bottom": 104,
+            "left": 296.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow broken/392",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 311,
+      "buttons": [
+        {
+          "text": "Vender 2 sucatas por 27 ouro",
+          "box": {
+            "x": 29,
+            "y": 904.5,
+            "width": 334,
+            "height": 44,
+            "top": 904.5,
+            "right": 363,
+            "bottom": 948.5,
+            "left": 29
+          }
+        },
+        {
+          "text": "Limpar a Bigorna e Tentar Novamente",
+          "box": {
+            "x": 16,
+            "y": 973.5,
+            "width": 360,
+            "height": 48,
+            "top": 973.5,
+            "right": 376,
+            "bottom": 1021.5,
+            "left": 16
+          }
+        },
+        {
+          "text": "Voltar ao Título",
+          "box": {
+            "x": 16,
+            "y": 1033.5,
+            "width": 360,
+            "height": 48,
+            "top": 1033.5,
+            "right": 376,
+            "bottom": 1081.5,
+            "left": 16
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "visual broken/392",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 311,
+      "buttons": [
+        {
+          "text": "Vender 2 sucatas por 27 ouro",
+          "box": {
+            "x": 29,
+            "y": 904.5,
+            "width": 334,
+            "height": 44,
+            "top": 904.5,
+            "right": 363,
+            "bottom": 948.5,
+            "left": 29
+          }
+        },
+        {
+          "text": "Limpar a Bigorna e Tentar Novamente",
+          "box": {
+            "x": 16,
+            "y": 973.5,
+            "width": 360,
+            "height": 48,
+            "top": 973.5,
+            "right": 376,
+            "bottom": 1021.5,
+            "left": 16
+          }
+        },
+        {
+          "text": "Voltar ao Título",
+          "box": {
+            "x": 16,
+            "y": 1033.5,
+            "width": 360,
+            "height": 48,
+            "top": 1033.5,
+            "right": 376,
+            "bottom": 1081.5,
+            "left": 16
+          }
+        }
+      ]
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow first/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 700,
+            "width": 307.328125,
+            "height": 48,
+            "top": 700,
+            "right": 327.328125,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    }
+  },
+  {
+    "name": "visual first/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 700,
+            "width": 307.328125,
+            "height": 48,
+            "top": 700,
+            "right": 327.328125,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow ready/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 700,
+            "width": 307.328125,
+            "height": 48,
+            "top": 700,
+            "right": 327.328125,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    }
+  },
+  {
+    "name": "visual ready/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 700,
+            "width": 307.328125,
+            "height": 48,
+            "top": 700,
+            "right": 327.328125,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow overheat/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 700,
+            "width": 307.328125,
+            "height": 48,
+            "top": 700,
+            "right": 327.328125,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    }
+  },
+  {
+    "name": "visual overheat/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 700,
+            "width": 307.328125,
+            "height": 48,
+            "top": 700,
+            "right": 327.328125,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow rest/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual rest/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow charge/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual charge/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow perfect/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    }
+  },
+  {
+    "name": "visual perfect/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow cold/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 20,
+            "y": 704,
+            "width": 576,
+            "height": 44,
+            "top": 704,
+            "right": 596,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    }
+  },
+  {
+    "name": "visual cold/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 20,
+            "y": 704,
+            "width": 576,
+            "height": 44,
+            "top": 704,
+            "right": 596,
+            "bottom": 748,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow reheat/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    }
+  },
+  {
+    "name": "visual reheat/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow quench/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    }
+  },
+  {
+    "name": "visual quench/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 1218.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 1284.109375,
+            "bottom": 64,
+            "left": 1218.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 1292.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 1346,
+            "bottom": 64,
+            "left": 1292.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 1262.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 1346,
+            "bottom": 112,
+            "left": 1262.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow broken/1366",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 697,
+      "buttons": [
+        {
+          "text": "Vender 2 sucatas por 27 ouro",
+          "box": {
+            "x": 248,
+            "y": 1359.609375,
+            "width": 452.59375,
+            "height": 44,
+            "top": 1359.609375,
+            "right": 700.59375,
+            "bottom": 1403.609375,
+            "left": 248
+          }
+        },
+        {
+          "text": "Limpar a Bigorna e Tentar Novamente",
+          "box": {
+            "x": 725.59375,
+            "y": 1298.609375,
+            "width": 255.421875,
+            "height": 48,
+            "top": 1298.609375,
+            "right": 981.015625,
+            "bottom": 1346.609375,
+            "left": 725.59375
+          }
+        },
+        {
+          "text": "Voltar ao Título",
+          "box": {
+            "x": 993.015625,
+            "y": 1298.609375,
+            "width": 137.984375,
+            "height": 48,
+            "top": 1298.609375,
+            "right": 1131,
+            "bottom": 1346.609375,
+            "left": 993.015625
+          }
+        }
+      ]
+    }
+  },
+  {
+    "name": "visual broken/1366",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 697,
+      "buttons": [
+        {
+          "text": "Vender 2 sucatas por 27 ouro",
+          "box": {
+            "x": 248,
+            "y": 1359.609375,
+            "width": 452.59375,
+            "height": 44,
+            "top": 1359.609375,
+            "right": 700.59375,
+            "bottom": 1403.609375,
+            "left": 248
+          }
+        },
+        {
+          "text": "Limpar a Bigorna e Tentar Novamente",
+          "box": {
+            "x": 725.59375,
+            "y": 1298.609375,
+            "width": 255.421875,
+            "height": 48,
+            "top": 1298.609375,
+            "right": 981.015625,
+            "bottom": 1346.609375,
+            "left": 725.59375
+          }
+        },
+        {
+          "text": "Voltar ao Título",
+          "box": {
+            "x": 993.015625,
+            "y": 1298.609375,
+            "width": 137.984375,
+            "height": 48,
+            "top": 1298.609375,
+            "right": 1131,
+            "bottom": 1346.609375,
+            "left": 993.015625
+          }
+        }
+      ]
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow first/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 324,
+            "width": 307.328125,
+            "height": 48,
+            "top": 324,
+            "right": 327.328125,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    }
+  },
+  {
+    "name": "visual first/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 324,
+            "width": 307.328125,
+            "height": 48,
+            "top": 324,
+            "right": 327.328125,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Aqueça a peça até a faixa adequada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow ready/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 324,
+            "width": 307.328125,
+            "height": 48,
+            "top": 324,
+            "right": 327.328125,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal pronto. Retire do fogo."
+    }
+  },
+  {
+    "name": "visual ready/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 324,
+            "width": 307.328125,
+            "height": 48,
+            "top": 324,
+            "right": 327.328125,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal pronto. Retire do fogo."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow overheat/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 324,
+            "width": 307.328125,
+            "height": 48,
+            "top": 324,
+            "right": 327.328125,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    }
+  },
+  {
+    "name": "visual overheat/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "1/3 Fogo",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Retirar do fogo para a bigorna",
+          "box": {
+            "x": 20,
+            "y": 324,
+            "width": 307.328125,
+            "height": 48,
+            "top": 324,
+            "right": 327.328125,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal acima da faixa. Retire para a bigorna."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow rest/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual rest/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow charge/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    }
+  },
+  {
+    "name": "visual charge/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Segure na bigorna para carregar. Solte na faixa iluminada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow perfect/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    }
+  },
+  {
+    "name": "visual perfect/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (1)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow cold/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 20,
+            "y": 328,
+            "width": 576,
+            "height": 44,
+            "top": 328,
+            "right": 596,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    }
+  },
+  {
+    "name": "visual cold/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 20,
+            "y": 328,
+            "width": 576,
+            "height": 44,
+            "top": 328,
+            "right": 596,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Metal frio. Reaqueça antes de golpear."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow reheat/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 20,
+            "y": 328,
+            "width": 576,
+            "height": 44,
+            "top": 328,
+            "right": 596,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    }
+  },
+  {
+    "name": "visual reheat/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        },
+        {
+          "text": "Base (0)",
+          "box": {
+            "x": 31,
+            "y": 263.484375,
+            "width": 58.328125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 89.328125,
+            "bottom": 307.484375,
+            "left": 31
+          }
+        },
+        {
+          "text": "Centro (0)",
+          "box": {
+            "x": 95.328125,
+            "y": 263.484375,
+            "width": 70.78125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 166.109375,
+            "bottom": 307.484375,
+            "left": 95.328125
+          }
+        },
+        {
+          "text": "Ponta (0)",
+          "box": {
+            "x": 172.109375,
+            "y": 263.484375,
+            "width": 62.34375,
+            "height": 44,
+            "top": 263.484375,
+            "right": 234.453125,
+            "bottom": 307.484375,
+            "left": 172.109375
+          }
+        },
+        {
+          "text": "⚒️ Pena",
+          "box": {
+            "x": 260.390625,
+            "y": 263.484375,
+            "width": 53.953125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 314.34375,
+            "bottom": 307.484375,
+            "left": 260.390625
+          }
+        },
+        {
+          "text": "🔨 Padrão",
+          "box": {
+            "x": 318.34375,
+            "y": 263.484375,
+            "width": 67.03125,
+            "height": 44,
+            "top": 263.484375,
+            "right": 385.375,
+            "bottom": 307.484375,
+            "left": 318.34375
+          }
+        },
+        {
+          "text": "🪓 Marreta",
+          "box": {
+            "x": 389.375,
+            "y": 263.484375,
+            "width": 67.625,
+            "height": 44,
+            "top": 263.484375,
+            "right": 457,
+            "bottom": 307.484375,
+            "left": 389.375
+          }
+        },
+        {
+          "text": "Reaquecer",
+          "box": {
+            "x": 20,
+            "y": 328,
+            "width": 576,
+            "height": 44,
+            "top": 328,
+            "right": 596,
+            "bottom": 372,
+            "left": 20
+          }
+        }
+      ],
+      "guidance": "Reaquecendo. Aguarde o metal voltar à faixa."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow quench/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    }
+  },
+  {
+    "name": "visual quench/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "3/3 Têmpera",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        }
+      ],
+      "guidance": "Segure para mergulhar. Solte na faixa indicada."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "no horizontal overflow broken/819",
+    "pass": true,
+    "detail": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    }
+  },
+  {
+    "name": "visual broken/819",
+    "pass": true,
+    "metrics": {
+      "xOverflow": 0,
+      "yOverflow": 0,
+      "phase": "2/3 Bigorna",
+      "buttons": [
+        {
+          "text": "Mudo",
+          "box": {
+            "x": 671.90625,
+            "y": 20,
+            "width": 65.203125,
+            "height": 44,
+            "top": 20,
+            "right": 737.109375,
+            "bottom": 64,
+            "left": 671.90625
+          }
+        },
+        {
+          "text": "Sair",
+          "box": {
+            "x": 745.109375,
+            "y": 20,
+            "width": 53.890625,
+            "height": 44,
+            "top": 20,
+            "right": 799,
+            "bottom": 64,
+            "left": 745.109375
+          }
+        },
+        {
+          "text": "Dispensar dicas",
+          "box": {
+            "x": 715.421875,
+            "y": 68,
+            "width": 83.578125,
+            "height": 44,
+            "top": 68,
+            "right": 799,
+            "bottom": 112,
+            "left": 715.421875
+          }
+        }
+      ],
+      "guidance": "Retomando o último ponto salvo da forja."
+    },
+    "fixture": "real stepSim synthetic input; not player save"
+  },
+  {
+    "name": "advanced controls do not charge/strike",
+    "pass": true
+  },
+  {
+    "name": "touch first strike checkpoint",
+    "pass": true
+  },
+  {
+    "name": "checkpoint recovers physical forge",
+    "pass": true
+  },
+  {
+    "name": "live touch cycle completes",
+    "pass": true
+  },
+  {
+    "name": "one real sword",
+    "pass": true
+  },
+  {
+    "name": "completed onboarding and sword survive restart",
+    "pass": true
+  },
+  {
+    "name": "storage failure freezes confirmed checkpoint",
+    "pass": true
+  },
+  {
+    "name": "retry saves same checkpoint and resumes",
+    "pass": true
+  },
+  {
+    "name": "performance baseline",
+    "pass": true,
+    "elapsedMs": 60056,
+    "rafMs": {
+      "n": 3550,
+      "p50": 16.699999999999818,
+      "p95": 16.899999999997817,
+      "p99": 16.900000000001455,
+      "max": 33.39999999999999
+    },
+    "callbackMs": {
+      "n": 3459,
+      "p50": 0.20000000298023224,
+      "p95": 0.5999999940395355,
+      "p99": 0.8999999985098839,
+      "max": 7.700000002980232
+    },
+    "canvasDrawMs": {
+      "n": 3322,
+      "p50": 0.19999999552965164,
+      "p95": 0.3999999985098839,
+      "p99": 0.6000000014901161,
+      "max": 1.3000000044703484
+    },
+    "heapBefore": {
+      "usedSize": 3992996,
+      "totalSize": 5042176,
+      "embedderHeapUsedSize": 1475888,
+      "backingStorageSize": 763949
+    },
+    "heapAfter": {
+      "usedSize": 5146172,
+      "totalSize": 6090752,
+      "embedderHeapUsedSize": 1503984,
+      "backingStorageSize": 772586
+    },
+    "strikeSegment": {
+      "rafMs": {
+        "n": 654,
+        "p50": 16.699999999999818,
+        "p95": 16.80000000000109,
+        "p99": 16.90000000000009,
+        "max": 17
+      },
+      "callbackMs": {
+        "n": 654,
+        "p50": 0.3999999985098839,
+        "p95": 0.7000000029802322,
+        "p99": 1.3999999985098839,
+        "max": 7.700000002980232
+      },
+      "canvasDrawMs": {
+        "n": 650,
+        "p50": 0.29999999701976776,
+        "p95": 0.6000000014901161,
+        "p99": 0.7000000029802322,
+        "max": 0.9000000059604645
+      }
+    },
+    "furnaceSegment": {
+      "rafMs": {
+        "n": 2896,
+        "p50": 16.699999999999818,
+        "p95": 16.899999999997817,
+        "p99": 16.900000000001455,
+        "max": 33.39999999999999
+      },
+      "callbackMs": {
+        "n": 2805,
+        "p50": 0.20000000298023224,
+        "p95": 0.3999999985098839,
+        "p99": 0.7999999970197678,
+        "max": 4.5
+      },
+      "canvasDrawMs": {
+        "n": 2672,
+        "p50": 0.10000000149011612,
+        "p95": 0.30000000447034836,
+        "p99": 0.4000000059604645,
+        "max": 1.3000000044703484
+      }
+    },
+    "note": "two sampled segments combined; RAF interval vs synchronous Canvas command submission cost, not GPU completion; GC memory across reload not leak proof"
+  },
+  {
+    "name": "performance integrated",
+    "pass": true,
+    "elapsedMs": 60058,
+    "rafMs": {
+      "n": 3548,
+      "p50": 16.699999999999818,
+      "p95": 16.899999999997817,
+      "p99": 16.900000000001455,
+      "max": 33.5
+    },
+    "callbackMs": {
+      "n": 3539,
+      "p50": 0.29999999701976776,
+      "p95": 0.7000000029802322,
+      "p99": 1.1000000014901161,
+      "max": 7.800000004470348
+    },
+    "canvasDrawMs": {
+      "n": 3508,
+      "p50": 0.20000000298023224,
+      "p95": 0.5,
+      "p99": 0.7999999970197678,
+      "max": 2
+    },
+    "heapBefore": {
+      "usedSize": 4084088,
+      "totalSize": 5042176,
+      "embedderHeapUsedSize": 1466624,
+      "backingStorageSize": 775390
+    },
+    "heapAfter": {
+      "usedSize": 5155648,
+      "totalSize": 6090752,
+      "embedderHeapUsedSize": 1384208,
+      "backingStorageSize": 843264
+    },
+    "strikeSegment": {
+      "rafMs": {
+        "n": 652,
+        "p50": 16.699999999999818,
+        "p95": 16.899999999999636,
+        "p99": 16.900000000000546,
+        "max": 17
+      },
+      "callbackMs": {
+        "n": 652,
+        "p50": 0.5,
+        "p95": 1.0999999940395355,
+        "p99": 1.3999999985098839,
+        "max": 7.800000004470348
+      },
+      "canvasDrawMs": {
+        "n": 653,
+        "p50": 0.3999999985098839,
+        "p95": 0.8000000044703484,
+        "p99": 1,
+        "max": 2
+      }
+    },
+    "furnaceSegment": {
+      "rafMs": {
+        "n": 2896,
+        "p50": 16.699999999999818,
+        "p95": 16.89999999999418,
+        "p99": 16.900000000001455,
+        "max": 33.5
+      },
+      "callbackMs": {
+        "n": 2887,
+        "p50": 0.20000000298023224,
+        "p95": 0.5,
+        "p99": 0.7999999970197678,
+        "max": 4.199999995529652
+      },
+      "canvasDrawMs": {
+        "n": 2855,
+        "p50": 0.20000000298023224,
+        "p95": 0.3999999985098839,
+        "p99": 0.5,
+        "max": 1.6999999955296516
+      }
+    },
+    "note": "two sampled segments combined; RAF interval vs synchronous Canvas command submission cost, not GPU completion; GC memory across reload not leak proof"
+  }
+]

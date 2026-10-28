@@ -1,0 +1,21 @@
+✔ INT-01 raw portrait contact stays within actual 117.8-unit billet (1.2767ms)
+✔ INT-01 hammer tracks blade during impact deflection (0.3697ms)
+✔ INT-01 reduced-motion quench line remains static over time (0.7803ms)
+✔ INT-01 deformed long-blade tip contacts the actual curved contour (0.1864ms)
+▶ FioForja — Forge Motion & Animation Model (FIOFORJA-FORGE-MOTION-001)
+  ✔ 1. Repouso: Retrai a mão para fora da área de inspeção da lâmina (2.2004ms)
+  ✔ 2. Carga: Trajetória contínua e compreensível de elevação sem saltos (0.3311ms)
+  ✔ 3. Golpe e Contato: Alinhamento geométrico milimétrico no ponto de impacto (0.2968ms)
+  ✔ 4. Recuperação: Suaviza o retorno ao repouso preservando o peso do martelo (0.265ms)
+  ✔ 5. Movimento Reduzido: Elimina tremores e oscilações bruscas (0.3121ms)
+  ✔ 6. Multi-Zona: Desloca o impacto e a mão conforme a zona selecionada (base, mid, tip) (0.2046ms)
+  ✔ 7. Transmissão de Impacto: Micro-deflexão elástica e choque vertical na bigorna (0.1621ms)
+✔ FioForja — Forge Motion & Animation Model (FIOFORJA-FORGE-MOTION-001) (5.2037ms)
+ℹ tests 11
+ℹ suites 1
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 139.3653

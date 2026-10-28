@@ -1,0 +1,22 @@
+{
+  "result": "PARTIAL",
+  "device": "emulator-5554 only",
+  "installed_preliminary_apk": "5f72c3ce9f8d7113e8b3677d05144c06d8274e7a5c3c5c56c2904de3539d954e",
+  "final_apk": "dc560b23f241d6eb3e01e881c809ddb74bbc130318b07f5078d45de46b1e029f",
+  "facts": [
+    "AVD boot completed",
+    "adb reported previous version 0.2.2 code4",
+    "install -r returned Success for preliminary INT candidate code12",
+    "MainActivity launched",
+    "raw Runtime.evaluate returned initial screen/save without initial assertion failing",
+    "AVD disappeared during navigation validation; CDP connection closed"
+  ],
+  "unknowns": [
+    "reason for AVD process exit",
+    "full native cycle",
+    "native persistence after force-stop",
+    "final APK native run",
+    "physical Poco behavior"
+  ],
+  "poco_commands": "NO mutation or install commands; adb devices inventory only"
+}

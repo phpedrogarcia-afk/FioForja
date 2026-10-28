@@ -1,0 +1,37 @@
+{
+  "fixture": "two real forge motor/transaction synthetic completions; not owner save",
+  "checks": [
+    {
+      "name": "preparation/legacy/360",
+      "pass": true
+    },
+    {
+      "name": "collection/inspection/comparison/legacy/360",
+      "pass": true
+    },
+    {
+      "name": "preparation/legacy/392",
+      "pass": true
+    },
+    {
+      "name": "collection/inspection/comparison/legacy/392",
+      "pass": true
+    },
+    {
+      "name": "preparation/dna/360",
+      "pass": true
+    },
+    {
+      "name": "collection/inspection/comparison/dna/360",
+      "pass": true
+    },
+    {
+      "name": "preparation/dna/392",
+      "pass": true
+    },
+    {
+      "name": "collection/inspection/comparison/dna/392",
+      "pass": true
+    }
+  ]
+}

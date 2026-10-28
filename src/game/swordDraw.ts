@@ -1,5 +1,12 @@
-import { PROFILES, STEELS, WRAPS, renderInscription } from "./catalog.ts";
+import { getBladeGeometry, traceBladeOutline } from "./visuals/workpieceGeometry.ts";
+import { STEELS, WRAPS, renderInscription } from "./catalog.ts";
 import type { SwordDesign } from "./types.ts";
+import {
+  drawColdStressFractures,
+  drawMetallurgicalFacets,
+  drawRawBilletTexture,
+  type ZoneProgressMap,
+} from "./visuals/forgeMetallurgy.ts";
 
 function clamp(n: number, a: number, b: number) {
   return Math.max(a, Math.min(b, n));
@@ -62,6 +69,8 @@ export interface DrawSwordOptions {
   lightOffset?: number;
   runicCharge?: number;
   physicalProfile?: import("./types.ts").PhysicalBladeProfile;
+  targetZone?: "base" | "mid" | "tip";
+  zoneProgress?: ZoneProgressMap;
 }
 
 export function drawFinishedSword(
@@ -83,6 +92,8 @@ export function drawFinishedSword(
   const lightOffset = opts.lightOffset ?? 0.5;
   const runicCharge = opts.runicCharge ?? 0;
   const physicalProfile = opts.physicalProfile;
+  const targetZone = opts.targetZone;
+  const zoneProgress = opts.zoneProgress;
 
   ctx.save();
   ctx.translate(x, y);
@@ -99,6 +110,8 @@ export function drawFinishedSword(
     lightOffset,
     runicCharge,
     physicalProfile,
+    targetZone,
+    zoneProgress,
   });
 
   ctx.restore();
@@ -108,29 +121,23 @@ function drawSwordBody(
   ctx: CanvasRenderingContext2D,
   design: SwordDesign,
   lengthPx: number,
-  opts: Required<Omit<DrawSwordOptions, "angle" | "physicalProfile">> & { physicalProfile?: import("./types.ts").PhysicalBladeProfile },
+  opts: Required<Omit<DrawSwordOptions, "angle" | "physicalProfile" | "targetZone" | "zoneProgress">> & {
+    physicalProfile?: import("./types.ts").PhysicalBladeProfile;
+    targetZone?: "base" | "mid" | "tip";
+    zoneProgress?: ZoneProgressMap;
+  },
 ) {
   const { heat, shape, assembled, quality, warp, cracks, broken, lightOffset, runicCharge, physicalProfile } = opts;
-  const profile = PROFILES[design.profile] || PROFILES.long;
   const st = STEELS[design.steel] || STEELS.steel;
   const wrap = WRAPS[design.wrap] || WRAPS.leather;
 
-  const L = lengthPx * (0.62 + design.length * 0.38) * profile.length;
-  const W = (20 + profile.width * 14) * (0.6 + shape * 0.4);
-  const baseCurve = profile.curve * L * 0.25 * shape;
-  // Execution warp physically deflects the blade spine
-  const warpDeflect = (warp > 0.05 ? (warp - 0.05) * 65 : 0) * (quality < 50 ? 1.5 : 1);
-  const totalCurve = baseCurve + warpDeflect;
+  const { W, totalCurve, isRawBillet, isPreform, bladeLen } = getBladeGeometry(design, lengthPx, shape, quality, warp, assembled);
 
   // Draw Hilt if assembled
   if (assembled && !broken) {
     drawHilt(ctx, design, wrap.color, W, quality);
   }
 
-  // Blade length and width continuous interpolation based on forging progression and physicalProfile
-  const isRawBillet = !assembled && shape < 0.22;
-  const isPreform = !assembled && shape >= 0.22 && shape < 0.55;
-  const bladeLen = L * (isRawBillet ? 0.38 : isPreform ? 0.38 + (shape - 0.22) * 0.95 : 0.45 + shape * 0.55);
 
   ctx.save();
 
@@ -142,154 +149,8 @@ function drawSwordBody(
   }
 
   // Workpiece / Blade Main Path
-  ctx.beginPath();
-  if (isRawBillet) {
-    // 1. TARUGO BRUTO: Thick forged hot steel rectangular stock ingot (flat blunt end, rounded forged corners)
-    const bW = W * 0.88;
-    ctx.moveTo(4, -bW * 0.5);
-    ctx.lineTo(bladeLen - 6, -bW * 0.5);
-    ctx.quadraticCurveTo(bladeLen, -bW * 0.5, bladeLen, -bW * 0.5 + 6);
-    ctx.lineTo(bladeLen, bW * 0.5 - 6);
-    ctx.quadraticCurveTo(bladeLen, bW * 0.5, bladeLen - 6, bW * 0.5);
-    ctx.lineTo(4, bW * 0.5);
-    ctx.closePath();
-  } else if (isPreform) {
-    // 2. PRÉ-FORMA: Elongating tapered bar with rough hammered wedge point
-    const t = (shape - 0.22) / 0.33; // 0 to 1
-    const baseW = W * (0.82 - t * 0.15);
-    const tipTaperW = baseW * (0.85 - t * 0.5);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.15 * t;
-
-    ctx.moveTo(6, -baseW * 0.5);
-    ctx.lineTo(bladeLen * (0.75 + t * 0.1), -tipTaperW * 0.5 + tipY * 0.7);
-    ctx.lineTo(tipX, tipY);
-    ctx.lineTo(bladeLen * (0.75 + t * 0.1), tipTaperW * 0.5 + tipY * 0.7);
-    ctx.lineTo(6, baseW * 0.5);
-    ctx.closePath();
-  } else if (design.profile === "katana") {
-    // 3. KATANA (Oriental): Authentic Nihonto geometry with sori curve, mune spine, sweeping ha, and kissaki chisel tip
-    const edgeHalf = W * (0.34 + shape * 0.12);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.42;
-    // Habaki collar zone
-    ctx.moveTo(8, -edgeHalf * 0.65);
-    // Mune (curved spine)
-    ctx.quadraticCurveTo(bladeLen * 0.45, -edgeHalf * 0.68 + totalCurve * 0.25, bladeLen * 0.88, -edgeHalf * 0.5 + totalCurve * 0.8);
-    // Slanted kissaki chisel tip
-    ctx.lineTo(tipX, tipY);
-    // Ha (sweeping cutting edge)
-    ctx.quadraticCurveTo(bladeLen * 0.86, edgeHalf * 0.68 + totalCurve * 0.78, bladeLen * 0.42, edgeHalf * 0.88 + totalCurve * 0.28);
-    ctx.lineTo(8, edgeHalf * 0.62);
-    ctx.closePath();
-  } else if (design.profile === "elven_blade") {
-    // 4. ELVEN LEAF (Élfica): Organic leaf-shaped blade with wasp waist at 26%, swelling at 62%, and slender needle point
-    const edgeHalf = W * (0.35 + shape * 0.14);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.12;
-    ctx.moveTo(8, -edgeHalf * 0.48);
-    // Inward waist at 26% of length
-    ctx.bezierCurveTo(
-      bladeLen * 0.26, -edgeHalf * 0.62 + totalCurve * 0.08,
-      bladeLen * 0.62, -edgeHalf * 1.25 + totalCurve * 0.32,
-      bladeLen * 0.88, -edgeHalf * 0.55 + totalCurve * 0.55,
-    );
-    ctx.lineTo(tipX, tipY);
-    ctx.bezierCurveTo(
-      bladeLen * 0.88, edgeHalf * 0.55 + totalCurve * 0.55,
-      bladeLen * 0.62, edgeHalf * 1.25 + totalCurve * 0.32,
-      bladeLen * 0.26, edgeHalf * 0.62 + totalCurve * 0.08,
-    );
-    ctx.lineTo(8, edgeHalf * 0.48);
-    ctx.closePath();
-  } else if (design.profile === "claymore") {
-    // 5. CLAYMORE (Aço do Reino / Imperial): Broad heavy greatsword with parrying lugs at ricasso and massive cutting face
-    const edgeHalf = W * (0.48 + shape * 0.16);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.14;
-    ctx.moveTo(8, -edgeHalf * 0.65);
-    // Ricasso section with parrying side lugs
-    ctx.lineTo(bladeLen * 0.14, -edgeHalf * 0.65);
-    ctx.lineTo(bladeLen * 0.16, -edgeHalf * 0.95);
-    ctx.lineTo(bladeLen * 0.18, -edgeHalf * 0.72);
-    // Broad double-edged main body
-    ctx.lineTo(bladeLen * 0.86, -edgeHalf * 0.78 + totalCurve * 0.5);
-    // Spear point
-    ctx.lineTo(tipX, tipY);
-    ctx.lineTo(bladeLen * 0.86, edgeHalf * 0.78 + totalCurve * 0.5);
-    ctx.lineTo(bladeLen * 0.18, edgeHalf * 0.72);
-    ctx.lineTo(bladeLen * 0.16, edgeHalf * 0.95);
-    ctx.lineTo(bladeLen * 0.14, edgeHalf * 0.65);
-    ctx.lineTo(8, edgeHalf * 0.65);
-    ctx.closePath();
-  } else if (design.profile === "falchion") {
-    // 6. FALCHION (Ferro / Imperial): Single-edged cleaver with straight spine, flared forward cutting belly and clip point
-    const edgeHalf = W * (0.38 + shape * 0.16);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.22;
-    ctx.moveTo(8, -edgeHalf * 0.45);
-    // Straight sturdy spine with false edge / clip point
-    ctx.lineTo(bladeLen * 0.74, -edgeHalf * 0.55 + totalCurve * 0.4);
-    ctx.lineTo(tipX, tipY);
-    // Flared weighted cutting belly
-    ctx.quadraticCurveTo(bladeLen * 0.82, edgeHalf * 1.35 + totalCurve * 0.65, bladeLen * 0.5, edgeHalf * 0.95 + totalCurve * 0.25);
-    ctx.lineTo(8, edgeHalf * 0.45);
-    ctx.closePath();
-  } else if (design.profile === "saber") {
-    // 7. SABER (Damasco / Imperial): Continuous sweeping cavalry saber with arched spine and curved belly
-    const edgeHalf = W * (0.36 + shape * 0.14);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.38;
-    ctx.moveTo(8, -edgeHalf * 0.45);
-    // Continuous sweeping curved spine
-    ctx.quadraticCurveTo(bladeLen * 0.5, -edgeHalf * 0.65 + totalCurve * 0.28, bladeLen * 0.9, -edgeHalf * 0.35 + totalCurve * 0.75);
-    ctx.lineTo(tipX, tipY);
-    // Swept cutting edge
-    ctx.quadraticCurveTo(bladeLen * 0.82, edgeHalf * 0.82 + totalCurve * 0.7, bladeLen * 0.4, edgeHalf * 0.85 + totalCurve * 0.22);
-    ctx.lineTo(8, edgeHalf * 0.45);
-    ctx.closePath();
-  } else if (design.profile === "short") {
-    // 8. SHORT / GLADIUS (Ferro do Ferreiro): Broad parallel cutting edges with sudden acute triangular spearhead
-    const edgeHalf = W * (0.42 + shape * 0.14);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.08;
-    ctx.moveTo(8, -edgeHalf * 0.75);
-    // Parallel edges up to 76% of blade
-    ctx.lineTo(bladeLen * 0.76, -edgeHalf * 0.75 + totalCurve * 0.35);
-    // Acute triangular spearhead
-    ctx.lineTo(tipX, tipY);
-    ctx.lineTo(bladeLen * 0.76, edgeHalf * 0.75 + totalCurve * 0.35);
-    ctx.lineTo(8, edgeHalf * 0.75);
-    ctx.closePath();
-  } else if (design.profile === "relic_blade") {
-    // 9. RELIC BLADE (Antiga / Relíquia): Archaic stepped blade with angular ricasso steps and broad diamond point
-    const edgeHalf = W * (0.45 + shape * 0.16);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.1;
-    ctx.moveTo(8, -edgeHalf * 0.75);
-    ctx.lineTo(bladeLen * 0.18, -edgeHalf * 0.75);
-    ctx.lineTo(bladeLen * 0.2, -edgeHalf * 0.98);
-    ctx.lineTo(bladeLen * 0.82, -edgeHalf * 0.98 + totalCurve * 0.4);
-    ctx.lineTo(bladeLen * 0.94, -edgeHalf * 0.45 + totalCurve * 0.7);
-    ctx.lineTo(tipX, tipY);
-    ctx.lineTo(bladeLen * 0.94, edgeHalf * 0.45 + totalCurve * 0.7);
-    ctx.lineTo(bladeLen * 0.82, edgeHalf * 0.98 + totalCurve * 0.4);
-    ctx.lineTo(bladeLen * 0.2, edgeHalf * 0.98);
-    ctx.lineTo(bladeLen * 0.18, edgeHalf * 0.75);
-    ctx.lineTo(8, edgeHalf * 0.75);
-    ctx.closePath();
-  } else {
-    // 10. LONG (Aço do Reino): Classic chivalric longsword with elegant distal taper to needle point
-    const edgeHalf = W * (0.38 + shape * 0.14);
-    const tipX = bladeLen;
-    const tipY = totalCurve * 0.16;
-    ctx.moveTo(8, -edgeHalf * 0.65);
-    ctx.quadraticCurveTo(bladeLen * 0.4, -edgeHalf * 0.62 + totalCurve * 0.22, bladeLen * 0.85, -edgeHalf * 0.42 + totalCurve * 0.58);
-    ctx.lineTo(tipX, tipY);
-    ctx.quadraticCurveTo(bladeLen * 0.85, edgeHalf * 0.42 + totalCurve * 0.58, bladeLen * 0.4, edgeHalf * 0.62 + totalCurve * 0.22);
-    ctx.lineTo(8, edgeHalf * 0.65);
-    ctx.closePath();
-  }
+  const bladeOutline = new Path2D();
+  traceBladeOutline(bladeOutline, design, shape, { W, totalCurve, isRawBillet, isPreform, bladeLen });
 
   // 1. Base Metal / Heat Fill
   const tint = heatTint(heat);
@@ -303,7 +164,17 @@ function drawSwordBody(
     hg.addColorStop(0.65, tint.core);
     hg.addColorStop(1, tint.edge);
     ctx.fillStyle = hg;
-    ctx.fill();
+    ctx.fill(bladeOutline);
+
+    // Longitudinal cooling differential: tip cools faster than base
+    if (!assembled) {
+      const longG = ctx.createLinearGradient(0, 0, bladeLen, 0);
+      longG.addColorStop(0, "rgba(255, 140, 40, 0.14)"); // radiant heat at base
+      longG.addColorStop(0.45, "rgba(0, 0, 0, 0)");
+      longG.addColorStop(1, `rgba(35, 16, 12, ${Math.max(0, (0.65 - heat) * 0.72)})`); // tip cools first
+      ctx.fillStyle = longG;
+      ctx.fill(bladeOutline);
+    }
 
     // Outer heat bloom
     ctx.save();
@@ -311,7 +182,7 @@ function drawSwordBody(
     ctx.shadowColor = tint.glow;
     ctx.shadowBlur = 24 * heat;
     ctx.fillStyle = tint.glow;
-    ctx.fill();
+    ctx.fill(bladeOutline);
     ctx.restore();
   } else {
     // Cold polished steel with realistic bevels and light specular
@@ -327,13 +198,13 @@ function drawSwordBody(
     fg.addColorStop(0.7, shade(baseColor, 0.95));
     fg.addColorStop(1, shade(baseColor, 0.78));
     ctx.fillStyle = fg;
-    ctx.fill();
+    ctx.fill(bladeOutline);
   }
 
   // 2. Damascus Pattern (if Damascus steel)
   if (st.damascus && (shape > 0.35 || assembled)) {
     ctx.save();
-    ctx.clip();
+    ctx.clip(bladeOutline);
     ctx.globalAlpha = quality >= 88 ? 0.45 : 0.3;
     ctx.strokeStyle = heat > 0.3 ? "rgba(255,200,100,0.4)" : shade(baseColor, 1.4);
     ctx.lineWidth = quality >= 90 ? 1.2 : 1.6;
@@ -353,7 +224,7 @@ function drawSwordBody(
   // 3. Meteorite Cosmic Flecks
   if (st.stars && (shape > 0.4 || assembled)) {
     ctx.save();
-    ctx.clip();
+    ctx.clip(bladeOutline);
     for (let i = 0; i < 24; i++) {
       const sx = 20 + ((i * 59) % (bladeLen - 30));
       const sy = (Math.sin(i * 2.3) * 0.7) * (W * 0.35);
@@ -436,7 +307,7 @@ function drawSwordBody(
   // 5. Specular Sheen Sweep (Velvet inspection or high quality)
   if (assembled && quality >= 70 && heat < 0.25) {
     ctx.save();
-    ctx.clip();
+    ctx.clip(bladeOutline);
     const sweepX = bladeLen * lightOffset;
     const sg = ctx.createLinearGradient(sweepX - 45, -W, sweepX + 45, W);
     sg.addColorStop(0, "rgba(255,255,255,0)");
@@ -447,15 +318,30 @@ function drawSwordBody(
     ctx.restore();
   }
 
+  ctx.save();
+  ctx.clip(bladeOutline);
+  // 5b. Raw Billet Mill Scale Texture
+  if (isRawBillet) {
+    drawRawBilletTexture(ctx, bladeLen, W, heat);
+  }
+
+  // 5c. Metallurgical Hammer Facets (Worked steel on anvil)
+  if (!assembled && shape >= 0.22 && opts.zoneProgress) {
+    drawMetallurgicalFacets(ctx, bladeLen, W, opts.zoneProgress, opts.targetZone, heat);
+  }
+
   // 6. Quality Flaws: Hammer marks, jagged notches, forge scale stains (Low Quality < 60)
-  if (quality < 65 || warp > 0.18) {
+  // Gated: only visible once forging has begun on anvil (never on untouched raw billet)
+  if ((quality < 65 || warp > 0.18) && shape >= 0.22) {
     drawForgingFlaws(ctx, bladeLen, W, quality, warp);
   }
 
-  // 7. Structural Cracks / Stress Fissures
+  // 7. Structural Cracks / Stress Fissures (Branching crystalline fractures on cold strikes)
   if (cracks > 0) {
-    drawCrackFissures(ctx, bladeLen, W, cracks, heat);
+    drawColdStressFractures(ctx, bladeLen, W, cracks, heat);
   }
+
+  ctx.restore();
 
   // 8. Runes & Inscriptions (Bíblia Estética: Gravação física e iluminação controlada)
   const defaultText = design.runeSymbol ? design.runeSymbol : (design.runes ? "ᚠ · ᚨ · ᛊ" : "AETHELGARD");
@@ -476,7 +362,7 @@ function drawSwordBody(
   // 9. Outer Blade Outline / Razor Edge Stroke
   ctx.lineWidth = quality >= 88 ? 1.0 : 1.4;
   ctx.strokeStyle = heat > 0.3 ? "rgba(80,20,10,0.8)" : "rgba(20,15,12,0.85)";
-  ctx.stroke();
+  ctx.stroke(bladeOutline);
 
   ctx.restore();
 }
@@ -609,31 +495,6 @@ function drawForgingFlaws(
     }
   }
 
-  ctx.restore();
-}
-
-function drawCrackFissures(
-  ctx: CanvasRenderingContext2D,
-  bladeLen: number,
-  W: number,
-  cracks: number,
-  heat: number,
-) {
-  ctx.save();
-  ctx.lineWidth = 1.6;
-  ctx.strokeStyle = heat > 0.3 ? "rgba(255, 60, 20, 0.95)" : "rgba(15, 8, 6, 0.95)";
-  ctx.shadowColor = heat > 0.3 ? "rgba(255, 80, 0, 0.8)" : "transparent";
-  ctx.shadowBlur = 6;
-
-  for (let c = 0; c < Math.min(cracks, 3); c++) {
-    const startX = bladeLen * (0.35 + c * 0.22);
-    ctx.beginPath();
-    ctx.moveTo(startX, -W * 0.45);
-    ctx.lineTo(startX + 6, -W * 0.15);
-    ctx.lineTo(startX - 4, W * 0.1);
-    ctx.lineTo(startX + 5, W * 0.42);
-    ctx.stroke();
-  }
   ctx.restore();
 }
 

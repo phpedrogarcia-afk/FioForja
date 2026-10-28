@@ -165,10 +165,13 @@ async function main() {
 
   const outputDir = join(projectRoot, "APK");
   await mkdir(outputDir, { recursive: true });
-  const latestApk = join(outputDir, "FioForja-teste.apk");
-  const versionedApk = join(outputDir, "FioForja-debug-v" + packageInfo[3] + ".apk");
+  const candidateOnly = process.argv.includes("--candidate-only");
+  const latestName = candidateOnly ? "FioForja-INT-01-v" + packageInfo[3] + ".apk" : "FioForja-teste.apk";
+  const infoName = candidateOnly ? "BUILD-INFO-INT-01-v" + packageInfo[3] + ".txt" : "BUILD-INFO.txt";
+  const latestApk = join(outputDir, latestName);
+  const versionedApk = candidateOnly ? latestApk : join(outputDir, "FioForja-debug-v" + packageInfo[3] + ".apk");
   await copyFile(apkPath, latestApk);
-  await copyFile(apkPath, versionedApk);
+  if (!candidateOnly) await copyFile(apkPath, versionedApk);
 
   const latestStat = await stat(latestApk);
   const checksum = await sha256(latestApk);
@@ -201,10 +204,10 @@ async function main() {
     "Renderizador: na tela inicial, toque em Visual da lamina para alternar entre Classico e Weapon DNA experimental.",
     "",
   ].join("\n");
-  await writeFile(join(outputDir, "BUILD-INFO.txt"), info, "utf8");
-  await writeFile(join(outputDir, "COMO-INSTALAR.txt"), installInstructions, "utf8");
+  await writeFile(join(outputDir, infoName), info, "utf8");
+  if (!candidateOnly) await writeFile(join(outputDir, "COMO-INSTALAR.txt"), installInstructions, "utf8");
 
-  const finalFiles = ["FioForja-teste.apk", "FioForja-debug-v" + packageInfo[3] + ".apk", "BUILD-INFO.txt", "COMO-INSTALAR.txt"];
+  const finalFiles = candidateOnly ? [latestName, infoName] : ["FioForja-teste.apk", "FioForja-debug-v" + packageInfo[3] + ".apk", "BUILD-INFO.txt", "COMO-INSTALAR.txt"];
   for (const destination of deliveryDirs) {
     if (destination === resolve(outputDir)) continue;
     await mkdir(destination, { recursive: true });
