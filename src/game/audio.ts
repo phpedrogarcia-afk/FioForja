@@ -4,6 +4,55 @@ let sfx: GainNode | null = null;
 let amb: GainNode | null = null;
 let muted = false;
 let fireTimer: number | null = null;
+let authorized = false;
+let resumeBlocked = false;
+let reconciliation: Promise<void> | null = null;
+const activity = { document: true, native: true, page: true };
+const sources = new Set<AudioScheduledSourceNode>();
+
+function active() {
+  return Object.values(activity).every(Boolean) && (typeof document === 'undefined' || document.visibilityState === 'visible');
+}
+function audible() { return authorized && active() && !muted && !resumeBlocked; }
+function canPlay() { return audible() && ctx?.state === 'running'; }
+
+function silence() {
+  if (master) { master.gain.cancelScheduledValues(now()); master.gain.setValueAtTime(0, now()); }
+  if (fireTimer !== null) { window.clearTimeout(fireTimer); fireTimer = null; }
+  for (const source of sources) { try { source.stop(); } catch { /* A source may have already ended. */ } }
+  sources.clear();
+}
+function track<T extends AudioScheduledSourceNode>(source: T): T {
+  sources.add(source);
+  source.addEventListener('ended', () => sources.delete(source), { once: true });
+  return source;
+}
+
+// One in-flight transition; every completion rechecks the latest combined activity.
+function reconcile(): Promise<void> {
+  if (!audible()) silence();
+  if (!ctx) return Promise.resolve();
+  if (reconciliation) return reconciliation;
+  const audio = ctx;
+  reconciliation = (async () => {
+    while (audio.state !== 'closed') {
+      const target = audible() ? 'running' : 'suspended';
+      if (audio.state === target) break;
+      try { if (target === 'running') await audio.resume(); else await audio.suspend(); }
+      catch { resumeBlocked = true; silence(); return; }
+    }
+    if (canPlay()) { master?.gain.setValueAtTime(1, now()); startFire(); }
+  })().finally(() => {
+    reconciliation = null;
+    if (!resumeBlocked && audio.state !== 'closed' && audio.state !== (audible() ? 'running' : 'suspended')) return reconcile();
+  });
+  return reconciliation;
+}
+
+export function setAudioActivity(source: keyof typeof activity, value: boolean): Promise<void> {
+  activity[source] = value;
+  return reconcile();
+}
 
 function now() {
   return ctx?.currentTime ?? 0;
@@ -15,10 +64,13 @@ export function isMuted() {
 
 export function setMuted(next: boolean) {
   muted = next;
-  if (master) master.gain.setTargetAtTime(next ? 0 : 1, now(), 0.02);
+  void reconcile();
 }
 
 export function unlockAudio() {
+  if (!active() || muted) return reconcile();
+  authorized = true;
+  resumeBlocked = false;
   if (!ctx) {
     ctx = new AudioContext({ latencyHint: "interactive" });
     master = ctx.createGain();
@@ -29,10 +81,9 @@ export function unlockAudio() {
     sfx.connect(master);
     amb.connect(master);
     master.connect(ctx.destination);
-    if (muted) master.gain.value = 0;
+    master.gain.value = 0;
   }
-  if (ctx.state === "suspended") void ctx.resume();
-  startFire();
+  return reconcile();
 }
 
 function envGain(duration: number, peak = 1, attack = 0.008) {
@@ -56,7 +107,7 @@ function noiseBuffer(seconds: number) {
 }
 
 export function playClang(force: number, kind: "weak" | "good" | "perfect" | "hard", zone: "base" | "mid" | "tip" = "mid") {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const t = now();
   const peak = kind === "weak" ? 0.28 : kind === "hard" ? 0.95 : kind === "perfect" ? 0.8 : 0.62;
   const zonePitchMult = zone === "base" ? 0.8 : zone === "tip" ? 1.35 : 1.0;
@@ -65,7 +116,7 @@ export function playClang(force: number, kind: "weak" | "good" | "perfect" | "ha
   const g = envGain(0.45, peak, 0.004);
   if (!g) return;
 
-  const osc = ctx.createOscillator();
+  const osc = track(ctx.createOscillator());
   osc.type = "triangle";
   osc.frequency.setValueAtTime(pitch, t);
   osc.frequency.exponentialRampToValueAtTime(pitch * 0.45, t + 0.28);
@@ -78,7 +129,7 @@ export function playClang(force: number, kind: "weak" | "good" | "perfect" | "ha
   osc.start(t);
   osc.stop(t + 0.4);
 
-  const osc2 = ctx.createOscillator();
+  const osc2 = track(ctx.createOscillator());
   osc2.type = "sine";
   osc2.frequency.value = pitch * 2.4;
   const g2 = envGain(0.18, peak * 0.35, 0.002);
@@ -90,7 +141,7 @@ export function playClang(force: number, kind: "weak" | "good" | "perfect" | "ha
 
   const buf = noiseBuffer(0.12);
   if (buf) {
-    const src = ctx.createBufferSource();
+    const src = track(ctx.createBufferSource());
     src.buffer = buf;
     const ng = envGain(0.08, peak * 0.45, 0.001);
     const hp = ctx.createBiquadFilter();
@@ -103,13 +154,13 @@ export function playClang(force: number, kind: "weak" | "good" | "perfect" | "ha
 }
 
 export function playUpgradeChime() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const audioCtx = ctx;
   const t = now();
   const notes = [523.25, 659.25, 783.99, 1046.5]; // C5, E5, G5, C6
   notes.forEach((freq, idx) => {
     const delay = idx * 0.07;
-    const osc = audioCtx.createOscillator();
+    const osc = track(audioCtx.createOscillator());
     osc.type = "sine";
     osc.frequency.setValueAtTime(freq, t + delay);
     const g = envGain(0.65, 0.28, 0.01);
@@ -122,10 +173,10 @@ export function playUpgradeChime() {
 }
 
 export function playWhoosh() {
-  if (!ctx) return;
+  if (!ctx || !canPlay()) return;
   const buf = noiseBuffer(0.25);
   if (!buf) return;
-  const src = ctx.createBufferSource();
+  const src = track(ctx.createBufferSource());
   src.buffer = buf;
   const f = ctx.createBiquadFilter();
   f.type = "bandpass";
@@ -138,10 +189,10 @@ export function playWhoosh() {
 }
 
 export function playHiss() {
-  if (!ctx) return;
+  if (!ctx || !canPlay()) return;
   const buf = noiseBuffer(0.7);
   if (!buf) return;
-  const src = ctx.createBufferSource();
+  const src = track(ctx.createBufferSource());
   src.buffer = buf;
   const f = ctx.createBiquadFilter();
   f.type = "highpass";
@@ -153,8 +204,8 @@ export function playHiss() {
 }
 
 export function playPull() {
-  if (!ctx || !sfx) return;
-  const osc = ctx.createOscillator();
+  if (!ctx || !sfx || !canPlay()) return;
+  const osc = track(ctx.createOscillator());
   osc.type = "sine";
   osc.frequency.setValueAtTime(220, now());
   osc.frequency.exponentialRampToValueAtTime(90, now() + 0.22);
@@ -165,9 +216,9 @@ export function playPull() {
 }
 
 export function playCrack() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const t = now();
-  const osc = ctx.createOscillator();
+  const osc = track(ctx.createOscillator());
   osc.type = "sawtooth";
   osc.frequency.setValueAtTime(380, t);
   osc.frequency.exponentialRampToValueAtTime(140, t + 0.18);
@@ -183,7 +234,7 @@ export function playCrack() {
 
   const buf = noiseBuffer(0.15);
   if (buf) {
-    const src = ctx.createBufferSource();
+    const src = track(ctx.createBufferSource());
     src.buffer = buf;
     const ng = envGain(0.12, 0.45, 0.001);
     const hp = ctx.createBiquadFilter();
@@ -196,10 +247,10 @@ export function playCrack() {
 }
 
 export function playShatter() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const t = now();
   // Catastrophic metal snap
-  const osc = ctx.createOscillator();
+  const osc = track(ctx.createOscillator());
   osc.type = "square";
   osc.frequency.setValueAtTime(280, t);
   osc.frequency.exponentialRampToValueAtTime(45, t + 0.4);
@@ -209,7 +260,7 @@ export function playShatter() {
   osc.stop(t + 0.5);
 
   // Hollow dull clunk
-  const osc2 = ctx.createOscillator();
+  const osc2 = track(ctx.createOscillator());
   osc2.type = "triangle";
   osc2.frequency.setValueAtTime(110, t);
   osc2.frequency.exponentialRampToValueAtTime(30, t + 0.6);
@@ -220,7 +271,7 @@ export function playShatter() {
 
   const buf = noiseBuffer(0.4);
   if (buf) {
-    const src = ctx.createBufferSource();
+    const src = track(ctx.createBufferSource());
     src.buffer = buf;
     const ng = envGain(0.35, 0.5, 0.002);
     const lp = ctx.createBiquadFilter();
@@ -233,11 +284,11 @@ export function playShatter() {
 }
 
 export function playRuneHum() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const t = now();
   const freqs = [528, 792, 1056];
   for (const f of freqs) {
-    const osc = ctx.createOscillator();
+    const osc = track(ctx.createOscillator());
     osc.type = "sine";
     osc.frequency.setValueAtTime(f, t);
     osc.frequency.linearRampToValueAtTime(f * 1.02, t + 0.6);
@@ -251,12 +302,13 @@ export function playRuneHum() {
 }
 
 function startFire() {
-  if (!ctx || !amb || fireTimer != null) return;
+  if (!ctx || !amb || !canPlay() || fireTimer != null) return;
   const tick = () => {
-    if (!ctx || !amb) return;
+    fireTimer = null;
+    if (!ctx || !amb || !canPlay()) return;
     const buf = noiseBuffer(0.35);
     if (!buf) return;
-    const src = ctx.createBufferSource();
+    const src = track(ctx.createBufferSource());
     src.buffer = buf;
     const f = ctx.createBiquadFilter();
     f.type = "lowpass";
@@ -273,7 +325,7 @@ function startFire() {
 }
 
 export function playCoinJingle() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const audioCtx = ctx;
   const t = now();
   // Delicate multi-tone coin chime with natural organic pitch jitter (+/- 2.5%)
@@ -287,7 +339,7 @@ export function playCoinJingle() {
   const choice = pairs[Math.floor(Math.random() * pairs.length)];
   choice.forEach((freq, idx) => {
     const delay = idx * (0.045 + Math.random() * 0.015);
-    const osc = audioCtx.createOscillator();
+    const osc = track(audioCtx.createOscillator());
     osc.type = "sine";
     osc.frequency.setValueAtTime(freq * jitter, t + delay);
     // Envelope: quick crisp transient attack and pure metallic decay
@@ -301,13 +353,13 @@ export function playCoinJingle() {
 }
 
 export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" | "Lendária" | "Relíquia") {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const audioCtx = ctx;
   const t = now();
 
   if (rarity === "Comum") {
     // Quick clean ping
-    const osc = audioCtx.createOscillator();
+    const osc = track(audioCtx.createOscillator());
     osc.type = "triangle";
     osc.frequency.setValueAtTime(783.99, t);
     const g = envGain(0.2, 0.25, 0.005);
@@ -320,7 +372,7 @@ export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" 
     // Dual chord
     const freqs = [783.99, 987.77]; // G5, B5
     freqs.forEach((f) => {
-      const osc = audioCtx.createOscillator();
+      const osc = track(audioCtx.createOscillator());
       osc.type = "sine";
       osc.frequency.setValueAtTime(f, t);
       const g = envGain(0.3, 0.25, 0.008);
@@ -335,7 +387,7 @@ export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" 
     const notes = [783.99, 987.77, 1174.66]; // G5, B5, D6
     notes.forEach((freq, idx) => {
       const delay = idx * 0.07;
-      const osc = audioCtx.createOscillator();
+      const osc = track(audioCtx.createOscillator());
       osc.type = "sine";
       osc.frequency.setValueAtTime(freq, t + delay);
       const g = envGain(0.45, 0.3, 0.008);
@@ -350,7 +402,7 @@ export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" 
     const notes = [587.33, 739.99, 880.0, 1174.66]; // D5, F#5, A5, D6
     notes.forEach((freq, idx) => {
       const delay = idx * 0.08;
-      const osc = audioCtx.createOscillator();
+      const osc = track(audioCtx.createOscillator());
       osc.type = "triangle";
       osc.frequency.setValueAtTime(freq, t + delay);
       const g = envGain(0.65, 0.35, 0.01);
@@ -365,7 +417,7 @@ export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" 
     const notes = [523.25, 659.25, 783.99, 1046.5, 1318.5]; // C5, E5, G5, C6, E6
     notes.forEach((freq, idx) => {
       const delay = idx * 0.09;
-      const osc = audioCtx.createOscillator();
+      const osc = track(audioCtx.createOscillator());
       osc.type = "sawtooth";
       osc.frequency.setValueAtTime(freq, t + delay);
       const f = audioCtx.createBiquadFilter();
@@ -383,7 +435,7 @@ export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" 
     // Relic: deep ancient resonance with subharmonics
     const notes = [110.0, 220.0, 440.0, 554.37, 659.25];
     notes.forEach((freq, idx) => {
-      const osc = audioCtx.createOscillator();
+      const osc = track(audioCtx.createOscillator());
       osc.type = idx === 0 ? "triangle" : "sine";
       osc.frequency.setValueAtTime(freq, t);
       osc.frequency.exponentialRampToValueAtTime(freq * 0.98, t + 1.2);
@@ -398,10 +450,10 @@ export function playLootFanfare(rarity: "Comum" | "Incomum" | "Rara" | "Épica" 
 }
 
 export function playFusionHum() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const audioCtx = ctx;
   const t = now();
-  const osc = audioCtx.createOscillator();
+  const osc = track(audioCtx.createOscillator());
   osc.type = "sine";
   osc.frequency.setValueAtTime(160, t);
   osc.frequency.exponentialRampToValueAtTime(420, t + 0.8);
@@ -414,14 +466,14 @@ export function playFusionHum() {
 }
 
 export function playFusionSuccess() {
-  if (!ctx || !sfx) return;
+  if (!ctx || !sfx || !canPlay()) return;
   const audioCtx = ctx;
   const t = now();
   // Harmonic chime
   const notes = [440, 554.37, 659.25, 880];
   notes.forEach((freq, idx) => {
     const delay = idx * 0.07;
-    const osc = audioCtx.createOscillator();
+    const osc = track(audioCtx.createOscillator());
     osc.type = "triangle";
     osc.frequency.setValueAtTime(freq, t + delay);
     const g = envGain(0.7, 0.35, 0.01);
@@ -431,8 +483,4 @@ export function playFusionSuccess() {
       osc.stop(t + delay + 0.7);
     }
   });
-}
-
-export function resumeAudio() {
-  if (ctx?.state === "suspended") void ctx.resume();
 }

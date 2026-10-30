@@ -1,0 +1,41 @@
+{
+  "mode": "candidate",
+  "scope": "DISPOSABLE_AVD_SYNTHETIC_SAVE",
+  "checks": [
+    {
+      "label": "Home 30 seconds",
+      "before": {
+        "contexts": 1,
+        "state": "running",
+        "time": 3.632,
+        "starts": 13,
+        "gain": 1,
+        "visibility": "visible"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 15,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    }
+  ],
+  "install": "Performing Streamed Install\r\nSuccess\r\n",
+  "upgrade": {
+    "identicalSave": true,
+    "sha256": "4620ba643b4cf4772acf1a10beeaf82d31dc5e419543b60a2625b521ee50fba4",
+    "marker": "AUD01-synthetic-only"
+  },
+  "foreground": {
+    "contexts": 1,
+    "state": "running",
+    "time": 0.9066666666666666,
+    "starts": 3,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "result": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n15 !== 13\n"
+}

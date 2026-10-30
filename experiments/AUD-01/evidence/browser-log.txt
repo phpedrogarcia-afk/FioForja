@@ -1,0 +1,9 @@
+[
+  { foreground: { contexts: 1, state: 'running', starts: 1 } },
+  {
+    afterCyclesAndMute: { contexts: 1, state: 'suspended', starts: 7 },
+    result: 'PASS',
+    visibilityEvents: 'synthetic; real browser AudioContext'
+  },
+  { mutePersistsAcrossReload: true, legitimateGestureRecovery: true }
+]

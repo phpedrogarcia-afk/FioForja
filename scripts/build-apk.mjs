@@ -166,8 +166,10 @@ async function main() {
   const outputDir = join(projectRoot, "APK");
   await mkdir(outputDir, { recursive: true });
   const candidateOnly = process.argv.includes("--candidate-only");
-  const latestName = candidateOnly ? "FioForja-INT-01-v" + packageInfo[3] + ".apk" : "FioForja-teste.apk";
-  const infoName = candidateOnly ? "BUILD-INFO-INT-01-v" + packageInfo[3] + ".txt" : "BUILD-INFO.txt";
+  const candidateLabel = process.argv.find(arg => arg.startsWith('--candidate-label='))?.split('=')[1] || 'INT-01';
+  if (!/^[A-Za-z0-9-]+$/.test(candidateLabel)) throw new Error('Invalid APK candidate label');
+  const latestName = candidateOnly ? "FioForja-" + candidateLabel + "-v" + packageInfo[3] + ".apk" : "FioForja-teste.apk";
+  const infoName = candidateOnly ? "BUILD-INFO-" + candidateLabel + "-v" + packageInfo[3] + ".txt" : "BUILD-INFO.txt";
   const latestApk = join(outputDir, latestName);
   const versionedApk = candidateOnly ? latestApk : join(outputDir, "FioForja-debug-v" + packageInfo[3] + ".apk");
   await copyFile(apkPath, latestApk);

@@ -1,5 +1,7 @@
 # FioForja — AI Start Here
 
+**AUD-01 — 29/10/2026:** [ciclo de vida sonoro](specs/audio-lifecycle.md), candidato isolado sobre INT-01, sem mudanças de gameplay. [Evidências e limites](../experiments/AUD-01/README.md). Poco pendente; não integrado à main.
+
 **INT-01 — 28/10/2026:** [candidato integrado da Forja Viva](../experiments/INT-01/README.md), base ECO-01 + M04A, branch `codex/living-forge-integration-int01`. Regressão web verificada; Android PARTIAL, Poco não testado. Física/save/economia preservados; sem main/push.
 
 **M04A — 28/10/2026:** [primeira forja contextual](specs/forge-onboarding.md), baseada no checkpoint mobile `9b09a36` (M03A + Coleção). Usa snapshots existentes e metadados opcionais v5; não altera física/renderização. [Evidências e pendências](../experiments/M04A-first-forge/README.md). A main remota `3ad7239` diverge desta linha; integração não realizada.

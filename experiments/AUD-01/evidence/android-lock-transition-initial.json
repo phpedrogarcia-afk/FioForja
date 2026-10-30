@@ -1,0 +1,170 @@
+{
+  "mode": "candidate",
+  "scope": "DISPOSABLE_AVD_SYNTHETIC_SAVE",
+  "checks": [
+    {
+      "label": "Home 30 seconds",
+      "settledAfterMs": 1755,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 1",
+      "settledAfterMs": 1713,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 2.632,
+        "starts": 9,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 2.632,
+        "starts": 9,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 2",
+      "settledAfterMs": 1609,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.8133333333333335,
+        "starts": 17,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.8133333333333335,
+        "starts": 17,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 3",
+      "settledAfterMs": 1662,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 7.266666666666667,
+        "starts": 25,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 7.266666666666667,
+        "starts": 25,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 4",
+      "settledAfterMs": 1797,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 9.626666666666667,
+        "starts": 33,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 9.626666666666667,
+        "starts": 33,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 5",
+      "settledAfterMs": 1640,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 11.717333333333332,
+        "starts": 40,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 11.717333333333332,
+        "starts": 40,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "muted return",
+      "settledAfterMs": 703,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 13.170666666666667,
+        "starts": 45,
+        "gain": 1,
+        "visibility": "visible"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 13.170666666666667,
+        "starts": 45,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    }
+  ],
+  "upgrade": {
+    "identicalSave": true,
+    "sha256": "f1eb008576f8a3433cf340234842115fad406add8a190c2ec19c1d57548aa16c",
+    "marker": "AUD01-synthetic-only"
+  },
+  "continuedFrom": "android-background-proof.json: same APK; suspended 30s and upgrade already proven; gain.value was an invalid silence assertion on a suspended context",
+  "foreground": {
+    "contexts": 1,
+    "state": "running",
+    "time": 0.816,
+    "starts": 3,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "locked": {
+    "contexts": 1,
+    "state": "running",
+    "time": 14.533333333333333,
+    "starts": 50,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "result": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ 'running'\n- 'suspended'\n"
+}

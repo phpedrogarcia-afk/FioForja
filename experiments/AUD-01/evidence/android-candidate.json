@@ -1,0 +1,191 @@
+{
+  "mode": "candidate",
+  "scope": "DISPOSABLE_AVD_SYNTHETIC_SAVE",
+  "checks": [
+    {
+      "label": "Home 30 seconds",
+      "settledAfterMs": 1755,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 1",
+      "settledAfterMs": 1742,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 2.632,
+        "starts": 10,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 2.632,
+        "starts": 10,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 2",
+      "settledAfterMs": 1766,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.904,
+        "starts": 18,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.904,
+        "starts": 18,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 3",
+      "settledAfterMs": 1703,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 7.082666666666666,
+        "starts": 26,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 7.082666666666666,
+        "starts": 26,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 4",
+      "settledAfterMs": 1686,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 9.354666666666667,
+        "starts": 34,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 9.354666666666667,
+        "starts": 34,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 5",
+      "settledAfterMs": 1770,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 11.626666666666667,
+        "starts": 42,
+        "gain": 1,
+        "visibility": "visible"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 11.626666666666667,
+        "starts": 42,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "muted return",
+      "settledAfterMs": 590,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 13.170666666666667,
+        "starts": 47,
+        "gain": 1,
+        "visibility": "visible"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 13.170666666666667,
+        "starts": 47,
+        "gain": 1,
+        "visibility": "visible"
+      }
+    },
+    {
+      "label": "during active forge",
+      "settledAfterMs": 1833,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 18.437333333333335,
+        "starts": 67,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 18.437333333333335,
+        "starts": 67,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    }
+  ],
+  "upgrade": {
+    "identicalSave": true,
+    "sha256": "f1eb008576f8a3433cf340234842115fad406add8a190c2ec19c1d57548aa16c",
+    "marker": "AUD01-synthetic-only"
+  },
+  "continuedFrom": "android-background-proof.json: same APK; suspended 30s and upgrade already proven; gain.value was an invalid silence assertion on a suspended context",
+  "foreground": {
+    "contexts": 1,
+    "state": "running",
+    "time": 0.7253333333333334,
+    "starts": 3,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "locked": {
+    "contexts": 1,
+    "state": "suspended",
+    "time": 14.533333333333333,
+    "starts": 52,
+    "gain": 1,
+    "visibility": "hidden"
+  },
+  "lockPower": "  mWakefulness=Asleep\r",
+  "forgePreserved": true,
+  "result": "PASS_AVD_STATE_AND_SOURCE_OBSERVATIONS"
+}

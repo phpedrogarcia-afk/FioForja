@@ -1,0 +1,11 @@
+{
+  "package": "com.projetofio.fioforja",
+  "versionName": "0.2.11",
+  "versionCode": 13,
+  "sha256": "1deb98bbcafbfdff600d70cac00b7cb42a22b65d03d6595e5882fb716f987d9b",
+  "signature_sha256": "29896d7ad281e0f642a44d513b2b277a3e1723de2df0d796ea0eff1a8af195bc",
+  "baseline_signature_same": true,
+  "source_base": "d629a1fe3db6206081f8f4f1ebb07ed837f14c5b",
+  "source_patch": "AUD-01 working tree; build-info explicitly marks uncommitted source",
+  "poco_audio": "NOT_PROVEN"
+}

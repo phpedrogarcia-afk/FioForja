@@ -1,0 +1,34 @@
+{
+  "mode": "baseline",
+  "scope": "DISPOSABLE_AVD_SYNTHETIC_SAVE",
+  "checks": [
+    {
+      "label": "Home 30 seconds",
+      "before": {
+        "contexts": 1,
+        "state": "running",
+        "time": 2.4506666666666668,
+        "starts": 9,
+        "gain": 1,
+        "visibility": "visible"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "running",
+        "time": 32.608,
+        "starts": 116,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    }
+  ],
+  "foreground": {
+    "contexts": 1,
+    "state": "running",
+    "time": 1.816,
+    "starts": 6,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "result": "BASELINE_RECORDED"
+}

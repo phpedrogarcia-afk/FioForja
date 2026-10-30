@@ -1,0 +1,162 @@
+{
+  "mode": "candidate",
+  "scope": "DISPOSABLE_AVD_SYNTHETIC_SAVE",
+  "checks": [
+    {
+      "label": "Home 30 seconds",
+      "settledAfterMs": 1755,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 1",
+      "settledAfterMs": 1795,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 2.632,
+        "starts": 9,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 2.632,
+        "starts": 9,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 2",
+      "settledAfterMs": 1672,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.904,
+        "starts": 17,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.904,
+        "starts": 17,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 3",
+      "settledAfterMs": 1656,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 7.082666666666666,
+        "starts": 24,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 7.082666666666666,
+        "starts": 24,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 4",
+      "settledAfterMs": 1814,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 9.445333333333334,
+        "starts": 32,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 9.445333333333334,
+        "starts": 32,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "rapid cycle 5",
+      "settledAfterMs": 1601,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 11.717333333333332,
+        "starts": 40,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 11.717333333333332,
+        "starts": 40,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    },
+    {
+      "label": "muted return",
+      "settledAfterMs": 686,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 13.352,
+        "starts": 46,
+        "gain": 1,
+        "visibility": "visible"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 13.352,
+        "starts": 46,
+        "gain": 1,
+        "visibility": "visible"
+      }
+    }
+  ],
+  "upgrade": {
+    "identicalSave": true,
+    "sha256": "f1eb008576f8a3433cf340234842115fad406add8a190c2ec19c1d57548aa16c",
+    "marker": "AUD01-synthetic-only"
+  },
+  "continuedFrom": "android-background-proof.json: same APK; suspended 30s and upgrade already proven; gain.value was an invalid silence assertion on a suspended context",
+  "foreground": {
+    "contexts": 1,
+    "state": "running",
+    "time": 0.9066666666666666,
+    "starts": 3,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "result": "FAIL",
+  "error": "TimeoutError: page.waitForFunction: Timeout 4000ms exceeded."
+}

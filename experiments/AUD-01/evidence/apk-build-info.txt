@@ -1,0 +1,12 @@
+FioForja Android debug build
+Package: com.projetofio.fioforja
+Version: 0.2.11 (code 13)
+Android: minSdk 24, targetSdk 36
+Signature: debug (verified by apksigner)
+Git HEAD: d629a1fe3db6206081f8f4f1ebb07ed837f14c5b
+Uncommitted source changes: YES
+Size: 12139217 bytes (11.58 MiB)
+SHA-256: 1deb98bbcafbfdff600d70cac00b7cb42a22b65d03d6595e5882fb716f987d9b
+APK: C:\Users\phped\.codex\worktrees\audio-lifecycle-aud01\FioForja\APK\FioForja-AUD-01-v0.2.11.apk
+Versioned copy: C:\Users\phped\.codex\worktrees\audio-lifecycle-aud01\FioForja\APK\FioForja-AUD-01-v0.2.11.apk
+Delivery directories: C:\Users\phped\.codex\worktrees\audio-lifecycle-aud01\FioForja\APK | C:\Users\phped\Projetos\FioForja\FioForja\APK | C:\Users\phped\Documents\FioForja\APK

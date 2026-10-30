@@ -1,0 +1,42 @@
+{
+  "mode": "candidate",
+  "scope": "DISPOSABLE_AVD_SYNTHETIC_SAVE",
+  "checks": [
+    {
+      "label": "Home 30 seconds",
+      "settledAfterMs": 1755,
+      "before": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      },
+      "after": {
+        "contexts": 1,
+        "state": "suspended",
+        "time": 4.450666666666667,
+        "starts": 16,
+        "gain": 1,
+        "visibility": "hidden"
+      }
+    }
+  ],
+  "install": "Performing Streamed Install\r\nSuccess\r\n",
+  "upgrade": {
+    "identicalSave": true,
+    "sha256": "f1eb008576f8a3433cf340234842115fad406add8a190c2ec19c1d57548aa16c",
+    "marker": "AUD01-synthetic-only"
+  },
+  "foreground": {
+    "contexts": 1,
+    "state": "running",
+    "time": 0.9066666666666666,
+    "starts": 3,
+    "gain": 1,
+    "visibility": "visible"
+  },
+  "result": "FAIL",
+  "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n1 !== 0\n"
+}

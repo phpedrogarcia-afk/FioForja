@@ -1,0 +1,15 @@
+✔ uninitialized/hidden audio never allocates a context or starts effects (7.3799ms)
+✔ foreground, active effect cancellation, background guards, mute and valid return (6.3633ms)
+✔ pending initialization/resume is serialized against hide and stale sources (3.4601ms)
+✔ resume rejection is contained and only a new legitimate gesture retries (2.9444ms)
+✔ background during first asynchronous unlock wins over its late completion (2.3842ms)
+✔ one binding owns visibility/page events and cleanup is idempotent (1.3078ms)
+✔ late native registration is removed after unmount rather than leaked (3.6333ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 123.31

@@ -1,5 +1,8 @@
 import { normalizeOnboarding, observeOnboarding, type ForgeInputMode } from "./forgeOnboarding";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { App } from '@capacitor/app';
+import { Capacitor } from '@capacitor/core';
+import { bindAudioLifecycle } from './audioLifecycle';
 import { ForgeCanvas } from "./ForgeCanvas";
 import { loadGameImages, type GameImages } from "./assets";
 import {
@@ -7,7 +10,6 @@ import {
   playCoinJingle,
   playLootFanfare,
   playUpgradeChime,
-  resumeAudio,
   setMuted,
   unlockAudio,
 } from "./audio";
@@ -207,13 +209,10 @@ export function GameApp() {
     mq.addEventListener("change", onMq);
     void loadGameImages().then(setImages);
     setMuted(loaded.muted);
-    const onVis = () => {
-      if (document.visibilityState === "visible") resumeAudio();
-    };
-    document.addEventListener("visibilitychange", onVis);
+    const cleanupAudio = bindAudioLifecycle(document, window, Capacitor.isNativePlatform() ? App : undefined);
     return () => {
       mq.removeEventListener("change", onMq);
-      document.removeEventListener("visibilitychange", onVis);
+      cleanupAudio();
     };
   }, []);
 

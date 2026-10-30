@@ -1,0 +1,4 @@
+
+> fio-forja@0.2.11 typecheck
+> tsc --noEmit
+
