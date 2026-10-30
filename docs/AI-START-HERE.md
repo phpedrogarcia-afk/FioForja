@@ -1,5 +1,7 @@
 # FioForja — AI Start Here
 
+**UX-RESET-01 — direção aprovada:** [FIOFORJA-DIRECT-FORGE-001](DECISIONS.md) determina a espada como entrada, quatro destinos e preparação por modelo. A implementação nesta branch é candidata em avaliação; a aprovação humana e integração à main permanecem pendentes. AUD-01 e INT-01 são preservadas.
+
 **AUD-01 — 29/10/2026:** [ciclo de vida sonoro](specs/audio-lifecycle.md), candidato isolado sobre INT-01, sem mudanças de gameplay. [Evidências e limites](../experiments/AUD-01/README.md). Poco pendente; não integrado à main.
 
 **INT-01 — 28/10/2026:** [candidato integrado da Forja Viva](../experiments/INT-01/README.md), base ECO-01 + M04A, branch `codex/living-forge-integration-int01`. Regressão web verificada; Android PARTIAL, Poco não testado. Física/save/economia preservados; sem main/push.

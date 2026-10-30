@@ -11,7 +11,7 @@ export function BottomNav({
   return (
     <nav
       aria-label="Seções principais"
-      className="z-20 grid shrink-0 grid-cols-5 gap-1 border-t border-[#4b3923] bg-[#19150f] px-1.5 pt-1.5 pb-[max(0.375rem,env(safe-area-inset-bottom))]"
+      className="z-20 grid shrink-0 grid-cols-4 gap-1 border-t border-[#4b3923] bg-[#19150f] px-1.5 pt-1.5 pb-[max(0.375rem,env(safe-area-inset-bottom))]"
     >
       {WORKSHOP_SECTIONS.map(({ id, label, Icon }) => {
         const current = active === id;

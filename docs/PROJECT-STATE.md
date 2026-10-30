@@ -1,3 +1,5 @@
+**UX-RESET-01 — 30/10/2026:** candidata isolada sobre AUD-01 `b11c985`: [direção de produto](DECISIONS.md) e [evidências](../experiments/UX-RESET-01/README.md). A abertura apresenta a espada, fabricação direta e quatro destinos; os projetos, requisitos, transações, saves antigos e núcleos existentes são preservados. A direção é aprovada, mas a avaliação humana no Poco e a integração à main permanecem pendentes. A simplificação específica da Fundição fica para FUND-01.
+
 **INT-01 — 28/10/2026:** [integração visual candidata](../experiments/INT-01/README.md) sobre ECO-01 `74b0065` (contém M04A). Aproveita Forja Viva com reparos de contato, enquadramento e movimento reduzido. 533 testes/526 PASS/7 SKIP; APK experimental 0.2.10/código12 separado do padrão 0.2.8. Android PARTIAL; Poco e aceitação humana pendentes. Sem merge/push. Os registros abaixo mantêm seus envelopes históricos.
 
 ## ECO-01 — 28/10/2026

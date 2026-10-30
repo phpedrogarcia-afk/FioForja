@@ -1,5 +1,7 @@
 # Navegação mobile — cinco seções integradas
 
+> **Atualização UX-RESET-01:** a direção [FIOFORJA-DIRECT-FORGE-001](../DECISIONS.md) determina quatro destinos: Forjar, Arsenal, Fundição e Loja. O conteúdo abaixo registra a implementação histórica de cinco seções; não descreve o candidato UX-RESET-01. A fabricação continua imersiva, e a oficina anterior permanece acessível como área secundária.
+
 **Estado:** `[USER-APPROVED]` arquitetura; `[AGENT-IMPLEMENTED]` integração; `[VERIFIED]` no envelope funcional Codex 08: navegador, percurso AVD e navegação básica no Poco. Candidata à avaliação humana; áudio, desempenho sustentado e primeiro frame da Revelação não foram resolvidos por esses resultados.
 **Autoridade:** [FIOFORJA-MOBILE-UX-001](../DECISIONS.md#fioforja-mobile-ux-001) e a atualização de Craft em [FIOFORJA-MOBILE-CORE-001](../DECISIONS.md#fioforja-mobile-core-001).
 **Branch de implementação:** `codex/mobile-core-integration-v1`.

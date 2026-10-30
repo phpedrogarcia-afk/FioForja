@@ -108,6 +108,7 @@ export function ShopScreen({ active = true, wallet, inventory, onPurchase, onEqu
           ? BAZAAR_ARTICLES.find((item) => item.id === panel.id)
           : undefined;
       panelHistory.current = panel?.kind === "categories" || Boolean(product);
+      if (product) setCategory(shopCategoryOf(product));
       setCategoriesOpen(panel?.kind === "categories");
       setSelected(product || null);
       if (restoreFocus && !panelHistory.current) {

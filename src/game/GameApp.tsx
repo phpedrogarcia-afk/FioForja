@@ -13,7 +13,8 @@ import {
   setMuted,
   unlockAudio,
 } from "./audio";
-import { generateForgeRewards, isForgeSnapshotValid } from "./sim";
+import { generateForgeRewards, isForgeSnapshotValid, isFusionCoreValid } from "./sim";
+import { hasRecoverableForgeAttempt, resolvePreparedCore } from "./preparedCore";
 import { defaultCareer, defaultEquippedGear, defaultInventory, defaultWallet, loadSave, writeSave } from "./save";
 import type { ComponentFusionOutcome, SwordFusionOutcome } from "./fusion";
 import {
@@ -38,7 +39,7 @@ import { WorkshopHome } from "./screens/WorkshopHome";
 import { CollectionScreen } from "./screens/CollectionScreen";
 import { ShopScreen } from "./screens/ShopScreen";
 import { CraftScreen } from "./screens/CraftScreen";
-import { DesignScreen } from "./screens/DesignScreen";
+import { DirectForgeScreen } from "./screens/DirectForgeScreen";
 import { ForgeHud } from "./screens/ForgeHud";
 import { RevealScreen } from "./screens/RevealScreen";
 import { RewardsScreen } from "./screens/RewardsScreen";
@@ -59,7 +60,7 @@ import type {
   WorkshopSection,
 } from "./types";
 import type { SimInput } from "./sim";
-import { DEFAULT_DESIGN, WORKSHOP_EQUIPMENT } from "./catalog";
+import { CANONICAL_PRESETS, DEFAULT_DESIGN, WORKSHOP_EQUIPMENT } from "./catalog";
 import type { ShopArticle } from "./shop";
 import { getWeaponRenderMode, setWeaponRenderMode, type WeaponRenderMode } from "./visuals/rendererAdapter";
 
@@ -91,7 +92,7 @@ const MAIN_SCREENS: Screen[] = ["home", "collection", "forgePrep", "shop", "craf
  */
 export function GameApp() {
   const save = useRef(loadSave());
-  const [screen, setScreen] = useState<Screen>("home");
+  const [screen, setScreen] = useState<Screen>("forgePrep");
   const [weaponRenderMode, setWeaponRenderModeState] = useState<WeaponRenderMode>(() => getWeaponRenderMode());
   const [design, setDesign] = useState<SwordDesign>(DEFAULT_DESIGN);
   const [gallery, setGallery] = useState<FinishedSword[]>([]);
@@ -101,6 +102,7 @@ export function GameApp() {
   const [forgeAttempt, setForgeAttempt] = useState<ActiveForgeAttempt | null>(null);
   const [activeCore, setActiveCore] = useState<FusionCore | null>(null);
   const [prepCore, setPrepCore] = useState<FusionCore | null>(null);
+  const [coreUnavailable, setCoreUnavailable] = useState(false);
   const [onboarding, setOnboarding] = useState(() => normalizeOnboarding(save.current.forgeOnboarding));
   const [reheating, setReheating] = useState(false);
   const [inputMode, setInputMode] = useState<ForgeInputMode>(() => typeof window !== "undefined" && window.matchMedia("(pointer: coarse) and (hover: none)").matches ? "touch" : "mouse");
@@ -144,6 +146,15 @@ export function GameApp() {
     setCareer(next.career);
   }, []);
 
+  // An older save can contain both an active attempt and a prepared core. Preserve
+  // that preparation when the attempt ends instead of silently forgetting it.
+  const restorePreparedCore = useCallback((next: SaveData) => {
+    const prepared = resolvePreparedCore(next);
+    setPrepCore(prepared.core);
+    setCoreUnavailable(prepared.unavailable);
+    if (next.preparedFusionCoreId) setDesign(next.lastDesign);
+  }, []);
+
   const persist = useCallback((patch: Partial<SaveData>): import("./types").SaveResult => {
     const next = { ...save.current, ...patch };
     const res = writeSave(next);
@@ -157,10 +168,13 @@ export function GameApp() {
 
   // Usa o campo existente: retornar da Loja ou reabrir mantém a preparação.
   const changePreparation = useCallback((next: SwordDesign) => {
-    setDesign(next);
-    if (!persist({ lastDesign: next }).ok) {
+    if (!persist({ lastDesign: next, preparedFusionCoreId: null }).ok) {
       showError("Não foi possível guardar a preparação. Tente novamente antes de fechar.");
+      return false;
     }
+    setDesign(next);
+    setCoreUnavailable(false);
+    return true;
   }, [persist, showError]);
 
   /** Navegação com entrada de histórico para o gesto/botão Voltar do Android. */
@@ -169,7 +183,7 @@ export function GameApp() {
     setFlash(null);
     if (typeof window === "undefined") return;
     try {
-      window.history.pushState({ fioSection: next, fio: true }, "", "#" + next);
+      window.history.pushState({ fioSection: next, fioProfile: next === "home", fio: true }, "", "#" + next);
     } catch {
       /* histórico indisponível não bloqueia a navegação */
     }
@@ -180,27 +194,30 @@ export function GameApp() {
     save.current = loaded;
     setOnboarding(normalizeOnboarding(loaded.forgeOnboarding));
     setGallery(loaded.gallery);
-    setDesign(loaded.lastDesign);
+    let initialDesign = loaded.lastDesign;
+    try {
+      if (!window.localStorage.getItem('a-forja-save') && !window.localStorage.getItem('a-forja-save-backup')) {
+        const initial = CANONICAL_PRESETS.find((p) => p.id === 'guarda_medieval');
+        if (initial) initialDesign = { ...initial.design, id: initial.id };
+      }
+    } catch { /* Storage errors must not replace an existing design. */ }
+    setDesign(initialDesign);
     setWallet(loaded.wallet || defaultWallet);
     setInventory(loaded.inventory || defaultInventory);
     setCareer(loaded.career || defaultCareer);
     setMutedUi(loaded.muted);
+    const prepared = resolvePreparedCore(loaded);
+    setPrepCore(prepared.core);
+    setCoreUnavailable(prepared.unavailable);
 
     if (typeof window !== "undefined") {
       try {
-        window.history.replaceState({ fioSection: "home", fio: true }, "", "#home");
+        const initialScreen = window.location.hash === "#craft" ? "craft" : "forgePrep";
+        setScreen(initialScreen);
+        window.history.replaceState({ fioSection: initialScreen, fio: true }, "", "#" + initialScreen);
       } catch {
         /* ignore */
       }
-    }
-
-    if (
-      loaded.activeForgeAttempt &&
-      (loaded.activeForgeAttempt.status === "PREPARED" ||
-        loaded.activeForgeAttempt.status === "ACTIVE" ||
-        !loaded.activeForgeAttempt.status)
-    ) {
-      setRecoveryAttempt(loaded.activeForgeAttempt);
     }
 
     const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -227,8 +244,9 @@ export function GameApp() {
         setScreen("collection");
         return;
       }
-      const next = (event.state as { fioSection?: Screen } | null)?.fioSection;
-      setScreen(next && MAIN_SCREENS.includes(next) ? next : "home");
+      const state = event.state as { fioSection?: Screen; fioProfile?: boolean } | null;
+      const next = state?.fioSection;
+      setScreen(next === "home" && !state?.fioProfile ? "forgePrep" : next && MAIN_SCREENS.includes(next) ? next : "forgePrep");
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
@@ -258,10 +276,12 @@ export function GameApp() {
 
   const startForge = useCallback(
     (isTraining = false) => {
+      const prepared = resolvePreparedCore(save.current);
+      if (prepared.unavailable) { showError("O núcleo preparado não está disponível. Libere a preparação ou escolha outro núcleo no Arsenal."); return false; }
       unlockAudio();
-      const res = executeStartForgeTransaction(save.current, designRef.current, {
+      const res = executeStartForgeTransaction({ ...save.current, lastDesign: designRef.current, preparedFusionCoreId: null }, designRef.current, {
         isTraining,
-        activeCoreId: prepCore?.id,
+        activeCoreId: prepared.core?.id,
       });
       if (!res.success) {
         showError(res.error || "Não foi possível iniciar a forja.");
@@ -283,14 +303,22 @@ export function GameApp() {
       go("forge");
       return true;
     },
-    [go, prepCore, showError],
+    [go, showError],
   );
 
   const handlePrepareCore = useCallback(
     (core: FusionCore) => {
+      if (hasRecoverableForgeAttempt(save.current)) {
+        showError("Conclua ou cancele a forja em andamento antes de preparar outro núcleo.");
+        return;
+      }
       const live = save.current.inventory.fusionCores.find((c) => c.id === core.id);
       if (!live) {
         showError("Este núcleo já não está disponível no inventário.");
+        return;
+      }
+      if (!isFusionCoreValid(live)) {
+        showError("Este núcleo não possui dados válidos para fabricação.");
         return;
       }
       const coreDesign: SwordDesign = {
@@ -305,9 +333,13 @@ export function GameApp() {
         runes: ["Lendária", "Relíquia", "Épica"].includes(live.rarity),
         length: 0.75,
       };
+      if (!persist({ lastDesign: coreDesign, preparedFusionCoreId: live.id }).ok) {
+        showError("Não foi possível guardar a preparação do núcleo.");
+        return;
+      }
       setPrepCore(live);
+      setCoreUnavailable(false);
       setDesign(coreDesign);
-      persist({ lastDesign: coreDesign });
       go("forgePrep");
     },
     [go, persist, showError],
@@ -482,10 +514,10 @@ export function GameApp() {
       sync(res.save);
       if (res.payload) setFinished(res.payload);
       setActiveCore(null);
-      setPrepCore(null);
+      restorePreparedCore(res.save);
       window.setTimeout(() => go("reveal"), 800);
     },
-    [go, showError, sync],
+    [go, showError, sync, restorePreparedCore],
   );
 
   const handleRetryPersist = useCallback(() => {
@@ -496,7 +528,7 @@ export function GameApp() {
         sync(res.save);
         setPendingFailedSave(null);
         setRecoveryAttempt(res.save.activeForgeAttempt || null);
-        go("home");
+        go("forgePrep");
       }
       showError(res.error || "Falha persistente ao tentar salvar novamente.");
       return;
@@ -504,14 +536,15 @@ export function GameApp() {
     sync(res.save);
     setFinished(pendingFailedSave.sword);
     setActiveCore(null);
+    restorePreparedCore(res.save);
     setPendingFailedSave(null);
     go("reveal");
-  }, [go, pendingFailedSave, showError, sync]);
+  }, [go, pendingFailedSave, showError, sync, restorePreparedCore]);
 
   const handleCancelFailedPersist = useCallback(() => {
     setPendingFailedSave(null);
     setRecoveryAttempt(save.current.activeForgeAttempt || null);
-    go("home");
+    go("forgePrep");
   }, [go]);
 
   const handleDeliverCommission = useCallback(
@@ -566,10 +599,10 @@ export function GameApp() {
     sync(cancelRes.save);
     setActiveCore(null);
     setForgeAttempt(null);
-    setPrepCore(null);
+    restorePreparedCore(cancelRes.save);
     setConfirmExitForge(false);
-    go("home");
-  }, [go, showError, sync]);
+    go("forgePrep");
+  }, [go, showError, sync, restorePreparedCore]);
 
   useEffect(() => {
     if (screen !== "forge") return;
@@ -642,8 +675,9 @@ export function GameApp() {
     setWeaponRenderModeState(nextMode);
   };
 
-  const activeAttempt = forgeAttempt || recoveryAttempt || save.current.activeForgeAttempt || null;
-  const sectionTitle = WORKSHOP_SECTIONS.find((s) => s.id === (screen as WorkshopSection))?.title || "Início";
+  const persistedAttempt = save.current.activeForgeAttempt;
+  const activeAttempt = hasRecoverableForgeAttempt(save.current) ? persistedAttempt ?? null : null;
+  const sectionTitle = WORKSHOP_SECTIONS.find((s) => s.id === (screen as WorkshopSection))?.title || "Oficina";
   const immersiveForge = screen === "forge";
 
   return (
@@ -714,7 +748,7 @@ export function GameApp() {
           onSellBrokenReward={(rewards) => handleSellBrokenReward(rewards, finished)}
           onAgain={() => go("forgePrep")}
           onGallery={() => go("collection")}
-          onTitle={() => go("home")}
+          onTitle={() => go("forgePrep")}
         />
       ) : screen === "rewards" && finished ? (
         <RewardsScreen
@@ -739,9 +773,8 @@ export function GameApp() {
             >
               <span>🪙 {wallet.gold}</span>
               <span className="text-[#5b4a33]">·</span>
-              <span>💎 {wallet.rubies}</span>
-              <span className="text-[#5b4a33]">·</span>
-              <span>💠 {wallet.diamonds}</span>
+              {screen !== "forgePrep" ? <><span>💎 {wallet.rubies}</span><span className="text-[#5b4a33]">·</span><span>💠 {wallet.diamonds}</span></> : null}
+              <button type="button" className="min-h-11 px-2 text-amber-200" aria-label="Oficina e perfil" onClick={() => go("home")}>⚙</button>
             </div>
           </header>
 
@@ -788,22 +821,29 @@ export function GameApp() {
             </div>
 
             <div className="h-full" hidden={screen !== "forgePrep"}>
-              <DesignScreen
-                embedded
+              <DirectForgeScreen
                 design={design}
                 onChange={changePreparation}
-                onBack={() => go("home")}
                 onForge={startForge}
                 inventory={inventory}
-                wallet={wallet}
                 career={career}
                 gallery={gallery}
                 activeCore={prepCore}
-                lockToCore={Boolean(prepCore)}
-                onOpenShop={() => go("shop")}
-                onCancelCore={() => setPrepCore(null)}
+                coreUnavailable={coreUnavailable}
+                onOpenShop={(articleId) => {
+                  go("shop");
+                  try {
+                    window.history.pushState({ ...window.history.state, fioShopPanel: { kind: "product", id: articleId } }, "", window.location.href);
+                  } catch { /* The shop remains accessible without history support. */ }
+                }}
+                onCancelCore={() => {
+                  if (!persist({ preparedFusionCoreId: null }).ok) { showError("Não foi possível liberar a preparação do núcleo."); return; }
+                  setPrepCore(null);
+                  setCoreUnavailable(false);
+                }}
                 activeAttempt={activeAttempt}
-                onResumeAttempt={() => activeAttempt && resumeAttempt(activeAttempt)}
+                onResume={() => activeAttempt && resumeAttempt(activeAttempt)}
+                onManageAttempt={() => activeAttempt && setRecoveryAttempt(activeAttempt)}
                 onRecycleScrap={handleRecycleScrap}
               />
             </div>
@@ -827,7 +867,7 @@ export function GameApp() {
           </main>
 
           <BottomNav
-            active={(MAIN_SCREENS.includes(screen) ? screen : "home") as WorkshopSection}
+            active={(screen === "home" ? "forgePrep" : MAIN_SCREENS.includes(screen) ? screen : "forgePrep") as WorkshopSection}
             onNavigate={(next) => {
               if (screen !== next) go(next);
             }}
@@ -888,6 +928,7 @@ export function GameApp() {
       {recoveryAttempt && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 p-4 backdrop-blur-md">
           <div className="w-full max-w-md space-y-4 rounded-xl border border-amber-600/60 bg-[#120e0a] p-6 text-center shadow-2xl">
+            <button type="button" aria-label="Fechar opções da tentativa" className="float-right min-h-11 min-w-11 text-slate-200" onClick={() => setRecoveryAttempt(null)}>×</button>
             <div className="text-3xl">⚒️</div>
             <h3 className="font-display text-base font-bold text-amber-300">Forja em Andamento Detectada</h3>
             <p className="text-xs leading-relaxed text-slate-300">

@@ -1,0 +1,918 @@
+[
+  {
+    "mode": "candidate",
+    "width": 360,
+    "height": 800,
+    "metrics": {
+      "text": "FIOFORJA\nFORJAR\n🪙 850\n·\n⚙\n\nSUA PRÓXIMA ESPADA\n\nGuarda da Fronteira\n\nPronta para fabricar · resultado depende da forja\n\nFORJAR AGORA\nTrocar espada\nTreinar\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [],
+      "buttons": [
+        {
+          "text": "⚙",
+          "aria": "Oficina e perfil",
+          "box": {
+            "x": 323.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 348,
+            "bottom": 52,
+            "left": 323.625
+          }
+        },
+        {
+          "text": "FORJAR AGORA",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 629,
+            "width": 328,
+            "height": 48,
+            "top": 629,
+            "right": 344,
+            "bottom": 677,
+            "left": 16
+          }
+        },
+        {
+          "text": "Trocar espada",
+          "aria": null,
+          "box": {
+            "x": 106.421875,
+            "y": 683,
+            "width": 87.4375,
+            "height": 40,
+            "top": 683,
+            "right": 193.859375,
+            "bottom": 723,
+            "left": 106.421875
+          }
+        },
+        {
+          "text": "Treinar",
+          "aria": null,
+          "box": {
+            "x": 213.859375,
+            "y": 683,
+            "width": 39.71875,
+            "height": 40,
+            "top": 683,
+            "right": 253.578125,
+            "bottom": 723,
+            "left": 213.859375
+          }
+        },
+        {
+          "text": "Forjar",
+          "aria": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 90,
+            "bottom": 794,
+            "left": 6
+          }
+        },
+        {
+          "text": "Arsenal",
+          "aria": "Arsenal",
+          "box": {
+            "x": 94,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 178,
+            "bottom": 794,
+            "left": 94
+          }
+        },
+        {
+          "text": "Fundição",
+          "aria": "Fundição",
+          "box": {
+            "x": 182,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 266,
+            "bottom": 794,
+            "left": 182
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 270,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 354,
+            "bottom": 794,
+            "left": 270
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 16,
+          "y": 84.609375,
+          "width": 328,
+          "height": 491.390625,
+          "top": 84.609375,
+          "right": 344,
+          "bottom": 576,
+          "left": 16
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "candidate",
+    "width": 392,
+    "height": 819,
+    "metrics": {
+      "text": "FIOFORJA\nFORJAR\n🪙 850\n·\n⚙\n\nSUA PRÓXIMA ESPADA\n\nGuarda da Fronteira\n\nPronta para fabricar · resultado depende da forja\n\nFORJAR AGORA\nTrocar espada\nTreinar\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [],
+      "buttons": [
+        {
+          "text": "⚙",
+          "aria": "Oficina e perfil",
+          "box": {
+            "x": 355.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 380,
+            "bottom": 52,
+            "left": 355.625
+          }
+        },
+        {
+          "text": "FORJAR AGORA",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 648,
+            "width": 360,
+            "height": 48,
+            "top": 648,
+            "right": 376,
+            "bottom": 696,
+            "left": 16
+          }
+        },
+        {
+          "text": "Trocar espada",
+          "aria": null,
+          "box": {
+            "x": 122.421875,
+            "y": 702,
+            "width": 87.4375,
+            "height": 40,
+            "top": 702,
+            "right": 209.859375,
+            "bottom": 742,
+            "left": 122.421875
+          }
+        },
+        {
+          "text": "Treinar",
+          "aria": null,
+          "box": {
+            "x": 229.859375,
+            "y": 702,
+            "width": 39.71875,
+            "height": 40,
+            "top": 702,
+            "right": 269.578125,
+            "bottom": 742,
+            "left": 229.859375
+          }
+        },
+        {
+          "text": "Forjar",
+          "aria": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 98,
+            "bottom": 813,
+            "left": 6
+          }
+        },
+        {
+          "text": "Arsenal",
+          "aria": "Arsenal",
+          "box": {
+            "x": 102,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 194,
+            "bottom": 813,
+            "left": 102
+          }
+        },
+        {
+          "text": "Fundição",
+          "aria": "Fundição",
+          "box": {
+            "x": 198,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 290,
+            "bottom": 813,
+            "left": 198
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 294,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 386,
+            "bottom": 813,
+            "left": 294
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 16,
+          "y": 84.609375,
+          "width": 360,
+          "height": 510.390625,
+          "top": 84.609375,
+          "right": 376,
+          "bottom": 595,
+          "left": 16
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "candidate",
+    "width": 1366,
+    "height": 768,
+    "metrics": {
+      "text": "FIOFORJA\nFORJAR\n🪙 850\n·\n⚙\nGuarda da Fronteira\n\nPronta para fabricar · resultado depende da forja\n\nFORJAR AGORA\nTrocar espada\nTreinar\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [],
+      "buttons": [
+        {
+          "text": "⚙",
+          "aria": "Oficina e perfil",
+          "box": {
+            "x": 1329.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 1354,
+            "bottom": 52,
+            "left": 1329.625
+          }
+        },
+        {
+          "text": "FORJAR AGORA",
+          "aria": null,
+          "box": {
+            "x": 699,
+            "y": 362,
+            "width": 352,
+            "height": 48,
+            "top": 362,
+            "right": 1051,
+            "bottom": 410,
+            "left": 699
+          }
+        },
+        {
+          "text": "Trocar espada",
+          "aria": null,
+          "box": {
+            "x": 801.421875,
+            "y": 416,
+            "width": 87.4375,
+            "height": 40,
+            "top": 416,
+            "right": 888.859375,
+            "bottom": 456,
+            "left": 801.421875
+          }
+        },
+        {
+          "text": "Treinar",
+          "aria": null,
+          "box": {
+            "x": 908.859375,
+            "y": 416,
+            "width": 39.71875,
+            "height": 40,
+            "top": 416,
+            "right": 948.578125,
+            "bottom": 456,
+            "left": 908.859375
+          }
+        },
+        {
+          "text": "Forjar",
+          "aria": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 341.5,
+            "bottom": 762,
+            "left": 6
+          }
+        },
+        {
+          "text": "Arsenal",
+          "aria": "Arsenal",
+          "box": {
+            "x": 345.5,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 681,
+            "bottom": 762,
+            "left": 345.5
+          }
+        },
+        {
+          "text": "Fundição",
+          "aria": "Fundição",
+          "box": {
+            "x": 685,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 1020.5,
+            "bottom": 762,
+            "left": 685
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 1024.5,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 1360,
+            "bottom": 762,
+            "left": 1024.5
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 315,
+          "y": 69,
+          "width": 368,
+          "height": 622,
+          "top": 69,
+          "right": 683,
+          "bottom": 691,
+          "left": 315
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "candidate",
+    "width": 819,
+    "height": 392,
+    "metrics": {
+      "text": "FIOFORJA\nFORJAR\n🪙 850\n·\n⚙\nGuarda da Fronteira\n\nPronta para fabricar · resultado depende da forja\n\nFORJAR AGORA\nTrocar espada\nTreinar\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [],
+      "buttons": [
+        {
+          "text": "⚙",
+          "aria": "Oficina e perfil",
+          "box": {
+            "x": 782.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 807,
+            "bottom": 52,
+            "left": 782.625
+          }
+        },
+        {
+          "text": "FORJAR AGORA",
+          "aria": null,
+          "box": {
+            "x": 425.5,
+            "y": 174,
+            "width": 352,
+            "height": 48,
+            "top": 174,
+            "right": 777.5,
+            "bottom": 222,
+            "left": 425.5
+          }
+        },
+        {
+          "text": "Trocar espada",
+          "aria": null,
+          "box": {
+            "x": 527.921875,
+            "y": 228,
+            "width": 87.4375,
+            "height": 40,
+            "top": 228,
+            "right": 615.359375,
+            "bottom": 268,
+            "left": 527.921875
+          }
+        },
+        {
+          "text": "Treinar",
+          "aria": null,
+          "box": {
+            "x": 635.359375,
+            "y": 228,
+            "width": 39.71875,
+            "height": 40,
+            "top": 228,
+            "right": 675.078125,
+            "bottom": 268,
+            "left": 635.359375
+          }
+        },
+        {
+          "text": "Forjar",
+          "aria": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 204.75,
+            "bottom": 386,
+            "left": 6
+          }
+        },
+        {
+          "text": "Arsenal",
+          "aria": "Arsenal",
+          "box": {
+            "x": 208.75,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 407.5,
+            "bottom": 386,
+            "left": 208.75
+          }
+        },
+        {
+          "text": "Fundição",
+          "aria": "Fundição",
+          "box": {
+            "x": 411.5,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 610.25,
+            "bottom": 386,
+            "left": 411.5
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 614.25,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 813,
+            "bottom": 386,
+            "left": 614.25
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 41.5,
+          "y": 69,
+          "width": 368,
+          "height": 246,
+          "top": 69,
+          "right": 409.5,
+          "bottom": 315,
+          "left": 41.5
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "candidate",
+    "flow": "fresh-one-touch-real-forge",
+    "pass": true,
+    "beforeMaterials": {
+      "iron_ingot": 8,
+      "steel_ingot": 4,
+      "damascus_billet": 0,
+      "starmetal_ore": 0,
+      "fusion_fragment": 0,
+      "catalyst_astral": 0,
+      "scrap": 0,
+      "refined_iron": 1
+    },
+    "afterMaterials": {
+      "iron_ingot": 7,
+      "steel_ingot": 4,
+      "damascus_billet": 0,
+      "starmetal_ore": 0,
+      "fusion_fragment": 0,
+      "catalyst_astral": 0,
+      "scrap": 0,
+      "refined_iron": 1
+    },
+    "design": {
+      "name": "Guarda da Fronteira",
+      "family": "iron",
+      "profile": "long",
+      "steel": "iron",
+      "wrap": "leather",
+      "guard": "cross",
+      "pommel": "disc",
+      "inscription": "VIGILIS",
+      "runes": false,
+      "length": 0.95,
+      "id": "guarda_medieval"
+    },
+    "errors": []
+  },
+  {
+    "mode": "candidate",
+    "flow": "recovery-prompt-after-reload",
+    "pass": true
+  }
+]

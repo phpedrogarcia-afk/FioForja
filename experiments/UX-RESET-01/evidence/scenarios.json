@@ -1,0 +1,96 @@
+[
+  {
+    "name": "empty storage opens canonical starter and one tap starts real forge",
+    "pass": true,
+    "detail": {
+      "cta": {
+        "x": 16,
+        "y": 648,
+        "width": 360,
+        "height": 48
+      },
+      "design": {
+        "name": "Guarda da Fronteira",
+        "family": "iron",
+        "profile": "long",
+        "steel": "iron",
+        "wrap": "leather",
+        "guard": "cross",
+        "pommel": "disc",
+        "inscription": "VIGILIS",
+        "runes": false,
+        "length": 0.95,
+        "id": "guarda_medieval"
+      },
+      "materials": 7
+    }
+  },
+  {
+    "name": "selector shows requirement for a locked sword, preserves focus",
+    "pass": true,
+    "detail": {
+      "reason": "Projeto \"Cimitarra de Damasco\" bloqueado. Requer: Concluir 3 forjas na oficina (ou receita no Bazar).",
+      "focus": "Trocar espada"
+    }
+  },
+  {
+    "name": "unlocked selection persists canonical identity without spending resources",
+    "pass": true,
+    "detail": {
+      "id": "cimitarra_damasco",
+      "steel": "damascus"
+    }
+  },
+  {
+    "name": "failed persistence keeps selected sword and resources intact",
+    "pass": true,
+    "detail": "synthetic localStorage failure; no selection or spending"
+  },
+  {
+    "name": "missing material opens shop without spending",
+    "pass": true,
+    "detail": "correct iron article opened despite previously selected Runas category; no spending"
+  },
+  {
+    "name": "legacy custom sword remains intact on first entry and reload",
+    "pass": true,
+    "detail": "all legacy fields preserved"
+  },
+  {
+    "name": "legacy route #home",
+    "pass": true,
+    "detail": {
+      "active": "Forjar"
+    }
+  },
+  {
+    "name": "legacy route #craft",
+    "pass": true,
+    "detail": {
+      "active": "Fundição"
+    }
+  },
+  {
+    "name": "training starts without charging materials or money",
+    "pass": true,
+    "detail": "training attempt created without spending"
+  },
+  {
+    "name": "four destinations switch without spending",
+    "pass": true,
+    "detail": "four destinations navigable with inventory and wallet unchanged"
+  },
+  {
+    "name": "core survives preparation, reload and real forge start",
+    "pass": true,
+    "detail": {
+      "coreId": "ux_core",
+      "steel": "meteor"
+    }
+  },
+  {
+    "name": "prepared core survives cancelling an unrelated active attempt",
+    "pass": true,
+    "detail": "cancel refunded earlier attempt and core remained usable"
+  }
+]

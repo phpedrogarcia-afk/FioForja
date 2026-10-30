@@ -1,0 +1,22 @@
+
+> fio-forja@0.2.12 build:mobile
+> node scripts/build-mobile.mjs
+
+vite v8.3.2 building client environment for production...
+transforming...
+✓ 1723 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-mobile/index.html                   0.58 kB │ gzip:   0.33 kB
+dist-mobile/assets/index-CCJ_1iK2.css   99.47 kB │ gzip:  15.33 kB
+dist-mobile/assets/web-Bop94cuu.js       0.84 kB │ gzip:   0.40 kB
+dist-mobile/assets/index-BbOvE6X2.js   687.90 kB │ gzip: 211.38 kB
+
+[plugin builtin:vite-reporter]
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 708ms
+[android] Built static GameApp bundle and copied 11 runtime art files.
+[android] Web directory: C:\Users\phped\.codex\worktrees\ux-reset-direct-forge\FioForja\dist-mobile

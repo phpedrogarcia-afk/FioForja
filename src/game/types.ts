@@ -420,6 +420,8 @@ export interface BrokenRewardOffer {
 }
 
 export interface SaveData {
+  /** Optional pending fusion preparation; cleared atomically when forging begins. */
+  preparedFusionCoreId?: string | null;
   brokenRewardOffers?: BrokenRewardOffer[];
   forgeOnboarding?: ForgeOnboarding;
   version: number;

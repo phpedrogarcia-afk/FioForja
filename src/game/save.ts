@@ -246,6 +246,9 @@ export function migrateSave(raw: any): SaveData {
     gallery,
     trainingGallery: Array.isArray(raw.trainingGallery) ? raw.trainingGallery : [],
     lastDesign: { ...DEFAULT_DESIGN, ...(raw.lastDesign || {}) },
+    ...(Object.prototype.hasOwnProperty.call(raw, "preparedFusionCoreId")
+      ? { preparedFusionCoreId: typeof raw.preparedFusionCoreId === "string" && raw.preparedFusionCoreId.length > 0 ? raw.preparedFusionCoreId : null }
+      : {}),
     wallet,
     inventory,
     career,

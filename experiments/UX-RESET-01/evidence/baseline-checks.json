@@ -1,0 +1,1017 @@
+[
+  {
+    "mode": "baseline",
+    "width": 360,
+    "height": 800,
+    "metrics": {
+      "text": "FIOFORJA\nINÍCIO\n🪙 850\n·\n💎 35\n·\n💠 20\n\nSUA OFICINA\n\nO troféu nasce\nnas suas mãos.\n\nThe weapon is the hero.\n\nSua primeira lâmina espera.\n\nPrepare o ferro, aprenda na bigorna e comece o Arsenal.\n\nPRIMEIRO TROFÉU\n\nAcenda a forja\n\nEscolha um projeto, use um lingote real e martele a sua primeira lâmina.\n\nIR PARA A FORJA\n\n0\n\nFORJADAS\n\n0\n\nMELHOR Q\n\n0\n\nOBRAS-PRIMAS\n\nNO ALMOXARIFADO\n\nIr à Loja\n🧱 8 ferro\n⚙️ 4 aço\n🔮 0 catalisador(es)\n🧩 0 fragmento(s)\n⚒️ 0 peça(s)\nForjar\nProjeto e bigorna\nCrisol\n4 doadoras → núcleo\nLoja\nMetais e peças\nEncomendas\n3 em aberto\nSilenciar\nVisual: Clássico\nInício\nColeção\nForja\nLoja\nCraft",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [
+        {
+          "tag": "DIV",
+          "className": "h-full overflow-y-auto overscroll-contain",
+          "height": 694,
+          "scrollHeight": 909
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Abrir perfil, carreira e configurações",
+          "box": {
+            "x": 300,
+            "y": 53,
+            "width": 44,
+            "height": 44,
+            "top": 53,
+            "right": 344,
+            "bottom": 97,
+            "left": 300
+          }
+        },
+        {
+          "text": "IR PARA A FORJA",
+          "aria": null,
+          "box": {
+            "x": 33,
+            "y": 476.265625,
+            "width": 294,
+            "height": 44,
+            "top": 476.265625,
+            "right": 327,
+            "bottom": 520.265625,
+            "left": 33
+          }
+        },
+        {
+          "text": "Ir à Loja",
+          "aria": null,
+          "box": {
+            "x": 283.859375,
+            "y": 640.65625,
+            "width": 47.140625,
+            "height": 16.3125,
+            "top": 640.65625,
+            "right": 331,
+            "bottom": 656.96875,
+            "left": 283.859375
+          }
+        },
+        {
+          "text": "Forjar\nProjeto e bigorna",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 725.96875,
+            "width": 160,
+            "height": 64,
+            "top": 725.96875,
+            "right": 176,
+            "bottom": 789.96875,
+            "left": 16
+          }
+        },
+        {
+          "text": "Crisol\n4 doadoras → núcleo",
+          "aria": null,
+          "box": {
+            "x": 184,
+            "y": 725.96875,
+            "width": 160,
+            "height": 64,
+            "top": 725.96875,
+            "right": 344,
+            "bottom": 789.96875,
+            "left": 184
+          }
+        },
+        {
+          "text": "Loja\nMetais e peças",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 797.96875,
+            "width": 160,
+            "height": 64,
+            "top": 797.96875,
+            "right": 176,
+            "bottom": 861.96875,
+            "left": 16
+          }
+        },
+        {
+          "text": "Encomendas\n3 em aberto",
+          "aria": null,
+          "box": {
+            "x": 184,
+            "y": 797.96875,
+            "width": 160,
+            "height": 64,
+            "top": 797.96875,
+            "right": 344,
+            "bottom": 861.96875,
+            "left": 184
+          }
+        },
+        {
+          "text": "Silenciar",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 881.96875,
+            "width": 72.5,
+            "height": 40,
+            "top": 881.96875,
+            "right": 88.5,
+            "bottom": 921.96875,
+            "left": 16
+          }
+        },
+        {
+          "text": "Visual: Clássico",
+          "aria": null,
+          "box": {
+            "x": 141.890625,
+            "y": 881.96875,
+            "width": 108.734375,
+            "height": 40,
+            "top": 881.96875,
+            "right": 250.625,
+            "bottom": 921.96875,
+            "left": 141.890625
+          }
+        },
+        {
+          "text": "",
+          "aria": "Configurações",
+          "box": {
+            "x": 304,
+            "y": 881.96875,
+            "width": 40,
+            "height": 40,
+            "top": 881.96875,
+            "right": 344,
+            "bottom": 921.96875,
+            "left": 304
+          }
+        },
+        {
+          "text": "Início",
+          "aria": "Início",
+          "box": {
+            "x": 6,
+            "y": 738,
+            "width": 66.390625,
+            "height": 56,
+            "top": 738,
+            "right": 72.390625,
+            "bottom": 794,
+            "left": 6
+          }
+        },
+        {
+          "text": "Coleção",
+          "aria": "Coleção",
+          "box": {
+            "x": 76.390625,
+            "y": 738,
+            "width": 66.40625,
+            "height": 56,
+            "top": 738,
+            "right": 142.796875,
+            "bottom": 794,
+            "left": 76.390625
+          }
+        },
+        {
+          "text": "Forja",
+          "aria": "Forja",
+          "box": {
+            "x": 146.796875,
+            "y": 738,
+            "width": 66.390625,
+            "height": 56,
+            "top": 738,
+            "right": 213.1875,
+            "bottom": 794,
+            "left": 146.796875
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 217.1875,
+            "y": 738,
+            "width": 66.40625,
+            "height": 56,
+            "top": 738,
+            "right": 283.59375,
+            "bottom": 794,
+            "left": 217.1875
+          }
+        },
+        {
+          "text": "Craft",
+          "aria": "Craft",
+          "box": {
+            "x": 287.59375,
+            "y": 738,
+            "width": 66.40625,
+            "height": 56,
+            "top": 738,
+            "right": 354,
+            "bottom": 794,
+            "left": 287.59375
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "baseline",
+    "width": 392,
+    "height": 819,
+    "metrics": {
+      "text": "FIOFORJA\nINÍCIO\n🪙 850\n·\n💎 35\n·\n💠 20\n\nSUA OFICINA\n\nO troféu nasce\nnas suas mãos.\n\nThe weapon is the hero.\n\nSua primeira lâmina espera.\n\nPrepare o ferro, aprenda na bigorna e comece o Arsenal.\n\nPRIMEIRO TROFÉU\n\nAcenda a forja\n\nEscolha um projeto, use um lingote real e martele a sua primeira lâmina.\n\nIR PARA A FORJA\n\n0\n\nFORJADAS\n\n0\n\nMELHOR Q\n\n0\n\nOBRAS-PRIMAS\n\nNO ALMOXARIFADO\n\nIr à Loja\n🧱 8 ferro\n⚙️ 4 aço\n🔮 0 catalisador(es)\n🧩 0 fragmento(s)\n⚒️ 0 peça(s)\nForjar\nProjeto e bigorna\nCrisol\n4 doadoras → núcleo\nLoja\nMetais e peças\nEncomendas\n3 em aberto\nSilenciar\nVisual: Clássico\nInício\nColeção\nForja\nLoja\nCraft",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [
+        {
+          "tag": "DIV",
+          "className": "h-full overflow-y-auto overscroll-contain",
+          "height": 713,
+          "scrollHeight": 909
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Abrir perfil, carreira e configurações",
+          "box": {
+            "x": 332,
+            "y": 53,
+            "width": 44,
+            "height": 44,
+            "top": 53,
+            "right": 376,
+            "bottom": 97,
+            "left": 332
+          }
+        },
+        {
+          "text": "IR PARA A FORJA",
+          "aria": null,
+          "box": {
+            "x": 33,
+            "y": 476.265625,
+            "width": 326,
+            "height": 44,
+            "top": 476.265625,
+            "right": 359,
+            "bottom": 520.265625,
+            "left": 33
+          }
+        },
+        {
+          "text": "Ir à Loja",
+          "aria": null,
+          "box": {
+            "x": 315.859375,
+            "y": 640.65625,
+            "width": 47.140625,
+            "height": 16.3125,
+            "top": 640.65625,
+            "right": 363,
+            "bottom": 656.96875,
+            "left": 315.859375
+          }
+        },
+        {
+          "text": "Forjar\nProjeto e bigorna",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 725.96875,
+            "width": 176,
+            "height": 64,
+            "top": 725.96875,
+            "right": 192,
+            "bottom": 789.96875,
+            "left": 16
+          }
+        },
+        {
+          "text": "Crisol\n4 doadoras → núcleo",
+          "aria": null,
+          "box": {
+            "x": 200,
+            "y": 725.96875,
+            "width": 176,
+            "height": 64,
+            "top": 725.96875,
+            "right": 376,
+            "bottom": 789.96875,
+            "left": 200
+          }
+        },
+        {
+          "text": "Loja\nMetais e peças",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 797.96875,
+            "width": 176,
+            "height": 64,
+            "top": 797.96875,
+            "right": 192,
+            "bottom": 861.96875,
+            "left": 16
+          }
+        },
+        {
+          "text": "Encomendas\n3 em aberto",
+          "aria": null,
+          "box": {
+            "x": 200,
+            "y": 797.96875,
+            "width": 176,
+            "height": 64,
+            "top": 797.96875,
+            "right": 376,
+            "bottom": 861.96875,
+            "left": 200
+          }
+        },
+        {
+          "text": "Silenciar",
+          "aria": null,
+          "box": {
+            "x": 16,
+            "y": 881.96875,
+            "width": 72.5,
+            "height": 40,
+            "top": 881.96875,
+            "right": 88.5,
+            "bottom": 921.96875,
+            "left": 16
+          }
+        },
+        {
+          "text": "Visual: Clássico",
+          "aria": null,
+          "box": {
+            "x": 157.890625,
+            "y": 881.96875,
+            "width": 108.734375,
+            "height": 40,
+            "top": 881.96875,
+            "right": 266.625,
+            "bottom": 921.96875,
+            "left": 157.890625
+          }
+        },
+        {
+          "text": "",
+          "aria": "Configurações",
+          "box": {
+            "x": 336,
+            "y": 881.96875,
+            "width": 40,
+            "height": 40,
+            "top": 881.96875,
+            "right": 376,
+            "bottom": 921.96875,
+            "left": 336
+          }
+        },
+        {
+          "text": "Início",
+          "aria": "Início",
+          "box": {
+            "x": 6,
+            "y": 757,
+            "width": 72.796875,
+            "height": 56,
+            "top": 757,
+            "right": 78.796875,
+            "bottom": 813,
+            "left": 6
+          }
+        },
+        {
+          "text": "Coleção",
+          "aria": "Coleção",
+          "box": {
+            "x": 82.796875,
+            "y": 757,
+            "width": 72.796875,
+            "height": 56,
+            "top": 757,
+            "right": 155.59375,
+            "bottom": 813,
+            "left": 82.796875
+          }
+        },
+        {
+          "text": "Forja",
+          "aria": "Forja",
+          "box": {
+            "x": 159.59375,
+            "y": 757,
+            "width": 72.796875,
+            "height": 56,
+            "top": 757,
+            "right": 232.390625,
+            "bottom": 813,
+            "left": 159.59375
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 236.390625,
+            "y": 757,
+            "width": 72.796875,
+            "height": 56,
+            "top": 757,
+            "right": 309.1875,
+            "bottom": 813,
+            "left": 236.390625
+          }
+        },
+        {
+          "text": "Craft",
+          "aria": "Craft",
+          "box": {
+            "x": 313.1875,
+            "y": 757,
+            "width": 72.8125,
+            "height": 56,
+            "top": 757,
+            "right": 386,
+            "bottom": 813,
+            "left": 313.1875
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "baseline",
+    "width": 1366,
+    "height": 768,
+    "metrics": {
+      "text": "FIOFORJA\nINÍCIO\n🪙 850\n·\n💎 35\n·\n💠 20\n\nSUA OFICINA\n\nO troféu nasce\nnas suas mãos.\n\nThe weapon is the hero.\n\nSua primeira lâmina espera.\n\nPrepare o ferro, aprenda na bigorna e comece o Arsenal.\n\nPRIMEIRO TROFÉU\n\nAcenda a forja\n\nEscolha um projeto, use um lingote real e martele a sua primeira lâmina.\n\nIR PARA A FORJA\n\n0\n\nFORJADAS\n\n0\n\nMELHOR Q\n\n0\n\nOBRAS-PRIMAS\n\nNO ALMOXARIFADO\n\nIr à Loja\n🧱 8 ferro\n⚙️ 4 aço\n🔮 0 catalisador(es)\n🧩 0 fragmento(s)\n⚒️ 0 peça(s)\nForjar\nProjeto e bigorna\nCrisol\n4 doadoras → núcleo\nLoja\nMetais e peças\nEncomendas\n3 em aberto\nSilenciar\nVisual: Clássico\nInício\nColeção\nForja\nLoja\nCraft",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [
+        {
+          "tag": "DIV",
+          "className": "h-full overflow-y-auto overscroll-contain",
+          "height": 662,
+          "scrollHeight": 869
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Abrir perfil, carreira e configurações",
+          "box": {
+            "x": 959,
+            "y": 53,
+            "width": 44,
+            "height": 44,
+            "top": 53,
+            "right": 1003,
+            "bottom": 97,
+            "left": 959
+          }
+        },
+        {
+          "text": "IR PARA A FORJA",
+          "aria": null,
+          "box": {
+            "x": 380,
+            "y": 456.765625,
+            "width": 606,
+            "height": 44,
+            "top": 456.765625,
+            "right": 986,
+            "bottom": 500.765625,
+            "left": 380
+          }
+        },
+        {
+          "text": "Ir à Loja",
+          "aria": null,
+          "box": {
+            "x": 942.859375,
+            "y": 621.15625,
+            "width": 47.140625,
+            "height": 16.3125,
+            "top": 621.15625,
+            "right": 990,
+            "bottom": 637.46875,
+            "left": 942.859375
+          }
+        },
+        {
+          "text": "Forjar\nProjeto e bigorna",
+          "aria": null,
+          "box": {
+            "x": 363,
+            "y": 686.46875,
+            "width": 316,
+            "height": 64,
+            "top": 686.46875,
+            "right": 679,
+            "bottom": 750.46875,
+            "left": 363
+          }
+        },
+        {
+          "text": "Crisol\n4 doadoras → núcleo",
+          "aria": null,
+          "box": {
+            "x": 687,
+            "y": 686.46875,
+            "width": 316,
+            "height": 64,
+            "top": 686.46875,
+            "right": 1003,
+            "bottom": 750.46875,
+            "left": 687
+          }
+        },
+        {
+          "text": "Loja\nMetais e peças",
+          "aria": null,
+          "box": {
+            "x": 363,
+            "y": 758.46875,
+            "width": 316,
+            "height": 64,
+            "top": 758.46875,
+            "right": 679,
+            "bottom": 822.46875,
+            "left": 363
+          }
+        },
+        {
+          "text": "Encomendas\n3 em aberto",
+          "aria": null,
+          "box": {
+            "x": 687,
+            "y": 758.46875,
+            "width": 316,
+            "height": 64,
+            "top": 758.46875,
+            "right": 1003,
+            "bottom": 822.46875,
+            "left": 687
+          }
+        },
+        {
+          "text": "Silenciar",
+          "aria": null,
+          "box": {
+            "x": 363,
+            "y": 842.46875,
+            "width": 72.5,
+            "height": 40,
+            "top": 842.46875,
+            "right": 435.5,
+            "bottom": 882.46875,
+            "left": 363
+          }
+        },
+        {
+          "text": "Visual: Clássico",
+          "aria": null,
+          "box": {
+            "x": 644.890625,
+            "y": 842.46875,
+            "width": 108.734375,
+            "height": 40,
+            "top": 842.46875,
+            "right": 753.625,
+            "bottom": 882.46875,
+            "left": 644.890625
+          }
+        },
+        {
+          "text": "",
+          "aria": "Configurações",
+          "box": {
+            "x": 963,
+            "y": 842.46875,
+            "width": 40,
+            "height": 40,
+            "top": 842.46875,
+            "right": 1003,
+            "bottom": 882.46875,
+            "left": 963
+          }
+        },
+        {
+          "text": "Início",
+          "aria": "Início",
+          "box": {
+            "x": 6,
+            "y": 706,
+            "width": 267.59375,
+            "height": 56,
+            "top": 706,
+            "right": 273.59375,
+            "bottom": 762,
+            "left": 6
+          }
+        },
+        {
+          "text": "Coleção",
+          "aria": "Coleção",
+          "box": {
+            "x": 277.59375,
+            "y": 706,
+            "width": 267.59375,
+            "height": 56,
+            "top": 706,
+            "right": 545.1875,
+            "bottom": 762,
+            "left": 277.59375
+          }
+        },
+        {
+          "text": "Forja",
+          "aria": "Forja",
+          "box": {
+            "x": 549.1875,
+            "y": 706,
+            "width": 267.609375,
+            "height": 56,
+            "top": 706,
+            "right": 816.796875,
+            "bottom": 762,
+            "left": 549.1875
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 820.796875,
+            "y": 706,
+            "width": 267.59375,
+            "height": 56,
+            "top": 706,
+            "right": 1088.390625,
+            "bottom": 762,
+            "left": 820.796875
+          }
+        },
+        {
+          "text": "Craft",
+          "aria": "Craft",
+          "box": {
+            "x": 1092.390625,
+            "y": 706,
+            "width": 267.609375,
+            "height": 56,
+            "top": 706,
+            "right": 1360,
+            "bottom": 762,
+            "left": 1092.390625
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "baseline",
+    "width": 819,
+    "height": 392,
+    "metrics": {
+      "text": "FIOFORJA\nINÍCIO\n🪙 850\n·\n💎 35\n·\n💠 20\n\nSUA OFICINA\n\nO troféu nasce\nnas suas mãos.\n\nThe weapon is the hero.\n\nSua primeira lâmina espera.\n\nPrepare o ferro, aprenda na bigorna e comece o Arsenal.\n\nPRIMEIRO TROFÉU\n\nAcenda a forja\n\nEscolha um projeto, use um lingote real e martele a sua primeira lâmina.\n\nIR PARA A FORJA\n\n0\n\nFORJADAS\n\n0\n\nMELHOR Q\n\n0\n\nOBRAS-PRIMAS\n\nNO ALMOXARIFADO\n\nIr à Loja\n🧱 8 ferro\n⚙️ 4 aço\n🔮 0 catalisador(es)\n🧩 0 fragmento(s)\n⚒️ 0 peça(s)\nForjar\nProjeto e bigorna\nCrisol\n4 doadoras → núcleo\nLoja\nMetais e peças\nEncomendas\n3 em aberto\nSilenciar\nVisual: Clássico\nInício\nColeção\nForja\nLoja\nCraft",
+      "overflowX": 0,
+      "overflowY": 0,
+      "scrollable": [
+        {
+          "tag": "DIV",
+          "className": "h-full overflow-y-auto overscroll-contain",
+          "height": 286,
+          "scrollHeight": 869
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "aria": "Abrir perfil, carreira e configurações",
+          "box": {
+            "x": 685.5,
+            "y": 53,
+            "width": 44,
+            "height": 44,
+            "top": 53,
+            "right": 729.5,
+            "bottom": 97,
+            "left": 685.5
+          }
+        },
+        {
+          "text": "IR PARA A FORJA",
+          "aria": null,
+          "box": {
+            "x": 106.5,
+            "y": 456.765625,
+            "width": 606,
+            "height": 44,
+            "top": 456.765625,
+            "right": 712.5,
+            "bottom": 500.765625,
+            "left": 106.5
+          }
+        },
+        {
+          "text": "Ir à Loja",
+          "aria": null,
+          "box": {
+            "x": 669.359375,
+            "y": 621.15625,
+            "width": 47.140625,
+            "height": 16.3125,
+            "top": 621.15625,
+            "right": 716.5,
+            "bottom": 637.46875,
+            "left": 669.359375
+          }
+        },
+        {
+          "text": "Forjar\nProjeto e bigorna",
+          "aria": null,
+          "box": {
+            "x": 89.5,
+            "y": 686.46875,
+            "width": 316,
+            "height": 64,
+            "top": 686.46875,
+            "right": 405.5,
+            "bottom": 750.46875,
+            "left": 89.5
+          }
+        },
+        {
+          "text": "Crisol\n4 doadoras → núcleo",
+          "aria": null,
+          "box": {
+            "x": 413.5,
+            "y": 686.46875,
+            "width": 316,
+            "height": 64,
+            "top": 686.46875,
+            "right": 729.5,
+            "bottom": 750.46875,
+            "left": 413.5
+          }
+        },
+        {
+          "text": "Loja\nMetais e peças",
+          "aria": null,
+          "box": {
+            "x": 89.5,
+            "y": 758.46875,
+            "width": 316,
+            "height": 64,
+            "top": 758.46875,
+            "right": 405.5,
+            "bottom": 822.46875,
+            "left": 89.5
+          }
+        },
+        {
+          "text": "Encomendas\n3 em aberto",
+          "aria": null,
+          "box": {
+            "x": 413.5,
+            "y": 758.46875,
+            "width": 316,
+            "height": 64,
+            "top": 758.46875,
+            "right": 729.5,
+            "bottom": 822.46875,
+            "left": 413.5
+          }
+        },
+        {
+          "text": "Silenciar",
+          "aria": null,
+          "box": {
+            "x": 89.5,
+            "y": 842.46875,
+            "width": 72.5,
+            "height": 40,
+            "top": 842.46875,
+            "right": 162,
+            "bottom": 882.46875,
+            "left": 89.5
+          }
+        },
+        {
+          "text": "Visual: Clássico",
+          "aria": null,
+          "box": {
+            "x": 371.390625,
+            "y": 842.46875,
+            "width": 108.734375,
+            "height": 40,
+            "top": 842.46875,
+            "right": 480.125,
+            "bottom": 882.46875,
+            "left": 371.390625
+          }
+        },
+        {
+          "text": "",
+          "aria": "Configurações",
+          "box": {
+            "x": 689.5,
+            "y": 842.46875,
+            "width": 40,
+            "height": 40,
+            "top": 842.46875,
+            "right": 729.5,
+            "bottom": 882.46875,
+            "left": 689.5
+          }
+        },
+        {
+          "text": "Início",
+          "aria": "Início",
+          "box": {
+            "x": 6,
+            "y": 330,
+            "width": 158.1875,
+            "height": 56,
+            "top": 330,
+            "right": 164.1875,
+            "bottom": 386,
+            "left": 6
+          }
+        },
+        {
+          "text": "Coleção",
+          "aria": "Coleção",
+          "box": {
+            "x": 168.1875,
+            "y": 330,
+            "width": 158.203125,
+            "height": 56,
+            "top": 330,
+            "right": 326.390625,
+            "bottom": 386,
+            "left": 168.1875
+          }
+        },
+        {
+          "text": "Forja",
+          "aria": "Forja",
+          "box": {
+            "x": 330.390625,
+            "y": 330,
+            "width": 158.203125,
+            "height": 56,
+            "top": 330,
+            "right": 488.59375,
+            "bottom": 386,
+            "left": 330.390625
+          }
+        },
+        {
+          "text": "Loja",
+          "aria": "Loja",
+          "box": {
+            "x": 492.59375,
+            "y": 330,
+            "width": 158.203125,
+            "height": 56,
+            "top": 330,
+            "right": 650.796875,
+            "bottom": 386,
+            "left": 492.59375
+          }
+        },
+        {
+          "text": "Craft",
+          "aria": "Craft",
+          "box": {
+            "x": 654.796875,
+            "y": 330,
+            "width": 158.1875,
+            "height": 56,
+            "top": 330,
+            "right": 812.984375,
+            "bottom": 386,
+            "left": 654.796875
+          }
+        }
+      ],
+      "canvas": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "mode": "baseline",
+    "flow": "fresh-one-touch-real-forge",
+    "pass": true,
+    "beforeMaterials": {
+      "iron_ingot": 8,
+      "steel_ingot": 4,
+      "damascus_billet": 0,
+      "starmetal_ore": 0,
+      "fusion_fragment": 0,
+      "catalyst_astral": 0,
+      "scrap": 0,
+      "refined_iron": 1
+    },
+    "afterMaterials": {
+      "iron_ingot": 8,
+      "steel_ingot": 3,
+      "damascus_billet": 0,
+      "starmetal_ore": 0,
+      "fusion_fragment": 0,
+      "catalyst_astral": 0,
+      "scrap": 0,
+      "refined_iron": 1
+    },
+    "design": {
+      "name": "Lâmina sem nome",
+      "family": "royal",
+      "profile": "long",
+      "steel": "steel",
+      "wrap": "leather",
+      "guard": "cross",
+      "pommel": "disc",
+      "inscription": "",
+      "runes": false,
+      "length": 1
+    },
+    "errors": []
+  },
+  {
+    "mode": "baseline",
+    "flow": "recovery-prompt-after-reload",
+    "pass": true
+  }
+]

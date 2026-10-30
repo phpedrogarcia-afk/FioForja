@@ -1,0 +1,28 @@
+{
+  "scope": "READ_ONLY_AVD_SYNTHETIC_SAVE",
+  "serial": "emulator-5562",
+  "candidate": "C:\\Users\\phped\\Documents\\FioForja\\APK\\FioForja-UX-RESET-01-v0.2.12.apk",
+  "checks": [
+    "Atualização sobre AUD-01 preservou save e marcador sintéticos",
+    "Quatro seções acessíveis",
+    "Um toque iniciou tentativa real persistida",
+    "Voltar físico abre saída segura durante a forja"
+  ],
+  "baselineInstall": "Performing Streamed Install\r\nSuccess\r\n",
+  "upgradeInstall": "Performing Streamed Install\r\nSuccess\r\n",
+  "offline": "Active default network: none",
+  "upgrade": {
+    "preservedExactly": true,
+    "saveSha256": "20e30d78e459e17d274fc0c151ce7249bc3512679606894c41237ae974ef1808",
+    "marker": "UX-RESET-01-only-synthetic"
+  },
+  "attempt": {
+    "id": "attempt_6e81ad1f-94fc-4ed3-b0e8-db364e174d91",
+    "material": {
+      "key": "steel_ingot",
+      "name": "Lingote de Aço Forjado",
+      "quantity": 1
+    }
+  },
+  "result": "PASS_AVD_SYNTHETIC_SAVE"
+}
