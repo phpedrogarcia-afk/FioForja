@@ -1,0 +1,87 @@
+[
+  {
+    "name": "direct foundry without component mode",
+    "pass": true,
+    "detail": "four sword slots and one action"
+  },
+  {
+    "name": "odds equal engine and confirmation cancels without consumption",
+    "pass": true,
+    "detail": {
+      "odds": {
+        "refined": 0.5,
+        "superior": 0.42,
+        "exceptional": 0.08
+      },
+      "cost": {
+        "gold": 450,
+        "rubies": 12
+      }
+    }
+  },
+  {
+    "name": "catalyst odds and final transaction on rapid confirm",
+    "pass": true,
+    "detail": {
+      "odds": {
+        "refined": 0.35,
+        "superior": 0.52,
+        "exceptional": 0.13
+      },
+      "coreId": "core_5f08d5d9-c944-4b92-ba57-f780600109fd",
+      "repeatProtected": true
+    }
+  },
+  {
+    "name": "write failure keeps donors and no core",
+    "pass": true,
+    "detail": "persist failure does not consume donors"
+  },
+  {
+    "name": "existing core prepares without removing it; reload resumes preparation",
+    "pass": true,
+    "detail": "legacy core stays intact"
+  },
+  {
+    "name": "protected, broken, training and delivered swords cannot be selected",
+    "pass": true,
+    "detail": "all prohibited and incompatible donors disabled"
+  },
+  {
+    "name": "suggestion uses four lowest quality eligible donors, manual removal works",
+    "pass": true,
+    "detail": "quality ordering and removal verified"
+  },
+  {
+    "name": "insufficient resources prevent confirmation",
+    "pass": true,
+    "detail": "no gold/catalyst prevented spending"
+  },
+  {
+    "name": "successful reveal leads to selected core without consuming it",
+    "pass": true,
+    "detail": {
+      "core": "core_31f9feea-8cb0-496f-9d06-4574de939d68"
+    }
+  },
+  {
+    "name": "back navigation closes donor selector",
+    "pass": true,
+    "detail": "browser back closes picker and stays in foundry"
+  },
+  {
+    "name": "failed prepare retains reveal and fused core",
+    "pass": true,
+    "detail": "reveal retained on write failure"
+  },
+  {
+    "name": "new player sees true partial progress and direct route to forge",
+    "pass": true,
+    "detail": "2/4 and route to forge"
+  },
+  {
+    "name": "relic odds and unusable catalyst are honest",
+    "pass": true,
+    "detail": "100% refined, no false upgrade or wasted catalyst"
+  }
+]

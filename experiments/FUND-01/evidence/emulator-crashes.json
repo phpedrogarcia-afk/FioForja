@@ -1,0 +1,23 @@
+[
+  {
+    "time": "2026-10-30T17:39:38.0007342-03:00",
+    "eventId": 1000,
+    "process": "qemu-system-x86_64-headless.exe",
+    "exception": "0xc0000005",
+    "module": "unknown"
+  },
+  {
+    "time": "2026-10-30T17:38:14.8208158-03:00",
+    "eventId": 1000,
+    "process": "qemu-system-x86_64-headless.exe",
+    "exception": "0xc0000005",
+    "module": "unknown"
+  },
+  {
+    "time": "2026-10-30T17:36:41.7155453-03:00",
+    "eventId": 1000,
+    "process": "qemu-system-x86_64-headless.exe",
+    "exception": "0xc0000005",
+    "module": "unknown"
+  }
+]

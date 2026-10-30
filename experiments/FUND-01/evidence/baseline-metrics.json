@@ -1,0 +1,681 @@
+[
+  {
+    "width": 360,
+    "height": 800,
+    "metrics": {
+      "text": "FIOFORJA\nFUNDIÇÃO\n🪙 5000\n·\n💎 200\n·\n💠 20\n⚙\n\nCRAFT\n\nO Crisol\n\nQuatro armas. Uma nova oportunidade.\n\nEspadas\nComponentes\n\nDOADORAS · 0/4\n\nMesma raridade, qualidades livres\n\n01\nSelecionar espada\n02\nSelecionar espada\n03\nSelecionar espada\n04\nSelecionar espada\n\nPOSSÍVEIS NÚCLEOS\n\nCatalisador (3)\n\nEscolha quatro doadoras da mesma raridade para ver as chances reais.\n\nSem catalisador. Chances provisórias, calculadas pelo motor.\n\nSelecione quatro espadas para conferir o custo.\n\nREVISAR FUSÃO (0/4)\n\nAs quatro serão consumidas. O resultado é um núcleo para a bigorna.\n\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "buttons": [
+        {
+          "label": "⚙",
+          "box": {
+            "x": 323.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 348,
+            "bottom": 52,
+            "left": 323.625
+          }
+        },
+        {
+          "label": "Espadas",
+          "box": {
+            "x": 17,
+            "y": 160.875,
+            "width": 160,
+            "height": 36,
+            "top": 160.875,
+            "right": 177,
+            "bottom": 196.875,
+            "left": 17
+          }
+        },
+        {
+          "label": "Componentes",
+          "box": {
+            "x": 183,
+            "y": 160.875,
+            "width": 160,
+            "height": 36,
+            "top": 160.875,
+            "right": 343,
+            "bottom": 196.875,
+            "left": 183
+          }
+        },
+        {
+          "label": "01\nSelecionar espada",
+          "box": {
+            "x": 13,
+            "y": 241.75,
+            "width": 162,
+            "height": 128,
+            "top": 241.75,
+            "right": 175,
+            "bottom": 369.75,
+            "left": 13
+          }
+        },
+        {
+          "label": "02\nSelecionar espada",
+          "box": {
+            "x": 185,
+            "y": 241.75,
+            "width": 162,
+            "height": 128,
+            "top": 241.75,
+            "right": 347,
+            "bottom": 369.75,
+            "left": 185
+          }
+        },
+        {
+          "label": "03\nSelecionar espada",
+          "box": {
+            "x": 13,
+            "y": 379.75,
+            "width": 162,
+            "height": 128,
+            "top": 379.75,
+            "right": 175,
+            "bottom": 507.75,
+            "left": 13
+          }
+        },
+        {
+          "label": "04\nSelecionar espada",
+          "box": {
+            "x": 185,
+            "y": 379.75,
+            "width": 162,
+            "height": 128,
+            "top": 379.75,
+            "right": 347,
+            "bottom": 507.75,
+            "left": 185
+          }
+        },
+        {
+          "label": "REVISAR FUSÃO (0/4)",
+          "box": {
+            "x": 25,
+            "y": 698.359375,
+            "width": 310,
+            "height": 48,
+            "top": 698.359375,
+            "right": 335,
+            "bottom": 746.359375,
+            "left": 25
+          }
+        },
+        {
+          "label": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 90,
+            "bottom": 794,
+            "left": 6
+          }
+        },
+        {
+          "label": "Arsenal",
+          "box": {
+            "x": 94,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 178,
+            "bottom": 794,
+            "left": 94
+          }
+        },
+        {
+          "label": "Fundição",
+          "box": {
+            "x": 182,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 266,
+            "bottom": 794,
+            "left": 182
+          }
+        },
+        {
+          "label": "Loja",
+          "box": {
+            "x": 270,
+            "y": 738,
+            "width": 84,
+            "height": 56,
+            "top": 738,
+            "right": 354,
+            "bottom": 794,
+            "left": 270
+          }
+        }
+      ],
+      "scrollable": [
+        {
+          "height": 670,
+          "scrollHeight": 741
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "width": 392,
+    "height": 819,
+    "metrics": {
+      "text": "FIOFORJA\nFUNDIÇÃO\n🪙 5000\n·\n💎 200\n·\n💠 20\n⚙\n\nCRAFT\n\nO Crisol\n\nQuatro armas. Uma nova oportunidade.\n\nEspadas\nComponentes\n\nDOADORAS · 0/4\n\nMesma raridade, qualidades livres\n\n01\nSelecionar espada\n02\nSelecionar espada\n03\nSelecionar espada\n04\nSelecionar espada\n\nPOSSÍVEIS NÚCLEOS\n\nCatalisador (3)\n\nEscolha quatro doadoras da mesma raridade para ver as chances reais.\n\nSem catalisador. Chances provisórias, calculadas pelo motor.\n\nSelecione quatro espadas para conferir o custo.\n\nREVISAR FUSÃO (0/4)\n\nAs quatro serão consumidas. O resultado é um núcleo para a bigorna.\n\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "buttons": [
+        {
+          "label": "⚙",
+          "box": {
+            "x": 355.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 380,
+            "bottom": 52,
+            "left": 355.625
+          }
+        },
+        {
+          "label": "Espadas",
+          "box": {
+            "x": 17,
+            "y": 160.875,
+            "width": 176,
+            "height": 36,
+            "top": 160.875,
+            "right": 193,
+            "bottom": 196.875,
+            "left": 17
+          }
+        },
+        {
+          "label": "Componentes",
+          "box": {
+            "x": 199,
+            "y": 160.875,
+            "width": 176,
+            "height": 36,
+            "top": 160.875,
+            "right": 375,
+            "bottom": 196.875,
+            "left": 199
+          }
+        },
+        {
+          "label": "01\nSelecionar espada",
+          "box": {
+            "x": 13,
+            "y": 241.75,
+            "width": 178,
+            "height": 128,
+            "top": 241.75,
+            "right": 191,
+            "bottom": 369.75,
+            "left": 13
+          }
+        },
+        {
+          "label": "02\nSelecionar espada",
+          "box": {
+            "x": 201,
+            "y": 241.75,
+            "width": 178,
+            "height": 128,
+            "top": 241.75,
+            "right": 379,
+            "bottom": 369.75,
+            "left": 201
+          }
+        },
+        {
+          "label": "03\nSelecionar espada",
+          "box": {
+            "x": 13,
+            "y": 379.75,
+            "width": 178,
+            "height": 128,
+            "top": 379.75,
+            "right": 191,
+            "bottom": 507.75,
+            "left": 13
+          }
+        },
+        {
+          "label": "04\nSelecionar espada",
+          "box": {
+            "x": 201,
+            "y": 379.75,
+            "width": 178,
+            "height": 128,
+            "top": 379.75,
+            "right": 379,
+            "bottom": 507.75,
+            "left": 201
+          }
+        },
+        {
+          "label": "REVISAR FUSÃO (0/4)",
+          "box": {
+            "x": 25,
+            "y": 682.75,
+            "width": 342,
+            "height": 48,
+            "top": 682.75,
+            "right": 367,
+            "bottom": 730.75,
+            "left": 25
+          }
+        },
+        {
+          "label": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 98,
+            "bottom": 813,
+            "left": 6
+          }
+        },
+        {
+          "label": "Arsenal",
+          "box": {
+            "x": 102,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 194,
+            "bottom": 813,
+            "left": 102
+          }
+        },
+        {
+          "label": "Fundição",
+          "box": {
+            "x": 198,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 290,
+            "bottom": 813,
+            "left": 198
+          }
+        },
+        {
+          "label": "Loja",
+          "box": {
+            "x": 294,
+            "y": 757,
+            "width": 92,
+            "height": 56,
+            "top": 757,
+            "right": 386,
+            "bottom": 813,
+            "left": 294
+          }
+        }
+      ],
+      "scrollable": [
+        {
+          "height": 689,
+          "scrollHeight": 725
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "width": 819,
+    "height": 392,
+    "metrics": {
+      "text": "FIOFORJA\nFUNDIÇÃO\n🪙 5000\n·\n💎 200\n·\n💠 20\n⚙\n\nCRAFT\n\nO Crisol\n\nQuatro armas. Uma nova oportunidade.\n\nEspadas\nComponentes\n\nDOADORAS · 0/4\n\nMesma raridade, qualidades livres\n\n01\nSelecionar espada\n02\nSelecionar espada\n03\nSelecionar espada\n04\nSelecionar espada\n\nPOSSÍVEIS NÚCLEOS\n\nCatalisador (3)\n\nEscolha quatro doadoras da mesma raridade para ver as chances reais.\n\nSem catalisador. Chances provisórias, calculadas pelo motor.\n\nSelecione quatro espadas para conferir o custo.\n\nREVISAR FUSÃO (0/4)\n\nAs quatro serão consumidas. O resultado é um núcleo para a bigorna.\n\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "buttons": [
+        {
+          "label": "⚙",
+          "box": {
+            "x": 782.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 807,
+            "bottom": 52,
+            "left": 782.625
+          }
+        },
+        {
+          "label": "Espadas",
+          "box": {
+            "x": 90.5,
+            "y": 160.875,
+            "width": 316,
+            "height": 36,
+            "top": 160.875,
+            "right": 406.5,
+            "bottom": 196.875,
+            "left": 90.5
+          }
+        },
+        {
+          "label": "Componentes",
+          "box": {
+            "x": 412.5,
+            "y": 160.875,
+            "width": 316,
+            "height": 36,
+            "top": 160.875,
+            "right": 728.5,
+            "bottom": 196.875,
+            "left": 412.5
+          }
+        },
+        {
+          "label": "01\nSelecionar espada",
+          "box": {
+            "x": 86.5,
+            "y": 241.75,
+            "width": 318,
+            "height": 128,
+            "top": 241.75,
+            "right": 404.5,
+            "bottom": 369.75,
+            "left": 86.5
+          }
+        },
+        {
+          "label": "02\nSelecionar espada",
+          "box": {
+            "x": 414.5,
+            "y": 241.75,
+            "width": 318,
+            "height": 128,
+            "top": 241.75,
+            "right": 732.5,
+            "bottom": 369.75,
+            "left": 414.5
+          }
+        },
+        {
+          "label": "03\nSelecionar espada",
+          "box": {
+            "x": 86.5,
+            "y": 379.75,
+            "width": 318,
+            "height": 128,
+            "top": 379.75,
+            "right": 404.5,
+            "bottom": 507.75,
+            "left": 86.5
+          }
+        },
+        {
+          "label": "04\nSelecionar espada",
+          "box": {
+            "x": 414.5,
+            "y": 379.75,
+            "width": 318,
+            "height": 128,
+            "top": 379.75,
+            "right": 732.5,
+            "bottom": 507.75,
+            "left": 414.5
+          }
+        },
+        {
+          "label": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 204.75,
+            "bottom": 386,
+            "left": 6
+          }
+        },
+        {
+          "label": "Arsenal",
+          "box": {
+            "x": 208.75,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 407.5,
+            "bottom": 386,
+            "left": 208.75
+          }
+        },
+        {
+          "label": "Fundição",
+          "box": {
+            "x": 411.5,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 610.25,
+            "bottom": 386,
+            "left": 411.5
+          }
+        },
+        {
+          "label": "Loja",
+          "box": {
+            "x": 614.25,
+            "y": 330,
+            "width": 198.75,
+            "height": 56,
+            "top": 330,
+            "right": 813,
+            "bottom": 386,
+            "left": 614.25
+          }
+        }
+      ],
+      "scrollable": [
+        {
+          "height": 262,
+          "scrollHeight": 725
+        }
+      ]
+    },
+    "errors": []
+  },
+  {
+    "width": 1366,
+    "height": 768,
+    "metrics": {
+      "text": "FIOFORJA\nFUNDIÇÃO\n🪙 5000\n·\n💎 200\n·\n💠 20\n⚙\n\nCRAFT\n\nO Crisol\n\nQuatro armas. Uma nova oportunidade.\n\nEspadas\nComponentes\n\nDOADORAS · 0/4\n\nMesma raridade, qualidades livres\n\n01\nSelecionar espada\n02\nSelecionar espada\n03\nSelecionar espada\n04\nSelecionar espada\n\nPOSSÍVEIS NÚCLEOS\n\nCatalisador (3)\n\nEscolha quatro doadoras da mesma raridade para ver as chances reais.\n\nSem catalisador. Chances provisórias, calculadas pelo motor.\n\nSelecione quatro espadas para conferir o custo.\n\nREVISAR FUSÃO (0/4)\n\nAs quatro serão consumidas. O resultado é um núcleo para a bigorna.\n\nForjar\nArsenal\nFundição\nLoja",
+      "overflowX": 0,
+      "buttons": [
+        {
+          "label": "⚙",
+          "box": {
+            "x": 1329.625,
+            "y": 8,
+            "width": 24.375,
+            "height": 44,
+            "top": 8,
+            "right": 1354,
+            "bottom": 52,
+            "left": 1329.625
+          }
+        },
+        {
+          "label": "Espadas",
+          "box": {
+            "x": 364,
+            "y": 160.875,
+            "width": 316,
+            "height": 36,
+            "top": 160.875,
+            "right": 680,
+            "bottom": 196.875,
+            "left": 364
+          }
+        },
+        {
+          "label": "Componentes",
+          "box": {
+            "x": 686,
+            "y": 160.875,
+            "width": 316,
+            "height": 36,
+            "top": 160.875,
+            "right": 1002,
+            "bottom": 196.875,
+            "left": 686
+          }
+        },
+        {
+          "label": "01\nSelecionar espada",
+          "box": {
+            "x": 360,
+            "y": 241.75,
+            "width": 318,
+            "height": 128,
+            "top": 241.75,
+            "right": 678,
+            "bottom": 369.75,
+            "left": 360
+          }
+        },
+        {
+          "label": "02\nSelecionar espada",
+          "box": {
+            "x": 688,
+            "y": 241.75,
+            "width": 318,
+            "height": 128,
+            "top": 241.75,
+            "right": 1006,
+            "bottom": 369.75,
+            "left": 688
+          }
+        },
+        {
+          "label": "03\nSelecionar espada",
+          "box": {
+            "x": 360,
+            "y": 379.75,
+            "width": 318,
+            "height": 128,
+            "top": 379.75,
+            "right": 678,
+            "bottom": 507.75,
+            "left": 360
+          }
+        },
+        {
+          "label": "04\nSelecionar espada",
+          "box": {
+            "x": 688,
+            "y": 379.75,
+            "width": 318,
+            "height": 128,
+            "top": 379.75,
+            "right": 1006,
+            "bottom": 507.75,
+            "left": 688
+          }
+        },
+        {
+          "label": "REVISAR FUSÃO (0/4)",
+          "box": {
+            "x": 372,
+            "y": 682.75,
+            "width": 622,
+            "height": 48,
+            "top": 682.75,
+            "right": 994,
+            "bottom": 730.75,
+            "left": 372
+          }
+        },
+        {
+          "label": "Forjar",
+          "box": {
+            "x": 6,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 341.5,
+            "bottom": 762,
+            "left": 6
+          }
+        },
+        {
+          "label": "Arsenal",
+          "box": {
+            "x": 345.5,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 681,
+            "bottom": 762,
+            "left": 345.5
+          }
+        },
+        {
+          "label": "Fundição",
+          "box": {
+            "x": 685,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 1020.5,
+            "bottom": 762,
+            "left": 685
+          }
+        },
+        {
+          "label": "Loja",
+          "box": {
+            "x": 1024.5,
+            "y": 706,
+            "width": 335.5,
+            "height": 56,
+            "top": 706,
+            "right": 1360,
+            "bottom": 762,
+            "left": 1024.5
+          }
+        }
+      ],
+      "scrollable": [
+        {
+          "height": 638,
+          "scrollHeight": 725
+        }
+      ]
+    },
+    "errors": []
+  }
+]

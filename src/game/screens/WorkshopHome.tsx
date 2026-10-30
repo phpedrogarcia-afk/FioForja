@@ -144,7 +144,7 @@ export function WorkshopHome({
         eyebrow: "O CRISOL ESTÁ PRONTO",
         title: `Quatro ${fusionGroup.rarity}s podem virar um núcleo`,
         detail: `Você tem ${fusionGroup.count} doadoras elegíveis. Mesma raridade, qualidades livres.`,
-        action: "Abrir o Craft",
+        action: "Abrir a Fundição",
         run: onCraft,
       };
     }

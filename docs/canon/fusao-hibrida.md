@@ -4,6 +4,8 @@
 **Decisão Canônica Aprovada:** `FIOFORJA-FUSION-001`  
 **Princípio Central:** *O jogador fabrica o troféu. Loot e fusão ampliam possibilidades; habilidade na bigorna determina o resultado.*
 
+> **Atualização FUND-01:** a [decisão FIOFORJA-FOUNDRY-001](../DECISIONS.md) concentra a interface principal da Fundição nas quatro espadas. A fusão de componentes descrita abaixo permanece como mecanismo e histórico legado, não como modalidade visível nessa interface. A candidata não altera as probabilidades do motor; tabelas históricas abaixo não substituem a implementação atual.
+
 ---
 
 ## 1. Visão Geral

@@ -310,16 +310,16 @@ export function GameApp() {
     (core: FusionCore) => {
       if (hasRecoverableForgeAttempt(save.current)) {
         showError("Conclua ou cancele a forja em andamento antes de preparar outro núcleo.");
-        return;
+        return false;
       }
       const live = save.current.inventory.fusionCores.find((c) => c.id === core.id);
       if (!live) {
         showError("Este núcleo já não está disponível no inventário.");
-        return;
+        return false;
       }
       if (!isFusionCoreValid(live)) {
         showError("Este núcleo não possui dados válidos para fabricação.");
-        return;
+        return false;
       }
       const coreDesign: SwordDesign = {
         name: live.name.split("—")[1]?.trim() || "Espada do Crisol",
@@ -335,12 +335,13 @@ export function GameApp() {
       };
       if (!persist({ lastDesign: coreDesign, preparedFusionCoreId: live.id }).ok) {
         showError("Não foi possível guardar a preparação do núcleo.");
-        return;
+        return false;
       }
       setPrepCore(live);
       setCoreUnavailable(false);
       setDesign(coreDesign);
       go("forgePrep");
+      return true;
     },
     [go, persist, showError],
   );
@@ -862,6 +863,7 @@ export function GameApp() {
                 onFuseComponents={handleApplyComponentFusion}
                 onPrepareCore={handlePrepareCore}
                 onGoShop={() => go("shop")}
+                onGoForge={() => go("forgePrep")}
               />
             </div>
           </main>

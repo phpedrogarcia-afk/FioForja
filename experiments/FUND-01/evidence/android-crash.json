@@ -1,0 +1,18 @@
+{
+  "scope": "READ_ONLY_AVD_SYNTHETIC_SAVE",
+  "serial": "emulator-5562",
+  "candidate": "C:/Users/phped/Documents/FioForja/APK/FioForja-FUND-01-v0.2.13.apk",
+  "checks": [
+    "Atualização sobre UX-RESET-01 preservou save sintético byte a byte"
+  ],
+  "baselineInstall": "Performing Streamed Install\r\nSuccess\r\n",
+  "upgradeInstall": "Performing Streamed Install\r\nSuccess\r\n",
+  "offline": "Active default network: none",
+  "upgrade": {
+    "preservedExactly": true,
+    "saveSha256": "38f09a66e59ed9d424d58a5c09b788ad89b20056c5f2155246fa36fc53bcf9b5",
+    "marker": "FUND-01-only-synthetic"
+  },
+  "result": "FAIL",
+  "error": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('navigation', { name: 'Seções principais' }).getByRole('button', { name: 'Fundição', exact: true }) to be visible\u001b[22m\n"
+}

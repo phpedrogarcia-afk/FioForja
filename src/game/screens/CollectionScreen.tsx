@@ -472,7 +472,7 @@ export function CollectionScreen({
                 </h3>
                 {items.length === 0 ? (
                   <p className="rounded-lg border border-dashed border-border px-3 py-2 text-[0.68rem] text-muted">
-                    Nenhuma peça solta. Compre na Loja ou funda quatro no Craft.
+                    Nenhuma peça solta. Encontre componentes na Loja.
                   </p>
                 ) : (
                   <ul className="space-y-1.5">
@@ -569,7 +569,7 @@ export function CollectionScreen({
               <FlaskConical size={30} className="mx-auto text-amber-700" />
               <p className="mt-2 font-display text-sm text-amber-100">Nenhum núcleo guardado.</p>
               <p className="mt-1 text-[0.68rem] text-muted">
-                Funda quatro espadas da mesma raridade no Craft.
+                Funda quatro espadas da mesma raridade na Fundição.
               </p>
               <Button
                 size="sm"

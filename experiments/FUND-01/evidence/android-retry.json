@@ -1,0 +1,9 @@
+{
+  "scope": "READ_ONLY_AVD_SYNTHETIC_SAVE",
+  "serial": "emulator-5562",
+  "candidate": "C:/Users/phped/Documents/FioForja/APK/FioForja-FUND-01-v0.2.13.apk",
+  "checks": [],
+  "baselineInstall": "Performing Streamed Install\r\nSuccess\r\n",
+  "result": "FAIL",
+  "error": "Error: page.evaluate: Target page, context or browser has been closed"
+}

@@ -46,7 +46,7 @@ function destinationOf(article: ShopArticle): string {
     case "material":
       return "Vai para o almoxarifado e é consumido em 1 unidade por forja.";
     case "catalyst":
-      return "Fica no inventário e pode ser marcado no Craft para alterar as chances reais.";
+      return "Fica no inventário e pode ser usado na Fundição para alterar as chances reais.";
     case "tool":
       return "Entra na Oficina; equipar muda o comportamento da bigorna.";
     case "recipe":
