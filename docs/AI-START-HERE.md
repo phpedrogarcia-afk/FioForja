@@ -1,5 +1,7 @@
 # FioForja — AI Start Here
 
+**ENTRADA ATUAL (28/11/2026):** Leia primeiro [Bússola Viva](PROJECT-COMPASS.md) e [AGENTS.md](../AGENTS.md). Ela reconcilia direção de produto, branches/worktrees, ProjetoFio, missão ativa e roteiro de atualização. O histórico abaixo é mantido como referência, não como garantia de estado atual. Execute `node scripts/fioforja-compass.mjs status` na branch de Bússola para verificar o Git local.
+
 **FUND-01 — direção aprovada:** [FIOFORJA-FOUNDRY-001](DECISIONS.md) simplifica a Fundição visível para quatro espadas → núcleo → forja, preservando mecanismos e dados legados de componentes. A implementação nesta branch é candidata, sem aprovação visual humana nem integração à main.
 
 **UX-RESET-01 — direção aprovada:** [FIOFORJA-DIRECT-FORGE-001](DECISIONS.md) determina a espada como entrada, quatro destinos e preparação por modelo. A implementação nesta branch é candidata em avaliação; a aprovação humana e integração à main permanecem pendentes. AUD-01 e INT-01 são preservadas.

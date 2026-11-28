@@ -1,3 +1,13 @@
+# Estado do FioForja — fatos, provas e pendências
+
+**Snapshot de continuidade — 28/11/2026.** [Bússola Viva](PROJECT-COMPASS.md) é o mapa de direção; este arquivo preserva evidências e histórico. Antes de agir, confirme HEAD/dirty reais, pois cada worktree é independente.
+
+**Agora:** FUND-01 `fb11471` é a última candidata funcional commitada identificada; SHOP-01 `codex/shop-essential-direct-v1` está com alterações não commitadas que devem ser recuperadas, nunca descartadas. Em 28/11, os testes existentes da SHOP-01 passaram: 546 PASS/7 SKIP, 8 cenários browser, typecheck, lint (0 erros) e build mobile. Revisão visual final, Android da SHOP-01, Poco e commit SHOP-01 continuam pendentes. Evidência operacional completa está em `Projetos/FioForja/codex-artifacts/FIOFORJA-OPERATIONS-20261128/STATE.md` no Oliveira, e nos artefatos `experiments/SHOP-01/` da branch WIP. A candidata Android mais recente comprovada permanece 0.2.13/FUND-01 (código 15).
+
+**Próxima decisão:** concluir SHOP-01; depois validar no Poco com autorização, FORGE-01 (aquecimento automático sem alterar recompensa indevida), FEEL-01, MUSIC-01, balanceamento baseado em DS02, release controlada. O bot dedicado OpenMausBot não estava comprovadamente ativado; a API de criação retornou 403. Não alegar desenvolvimento autônomo por ter missão persistida.
+
+---
+
 **FUND-01 — 30/10/2026:** candidata isolada sobre UX-RESET-01 `750e320`: [decisão](DECISIONS.md) e [evidências](../experiments/FUND-01/README.md). Fundição visível centrada em quatro espadas, confirmação, núcleo e forja; mecanismo e dados legados de componentes preservados. Avaliação humana no Poco e integração à main permanecem pendentes. Proteção de armas entregues a encomendas é implementada; reserva anterior à entrega não foi identificada.
 
 **UX-RESET-01 — 30/10/2026:** candidata isolada sobre AUD-01 `b11c985`: [direção de produto](DECISIONS.md) e [evidências](../experiments/UX-RESET-01/README.md). A abertura apresenta a espada, fabricação direta e quatro destinos; os projetos, requisitos, transações, saves antigos e núcleos existentes são preservados. A direção é aprovada, mas a avaliação humana no Poco e a integração à main permanecem pendentes. A simplificação da Fundição é registrada na candidata FUND-01 acima.

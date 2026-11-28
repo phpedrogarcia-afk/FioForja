@@ -1,5 +1,7 @@
 # FioForja
 
+> **Entrada atual para chats, Codex e outros agentes:** [Bússola Viva](docs/PROJECT-COMPASS.md) → [Estado](docs/PROJECT-STATE.md) → [Invariantes](docs/INVARIANTS.md). O modo de jogo descrito mais abaixo é histórico; a direção aprovada em 2026 começa diretamente na espada e usa Forjar / Arsenal / Fundição / Loja. Veja os contratos atuais antes de implementar.
+
 Jogo de forja medieval no navegador. Você desenha a espada, aquece o ferro, martela no ritmo certo e tempera o gume — a força de cada golpe decide se nasce uma obra-prima ou um ferro torto.
 
 ![A Forja](public/og.jpg)
