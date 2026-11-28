@@ -22,7 +22,7 @@ FioForja é um jogo de forjar, conquistar, fundir e colecionar espadas, pensado 
 | Navegação | **Forjar · Arsenal · Fundição · Loja** | UX-RESET-01 candidata |
 | Espadas | Modelos originais predefinidos com identidade, requisitos e material; **cabo e runas** como personalização intuitiva | Oito presets e preparação direta implementados; refino de cabos/runas pendente |
 | Fundição | **4 espadas elegíveis da mesma raridade → sorteio → núcleo → forja manual** | FUND-01 candidata; componente/Craft retirado da vitrine, legado preservado |
-| Loja | Três benefícios verdadeiros: precisão, material para outra forja, catalisador | SHOP-01 iniciada, testes iniciais aprovados, alterações ainda não commitadas |
+| Loja | Três benefícios verdadeiros: precisão, material para outra forja, catalisador | **SHOP-01 implementada em branch local** `f7d46b7`; web PASS, Android/Poco NOT_PROVEN |
 | Forja física | Martelo/precisão e têmpera significativos; aquecimento/reaquecimento automáticos para reduzir atrito | Forja Viva integrada; **automação do calor NÃO implementada** |
 | Feedback | Golpes excelentes e espadas extraordinárias visíveis/sonoros, sem falsificar resultado | Efeitos visuais existentes; FEEL-01 futuro |
 | Som | Áudio para ao minimizar; trilha original memorável e offline | AUD-01 validou suspensão em emulador; **música original ainda não existe** |
@@ -33,10 +33,10 @@ A raridade da espada e sua **qualidade física (Q0–100)** são diferentes. Pre
 ## 3. Onde estamos — trilha verificável
 
 **Linha integrada experimental de produto (não é `main`):**
-M04A `0f41576` → ECO-01 `74b0065` → INT-01 `d629a1f` → AUD-01 `b11c985` → UX-RESET-01 `750e320` → **FUND-01 `fb11471`**.
+M04A `0f41576` → ECO-01 `74b0065` → INT-01 `d629a1f` → AUD-01 `b11c985` → UX-RESET-01 `750e320` → FUND-01 `fb11471` → **SHOP-01 `f7d46b7` (LOCAL; não integrada à main)**.
 
 - **FUND-01:** branch `codex/foundry-simplification-fund01`, worktree `%USERPROFILE%\.codex\worktrees\foundry-simplification-fund01\FioForja`; 546 PASS/7 SKIP, 13 cenários de navegador; Android parcial (emulador interrompido). APK candidato `FioForja-FUND-01-v0.2.13.apk`, versionCode 15. **Poco não recebeu essa candidata.**
-- **SHOP-01 (missão ativa, NÃO declarada pronta):** branch `codex/shop-essential-direct-v1`, worktree `%USERPROFILE%\.codex\worktrees\shop-essential-direct-v1\FioForja`, base `fb11471`. Em 28/11 há modificações **não commitadas** em `GameApp.tsx`, `CollectionScreen.tsx`, `ShopScreen.tsx`, testes e evidências locais. Não sobrescrever. QA registrado: 546 PASS/7 SKIP, typecheck PASS, lint 0 erros/41 avisos, oito cenários browser PASS, build mobile PASS. Paisagem ainda requer avaliação; Android SHOP e Poco NOT_PROVEN.
+- **SHOP-01 (candidata web pronta; dispositivo pendente):** branch **local** `codex/shop-essential-direct-v1`, HEAD `f7d46b77df68bfd3be3026cd79c0284153842987`, base FUND-01. Worktree limpa após commit. Três benefícios reais, compras contextuais sem automatismo, nove cenários browser PASS, suíte **552 PASS/7 SKIP/0 FAIL**, typecheck PASS, lint 0 erros/41 avisos, build Android PASS. APK experimental `FioForja-SHOP-01-v0.2.14.apk` (código 16), certificado igual ao anterior; **não instalado no Poco**, sem teste Android interativo porque `adb devices` estava vazio. Evidência completa em `experiments/SHOP-01/README.md` **na branch SHOP local**; mais rolagem em paisagem é limitação conhecida.
 - **Forja Viva do Antigravity:** `antigravity/living-forge-longrun-v1`, `5d2bd64`; incorporada seletivamente na INT-01. Desempenho real sustentado no Poco NÃO comprovado.
 - **DeepSeek:** `deepseek/progression-economy-lab-v1` `2569064`, `deepseek/economy-alternatives-ds02` `680f568`. Laboratórios experimentais; não implantar probabilidades, A1/B1/pity sem decisão e testes independentes.
 - **`main`:** linha histórica não integrada ao candidato mobile recente. O checkout `%USERPROFILE%\Projetos\FioForja\FioForja` está numa branch Antigravity antiga; não tratar como ponto de partida atual.
@@ -46,7 +46,7 @@ Os detalhes, hashes e limitações pertencem aos relatórios `experiments/<MISS�
 
 ## 4. Para onde vamos (ordem racional; revisar conforme prova)
 
-1. **SHOP-01 — RECUPERAR/CONCLUIR:** aproveitar o código não commitado, revisar visual, corrigir regressões, validar Android quando possível e gerar commit somente com worktree livre de outro escritor.
+1. **SHOP-01 — KEEP / ANDROID PENDENTE:** implementação e commit local concluídos; não refazer Loja. Validar no Poco mediante autorização e ajustar apenas regressões observadas.
 2. **POCO — ACEITE:** instalar por cima somente após autorização específica e backup, observar toque, legibilidade, forja completa, Fundição/Loja, áudio e preservação do save.
 3. **FORGE-01 — CALOR INTUITIVO:** automatizar aquecimento e reaquecimento **sem eliminar habilidade** nem regalar bônus; revalidar simulador, checkpoints e qualidade.
 4. **FEEL-01 — IMPACTO:** golpes excelentes, formação e acabamento legíveis; feedback e movimento proporcionais à qualidade real, com `reducedMotion`.
@@ -104,4 +104,4 @@ Reordene se uma falha comprovada bloquear segurança/progresso. Não abra cinco 
 - `npm test`, `npm run typecheck`, `npm run lint`, `npm run build:mobile`, testes de navegador e Android conforme impacto. Reportar escopo exato e SKIP, não só "tudo passou".
 - Para qualquer afirmação de eficiência ou diversão, medir antes/depois; 120 frames no navegador não provam FPS sustentado no Poco; 1 jornada simulada não prova retenção.
 
-**Próximo passo comprovado em 28/11/2026:** concluir a SHOP-01 já iniciada, sem perder a worktree suja, e produzir evidência Android/visual. O fluxo de atualização acima mantém orientação durável **se cada missão efetivamente o executar**.
+**Próximo passo comprovado em 28/11/2026:** SHOP-01 em commit local `f7d46b7` e APK candidato 0.2.14; testar em Android/Poco com autorização, depois FORGE-01 (calor intuitivo). O fluxo de atualização acima mantém orientação durável **se cada missão efetivamente o executar**.
