@@ -1,10 +1,22 @@
+## Checkpoint FORGE-01 — 2026-11-28T21:17:05.376Z
+
+- **Status:** PARTIAL (escopo descrito na evidência; não provado por este registrador)
+- **Branch/HEAD:** codex/forge-intuitive-heat-forge01 / 82ebdebd79be93c41e9050b9ce357a165a91e126
+- **Estado Git antes do registro:** alterado
+- **Evidência:** [síntese verificável da FORGE-01](missions/FORGE-01.md); relatório e capturas completos em `experiments/FORGE-01/README.md` na branch local de código
+- **Resultado informado:** Aquecimento e reaquecimento automaticos com 560 PASS, 7 SKIP, quatro viewports e duas forjas completas; APK 0.2.15 candidata
+- **Próximo passo:** Prova Android e Poco ainda NOT_PROVEN; proxima frente FEEL-01
+
+---
 # Estado do FioForja — fatos, provas e pendências
+
+**Marco vigente (28/11/2026): FORGE-01 concluída como candidata técnica de navegador**, commit `82ebdeb`, APK 0.2.15/código 17, 560 PASS/7 SKIP, duas forjas completas sem controles térmicos manuais. [Resumo portátil](missions/FORGE-01.md) e checkpoint acima. **Android físico e Poco ainda NOT_PROVEN**, sem atualização do aplicativo instalado. Próxima frente FEEL-01; não promover release antes do aceite físico.
 
 **Snapshot de continuidade — 28/11/2026.** [Bússola Viva](PROJECT-COMPASS.md) é o mapa de direção; este arquivo preserva evidências e histórico. Antes de agir, confirme HEAD/dirty reais, pois cada worktree é independente.
 
-**Agora — SHOP-01:** trabalho existente recuperado, revisado e commitado localmente em `codex/shop-essential-direct-v1` HEAD `f7d46b77df68bfd3be3026cd79c0284153842987` (base FUND-01 `fb11471`). Loja de três benefícios reais, sem mudanças econômicas. **559 testes encontrados: 552 PASS/7 SKIP/0 FAIL; 9 cenários browser PASS; typecheck PASS; lint 0 erros/41 avisos; build mobile e APK candidato PASS**. Evidências `CB-20261128205328-fbh9`, `CB-20261128205128-2g35`, `CB-20261128205210-nq3j`; relatório e capturas em `experiments/SHOP-01/README.md` **na branch local SHOP-01**. APK `FioForja-SHOP-01-v0.2.14.apk` código 16, SHA-256 `813024c36a7553095318f31e2244f1557cca29293ce4ed00ed61a49ab4eb3c93`, certificado igual à FUND-01. **Android interativo e Poco NOT_PROVEN:** ADB sem dispositivos; APK não instalado; arquivo padrão preservado. Paisagem com rolagem 245→304 px, observação de UX não bloqueante no retrato. `main` não modificada, branch SHOP não publicada.
+**Histórico do marco anterior — SHOP-01:** trabalho existente recuperado, revisado e commitado localmente em `codex/shop-essential-direct-v1` HEAD `f7d46b77df68bfd3be3026cd79c0284153842987` (base FUND-01 `fb11471`). Loja de três benefícios reais, sem mudanças econômicas. **559 testes encontrados: 552 PASS/7 SKIP/0 FAIL; 9 cenários browser PASS; typecheck PASS; lint 0 erros/41 avisos; build mobile e APK candidato PASS**. Evidências `CB-20261128205328-fbh9`, `CB-20261128205128-2g35`, `CB-20261128205210-nq3j`; relatório e capturas em `experiments/SHOP-01/README.md` **na branch local SHOP-01**. APK `FioForja-SHOP-01-v0.2.14.apk` código 16, SHA-256 `813024c36a7553095318f31e2244f1557cca29293ce4ed00ed61a49ab4eb3c93`, certificado igual à FUND-01. **Android interativo e Poco NOT_PROVEN:** ADB sem dispositivos; APK não instalado; arquivo padrão preservado. Paisagem com rolagem 245→304 px, observação de UX não bloqueante no retrato. `main` não modificada, branch SHOP não publicada.
 
-**Próxima decisão:** testar a candidata 0.2.14 no Poco **somente com autorização e proteção do save**; iniciar FORGE-01 (aquecimento/reaquecimento automáticos com habilidade preservada) em branch dedicada, depois FEEL-01, MUSIC-01, revisão DS02 e release. O OpenMausBot dedicado ainda não estava comprovadamente ativado; a API de criação retornou 403. Missão persistida não equivale a trabalho autônomo executado.
+**Próxima decisão atualizada (FORGE-01):** testar a candidata **0.2.15** no Poco somente com autorização e proteção do save; seguir FEEL-01 em worktree isolado, depois MUSIC-01, revisão DS02 e release. O OpenMausBot dedicado ainda não estava comprovadamente ativado; a API de criação retornou 403. Missão persistida não equivale a trabalho autônomo executado.
 
 ---
 
