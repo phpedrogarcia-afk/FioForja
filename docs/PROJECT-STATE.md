@@ -1,3 +1,13 @@
+## Checkpoint FEEL-01 — 2026-11-29T00:46:10.987Z
+
+- **Status:** PARTIAL (escopo descrito na evidência; não provado por este registrador)
+- **Branch/HEAD:** docs/fioforja-bussola-viva-20261128 / fd4b43685748a085ca916ce64ce2b38665dc9d6f
+- **Estado Git antes do registro:** alterado
+- **Evidência:** [docs/missions/FEEL-01.md](../docs/missions/FEEL-01.md)
+- **Resultado informado:** Feedback baseado em eventos reais; 572 PASS e 7 SKIP; duas forjas web; APK 0.2.16 candidato.
+- **Próximo passo:** Avaliar independentemente e testar no Poco apenas com autorizacao especifica e protecao do save.
+
+---
 ## Checkpoint FORGE-01 — 2026-11-28T21:17:05.376Z
 
 - **Status:** PARTIAL (escopo descrito na evidência; não provado por este registrador)
@@ -10,13 +20,13 @@
 ---
 # Estado do FioForja — fatos, provas e pendências
 
-**Marco vigente (28/11/2026): FORGE-01 concluída como candidata técnica de navegador**, commit `82ebdeb`, APK 0.2.15/código 17, 560 PASS/7 SKIP, duas forjas completas sem controles térmicos manuais. [Resumo portátil](missions/FORGE-01.md) e checkpoint acima. **Android físico e Poco ainda NOT_PROVEN**, sem atualização do aplicativo instalado. Próxima frente FEEL-01; não promover release antes do aceite físico.
+**Marco vigente (28/11/2026): FEEL-01 candidata técnica de navegador**, commit local `1c475de`, APK 0.2.16/código 18, 572 PASS/7 SKIP, duas forjas completas e feedback correlacionado a eventos reais. [Resumo portátil](missions/FEEL-01.md). **Android interativo, Poco e aceitação humana NOT_PROVEN**; não promover release antes do aceite físico. FORGE-01 e seu [resumo](missions/FORGE-01.md) permanecem na base.
 
 **Snapshot de continuidade — 28/11/2026.** [Bússola Viva](PROJECT-COMPASS.md) é o mapa de direção; este arquivo preserva evidências e histórico. Antes de agir, confirme HEAD/dirty reais, pois cada worktree é independente.
 
 **Histórico do marco anterior — SHOP-01:** trabalho existente recuperado, revisado e commitado localmente em `codex/shop-essential-direct-v1` HEAD `f7d46b77df68bfd3be3026cd79c0284153842987` (base FUND-01 `fb11471`). Loja de três benefícios reais, sem mudanças econômicas. **559 testes encontrados: 552 PASS/7 SKIP/0 FAIL; 9 cenários browser PASS; typecheck PASS; lint 0 erros/41 avisos; build mobile e APK candidato PASS**. Evidências `CB-20261128205328-fbh9`, `CB-20261128205128-2g35`, `CB-20261128205210-nq3j`; relatório e capturas em `experiments/SHOP-01/README.md` **na branch local SHOP-01**. APK `FioForja-SHOP-01-v0.2.14.apk` código 16, SHA-256 `813024c36a7553095318f31e2244f1557cca29293ce4ed00ed61a49ab4eb3c93`, certificado igual à FUND-01. **Android interativo e Poco NOT_PROVEN:** ADB sem dispositivos; APK não instalado; arquivo padrão preservado. Paisagem com rolagem 245→304 px, observação de UX não bloqueante no retrato. `main` não modificada, branch SHOP não publicada.
 
-**Próxima decisão atualizada (FORGE-01):** testar a candidata **0.2.15** no Poco somente com autorização e proteção do save; seguir FEEL-01 em worktree isolado, depois MUSIC-01, revisão DS02 e release. O OpenMausBot dedicado ainda não estava comprovadamente ativado; a API de criação retornou 403. Missão persistida não equivale a trabalho autônomo executado.
+**Próxima decisão atualizada (FEEL-01):** avaliação independente e teste da candidata **0.2.16** no Poco somente com autorização e proteção do save; depois MUSIC-01, revisão DS02 e release. O OpenMausBot dedicado ainda não estava comprovadamente ativado; a API de criação retornou 403. Missão persistida não equivale a trabalho autônomo executado.
 
 ---
 
