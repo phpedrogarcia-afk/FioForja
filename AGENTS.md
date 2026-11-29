@@ -8,7 +8,7 @@ Projeto: jogo Android de fabricação, conquista e coleção de espadas (React/T
 1. Verifique a identidade real do Git, a branch/HEAD e alterações não commitadas. Não assuma que `main` ou o checkout principal é o candidato mais novo.
 2. No Oliveira, quando disponível, use o FioOS: `%USERPROFILE%\Projetos\FioOS\fio.cmd conectar RAIZ_EXATA --resumo`. Isso fornece handoff, **não** execução nem autorização automática.
 3. Rode `node scripts/fioforja-compass.mjs status` para visão **ao vivo do Git local**. O estado das missões é documentado no [Estado](docs/PROJECT-STATE.md); status Git não prova teste ou aprovação.
-4. Não edite uma worktree de outro agente. FEEL-01-R1 código local d98caef e candidata 0.2.17; Android/Poco NOT_PROVEN. Consulte docs/missions/FEEL-01-R1.md. Próxima frente do chat: MUSIC-01; Cursor atua em ART-01 separada; não disputar telas ou worktree.
+4. Não edite uma worktree de outro agente. MUSIC-01 código local a7aa0f6 e candidata 0.2.18; Android/Poco e aceite musical NOT_PROVEN. Consulte docs/missions/MUSIC-01.md. Próxima frente: revisar ART-01 e integrar seletivamente em branch própria, sem disputar worktree.
 5. Para cada missão: baseline → mudança estreita → testes → evidência local → checkpoint → relatório. Preserve FACT / INFERENCE / UNKNOWN / NOT_PROVEN.
 
 ## Fronteiras de autorização

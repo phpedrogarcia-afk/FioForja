@@ -27,7 +27,7 @@ const fail = (message) => { console.error("COMPASS_ERROR: " + message); process.
 try {
   if (command === "status") {
     const here = data();
-    const selected = /shop-essential|foundry-simplification|ux-reset|audio-lifecycle|living-forge|economy-ds02|forge-intuitive-heat|forge-feel|feel-01-r1|weapon-identity|worktree-compass/;
+    const selected = /shop-essential|foundry-simplification|ux-reset|audio-lifecycle|living-forge|economy-ds02|forge-intuitive-heat|forge-feel|feel-01-r1|music-01|weapon-identity|worktree-compass/;
     const lines = git(root, "worktree", "list", "--porcelain").split(/\r?\n/);
     const entries = [];
     let item = null;
